@@ -1,0 +1,377 @@
+2025-05-30 17:38:19,363 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 17:38:19,366 - INFO - YouTube服务构建成功
+2025-05-30 17:38:19,367 - INFO - 服务初始化成功
+2025-05-30 17:38:19,367 - INFO - 开始处理频道: @parkevtatevosiancfa9544
+2025-05-30 17:38:19,367 - ERROR - 分析流程执行失败: YouTubeAnalyzer.analyze_video_with_gemini() missing 1 required positional argument: 'published_at'
+2025-05-30 17:38:19,367 - ERROR - 分析失败，请检查日志获取详细信息
+2025-05-30 17:40:40,057 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 17:40:40,060 - INFO - YouTube服务构建成功
+2025-05-30 17:40:40,061 - INFO - 服务初始化成功
+2025-05-30 17:40:41,243 - WARNING - 未能找到名为 '@parkevtatevosiancfa9544' 的频道
+2025-05-30 17:44:48,607 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 17:44:48,609 - INFO - YouTube服务构建成功
+2025-05-30 17:44:48,610 - INFO - 服务初始化成功
+2025-05-30 17:44:49,625 - INFO - 找到频道: 'Parkev Tatevosian, CFA' (ID: UCwKB_00dPL3x5XmHF9IJCrg)
+2025-05-30 17:44:50,559 - INFO - 获取到上传视频: 'Buy Nvidia Stock Now? | #nvdastockanalysis #nvdastock #nvidiastock #nvda #nvidiaearnings #nvdanews'
+2025-05-30 17:44:50,604 - INFO - 开始分析视频: Buy Nvidia Stock Now? | #nvdastockanalysis #nvdastock #nvidiastock #nvda #nvidiaearnings #nvdanews
+2025-05-30 17:44:50,604 - INFO - 视频URL: https://www.youtube.com/watch?v=x1mVImuxHwA
+2025-05-30 17:44:50,604 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 17:45:25,432 - INFO - 视频分析完成
+2025-05-30 17:45:25,437 - INFO - 成功解析JSON数据，共有 7 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=x1mVImuxHwA', 'blogger_name': 'Parkev Tatevosian, CFA', 'video_date': '2025-05-29 14:52:35', 'news_event': 'NVIDIA公布2026财年第一季度财报，结果超出预期和管理层预测。', 'news_event_date': '2025-05-28', 'author_opinion': '财报结果好于预期，令人高兴。', 'stock_symbol': 'NVDA', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 17:45:25,452 - INFO - 成功插入 7 条分析结果到数据库。
+2025-05-30 20:35:42,099 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 20:35:42,103 - INFO - YouTube服务构建成功
+2025-05-30 20:35:42,103 - INFO - 服务初始化成功
+2025-05-30 20:35:43,059 - WARNING - 未能找到名为 '@NaNaShuoMeiGu' 的频道
+2025-05-30 20:39:08,080 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 20:39:08,083 - INFO - YouTube服务构建成功
+2025-05-30 20:39:08,084 - INFO - 服务初始化成功
+2025-05-30 20:40:14,206 - INFO - 找到频道: 'NaNa说美股' (ID: UCFhJ8ZFg9W4kLwFTBBNIjOw)
+2025-05-30 20:40:17,400 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:40:17,400 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:40:17,838 - INFO - 获取到日期范围内的视频: '今天纯粹耍猴戏！NaNa说美股(2025.05.29)'，发布时间: 2025-05-29 17:48:03-04:00
+2025-05-30 20:40:17,838 - INFO - 获取到日期范围内的视频: '财报不完美，但市场选择原谅它！NaNa说美股(2025.05.28)'，发布时间: 2025-05-28 18:23:56-04:00
+2025-05-30 20:41:59,266 - INFO - 开始分析视频: 今天纯粹耍猴戏！NaNa说美股(2025.05.29)
+2025-05-30 20:41:59,268 - INFO - 视频URL: https://www.youtube.com/watch?v=7QvLC0bg-Z8
+2025-05-30 20:41:59,268 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:42:36,598 - INFO - 视频分析完成
+2025-05-30 20:42:36,600 - INFO - 成功解析JSON数据，共有 11 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=7QvLC0bg-Z8', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-05-29 17:48:03', 'news_event': '美国国际贸易法院裁定特朗普政府的关税策略越权违法', 'news_event_date': '2025-05-29', 'author_opinion': '美股纳斯达克100期货一度飙升2%，但随后特朗普政府立即上诉，白宫官员表示判决肯定会被推翻，我们有办法继续收关税。这意味着关税纷争不会就此结束，对市场来说只是个小插曲，最终目的地不会改变，该来的关税迟早还会来。', 'stock_symbol': 'QQQ', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 20:42:36,620 - INFO - 成功插入 11 条分析结果到数据库。
+2025-05-30 20:42:36,621 - INFO - 视频 财报不完美，但市场选择原谅它！NaNa说美股(2025.05.28) 已经分析过，跳过。
+2025-05-30 20:44:30,964 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 20:44:30,967 - INFO - YouTube服务构建成功
+2025-05-30 20:44:30,967 - INFO - 服务初始化成功
+2025-05-30 20:44:31,983 - INFO - 找到频道: '阳光财经' (ID: UC2I5em6UyBpQiO-8ZW0nV3w)
+2025-05-30 20:44:32,021 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:44:32,021 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:44:32,652 - INFO - 获取到日期范围内的视频: '美股：这是真正的国际玩笑。【2025-05-29】'，发布时间: 2025-05-29 18:40:19-04:00
+2025-05-30 20:44:32,652 - INFO - 获取到日期范围内的视频: '美股：马斯克罕见公开反对川普，英伟达是开大还是开小？【2025-05-28】'，发布时间: 2025-05-28 19:16:15-04:00
+2025-05-30 20:44:32,657 - INFO - 开始分析视频: 美股：这是真正的国际玩笑。【2025-05-29】
+2025-05-30 20:44:32,658 - INFO - 视频URL: https://www.youtube.com/watch?v=5jwY5-G54hA
+2025-05-30 20:44:32,658 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:45:30,719 - INFO - 视频分析完成
+2025-05-30 20:45:30,720 - INFO - 成功解析JSON数据，共有 8 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=5jwY5-G54hA', 'blogger_name': '@SUNNYFINANCE', 'video_date': '2025-05-29 18:40:19', 'news_event': '美股继续反弹，但收阴线；标普指数高开低走，收盘比开盘低，并得到5日均线支撑', 'news_event_date': '2025-05-29', 'author_opinion': '标普指数反复在5900附近难以大涨，主要是上方空间有限，6000点是反复争夺的整数关，并形成密集成交区，存在较大技术压力。多头想要继续拉高指数也要顾忌上方抛售压力。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一周'}
+2025-05-30 20:45:30,732 - INFO - 成功插入 8 条分析结果到数据库。
+2025-05-30 20:45:30,733 - INFO - 视频 美股：马斯克罕见公开反对川普，英伟达是开大还是开小？【2025-05-28】 已经分析过，跳过。
+2025-05-30 20:46:07,213 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 20:46:07,216 - INFO - YouTube服务构建成功
+2025-05-30 20:46:07,216 - INFO - 服务初始化成功
+2025-05-30 20:46:08,192 - INFO - 找到频道: '股票博主David——美股解读-中概股分析' (ID: UC611QOFI5itk4ZCgBiZ1WxA)
+2025-05-30 20:46:08,225 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:46:08,225 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:46:08,744 - INFO - 获取到日期范围内的视频: '5月29日，美股机会解读，英伟达，特斯拉，C3，MRNA，ALAB，OKLO，SMR，亚马逊，META，PLTR，奈飞，GME，DJT，TEM，波音 ❤️➡️ #美股推荐 #英伟达股票 #特斯拉股票'，发布时间: 2025-05-29 12:20:51-04:00
+2025-05-30 20:46:08,744 - INFO - 获取到日期范围内的视频: '5月28日，美股机会解读，特斯拉，DJT，OKLO，SMR，英伟达，GME，PLTR，奈飞，SOUN，TEM，DXYZ，ALAB ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨'，发布时间: 2025-05-28 11:25:23-04:00
+2025-05-30 20:46:08,748 - INFO - 开始分析视频: 5月29日，美股机会解读，英伟达，特斯拉，C3，MRNA，ALAB，OKLO，SMR，亚马逊，META，PLTR，奈飞，GME，DJT，TEM，波音 ❤️➡️ #美股推荐 #英伟达股票 #特斯拉股票
+2025-05-30 20:46:08,749 - INFO - 视频URL: https://www.youtube.com/watch?v=4bvMpKK0TB4
+2025-05-30 20:46:08,749 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:49:18,582 - INFO - 视频分析完成
+2025-05-30 20:49:18,585 - INFO - 成功解析JSON数据，共有 18 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=4bvMpKK0TB4', 'blogger_name': '@David_analyze_stock', 'video_date': '2025-05-29 12:20:51', 'news_event': '市场走势：特斯拉（TSLA）冲高回落，但核心技术指标（4小时级别蓝色梯子）未被跌破。', 'news_event_date': 'none', 'author_opinion': '不要管那些冲高回落、高开低走等说法，只要4小时级别蜡烛图收盘价不破蓝色梯子下沿，就继续持有，预计还会上涨。', 'stock_symbol': 'TSLA', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 20:49:18,602 - INFO - 成功插入 18 条分析结果到数据库。
+2025-05-30 20:49:18,603 - INFO - 视频 5月28日，美股机会解读，特斯拉，DJT，OKLO，SMR，英伟达，GME，PLTR，奈飞，SOUN，TEM，DXYZ，ALAB ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 已经分析过，跳过。
+2025-05-30 20:49:19,022 - INFO - 找到频道: '视野环球财经' (ID: UCFQsi7WaF5X41tcuOryDk8w)
+2025-05-30 20:49:19,023 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:49:19,023 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:49:19,717 - INFO - 获取到日期范围内的视频: '美股 NVDA、TSLA，戏剧走势再延一天！MRVL对比AVGO如何选择？COST财报稳健！高波动轧空股票接近尾声！'，发布时间: 2025-05-29 20:53:26-04:00
+2025-05-30 20:49:19,717 - INFO - 获取到日期范围内的视频: '美股 NVDA冲得不够，悬念未决，TSLA暗中观望等待！明天注意一些盘中细节！CRM财报中规中矩！'，发布时间: 2025-05-28 20:56:52-04:00
+2025-05-30 20:49:19,718 - INFO - 开始分析视频: 美股 NVDA、TSLA，戏剧走势再延一天！MRVL对比AVGO如何选择？COST财报稳健！高波动轧空股票接近尾声！
+2025-05-30 20:49:19,718 - INFO - 视频URL: https://www.youtube.com/watch?v=8MhiOVHHGVo
+2025-05-30 20:49:19,718 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:50:09,560 - INFO - 视频分析完成
+2025-05-30 20:50:09,563 - INFO - 成功解析JSON数据，共有 14 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=8MhiOVHHGVo', 'blogger_name': '@RhinoFinance', 'video_date': '2025-05-29 20:53:26', 'news_event': '国际贸易法院（CIT）阻止了美国总统特朗普的“解放日”关税。', 'news_event_date': 'none', 'author_opinion': '这一裁决提振了市场的风险偏好，导致盘后股指期货大涨。', 'stock_symbol': 'all', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-05-30 20:50:09,576 - INFO - 成功插入 14 条分析结果到数据库。
+2025-05-30 20:50:09,577 - INFO - 视频 美股 NVDA冲得不够，悬念未决，TSLA暗中观望等待！明天注意一些盘中细节！CRM财报中规中矩！ 已经分析过，跳过。
+2025-05-30 20:50:09,979 - INFO - 找到频道: '美股研究社' (ID: UC1ZHl6yHVQh579wq89_PoEA)
+2025-05-30 20:50:09,980 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:50:09,980 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:50:10,821 - INFO - 获取到日期范围内的视频: '标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？'，发布时间: 2025-05-30 01:22:29-04:00
+2025-05-30 20:50:10,821 - INFO - 获取到日期范围内的视频: 'NVDA交出强劲一季度业绩，TSLA自动驾驶落地进入倒计时，三大股指迎来全面暴涨，特朗普总统生涯迎来第一败！'，发布时间: 2025-05-29 02:24:52-04:00
+2025-05-30 20:50:10,821 - INFO - 获取到日期范围内的视频: '市场憧憬欧美达成关税协议，马斯克工作重心回归TSLA，NVDA即将交出最重要的成绩单，特朗普高喊这是上帝的安排！'，发布时间: 2025-05-28 02:13:10-04:00
+2025-05-30 20:50:10,823 - INFO - 开始分析视频: 标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？
+2025-05-30 20:50:10,823 - INFO - 视频URL: https://www.youtube.com/watch?v=SfrNfTQd0Ak
+2025-05-30 20:50:10,823 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:52:05,676 - INFO - 视频分析完成
+2025-05-30 20:52:05,680 - INFO - 成功解析JSON数据，共有 14 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=SfrNfTQd0Ak', 'blogger_name': '@美股研究社', 'video_date': '2025-05-30 01:22:29', 'news_event': '英伟达（NVDA）公布财报后，市场表现积极。', 'news_event_date': '2025-05-28', 'author_opinion': '市场受英伟达财报利好刺激，指数先是上涨，但随后因其他因素回落，仅维持了最初的涨幅。', 'stock_symbol': 'NVDA', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-05-30 20:52:05,695 - INFO - 成功插入 14 条分析结果到数据库。
+2025-05-30 20:52:05,695 - INFO - 视频 NVDA交出强劲一季度业绩，TSLA自动驾驶落地进入倒计时，三大股指迎来全面暴涨，特朗普总统生涯迎来第一败！ 已经分析过，跳过。
+2025-05-30 20:52:05,696 - INFO - 开始分析视频: 市场憧憬欧美达成关税协议，马斯克工作重心回归TSLA，NVDA即将交出最重要的成绩单，特朗普高喊这是上帝的安排！
+2025-05-30 20:52:05,697 - INFO - 视频URL: https://www.youtube.com/watch?v=OrNs3BZ9OnU
+2025-05-30 20:52:05,697 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:52:50,037 - ERROR - 调用 Gemini API 时发生错误: 500 INTERNAL. {'error': {'code': 500, 'message': 'An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting', 'status': 'INTERNAL'}}
+2025-05-30 20:54:12,566 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 20:54:12,570 - INFO - YouTube服务构建成功
+2025-05-30 20:54:12,570 - INFO - 服务初始化成功
+2025-05-30 20:54:13,602 - INFO - 找到频道: '美股研究社' (ID: UC1ZHl6yHVQh579wq89_PoEA)
+2025-05-30 20:54:13,620 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:54:13,620 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:54:14,639 - INFO - 获取到日期范围内的视频: '标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？'，发布时间: 2025-05-30 01:22:29-04:00
+2025-05-30 20:54:14,640 - INFO - 获取到日期范围内的视频: 'NVDA交出强劲一季度业绩，TSLA自动驾驶落地进入倒计时，三大股指迎来全面暴涨，特朗普总统生涯迎来第一败！'，发布时间: 2025-05-29 02:24:52-04:00
+2025-05-30 20:54:14,640 - INFO - 获取到日期范围内的视频: '市场憧憬欧美达成关税协议，马斯克工作重心回归TSLA，NVDA即将交出最重要的成绩单，特朗普高喊这是上帝的安排！'，发布时间: 2025-05-28 02:13:10-04:00
+2025-05-30 20:54:14,643 - INFO - 视频 标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？ 已经分析过，跳过。
+2025-05-30 20:54:14,643 - INFO - 视频 NVDA交出强劲一季度业绩，TSLA自动驾驶落地进入倒计时，三大股指迎来全面暴涨，特朗普总统生涯迎来第一败！ 已经分析过，跳过。
+2025-05-30 20:54:14,645 - INFO - 开始分析视频: 市场憧憬欧美达成关税协议，马斯克工作重心回归TSLA，NVDA即将交出最重要的成绩单，特朗普高喊这是上帝的安排！
+2025-05-30 20:54:14,645 - INFO - 视频URL: https://www.youtube.com/watch?v=OrNs3BZ9OnU
+2025-05-30 20:54:14,645 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:55:20,418 - INFO - 视频分析完成
+2025-05-30 20:55:20,422 - INFO - 成功解析JSON数据，共有 9 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=OrNs3BZ9OnU', 'blogger_name': '@美股研究社', 'video_date': '2025-05-28 02:13:10', 'news_event': '美股市场昨日迎来大幅上涨', 'news_event_date': '2025-05-27', 'author_opinion': '这次大涨出乎大多数人意料，难以预测，再次强调本视频仅为交流学习，不构成任何投资建议。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-05-30 20:55:20,434 - INFO - 成功插入 9 条分析结果到数据库。
+2025-05-30 20:55:20,903 - INFO - 找到频道: '美股投资网' (ID: UCWyPo32TSKPr8Py7gb7NhYw)
+2025-05-30 20:55:20,904 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:55:20,904 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:55:21,557 - INFO - 获取到日期范围内的视频: '美股 英伟达后市分析，解读背后关键数据，被大家忽略的长期风险！NVDA TSM AMD CRWV'，发布时间: 2025-05-29 18:24:46-04:00
+2025-05-30 20:55:21,559 - INFO - 开始分析视频: 美股 英伟达后市分析，解读背后关键数据，被大家忽略的长期风险！NVDA TSM AMD CRWV
+2025-05-30 20:55:21,559 - INFO - 视频URL: https://www.youtube.com/watch?v=uqzTs_8zjL8
+2025-05-30 20:55:21,559 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:56:32,703 - INFO - 视频分析完成
+2025-05-30 20:56:32,705 - INFO - 成功解析JSON数据，共有 13 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=uqzTs_8zjL8', 'blogger_name': '@TradesMax', 'video_date': '2025-05-29 18:24:46', 'news_event': '英伟达Q1财报发布前的预测，作者看涨该股。', 'news_event_date': 'none', 'author_opinion': '作者团队在英伟达财报发布前就已做出系统性预测，看涨英伟达财报，这显示了其专业性和信心。', 'stock_symbol': 'NVDA', 'author_prediction': '超级看涨', 'impact_timeframe': '未来1～3天'}
+2025-05-30 20:56:32,721 - INFO - 成功插入 13 条分析结果到数据库。
+2025-05-30 20:56:33,172 - INFO - 找到频道: '老李玩钱' (ID: UCo2gxyermsLBSCxFHvJs0Zg)
+2025-05-30 20:56:33,173 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:56:33,173 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:56:33,698 - INFO - 获取到日期范围内的视频: '6月必买3支股票！'，发布时间: 2025-05-29 20:10:57-04:00
+2025-05-30 20:56:33,700 - INFO - 开始分析视频: 6月必买3支股票！
+2025-05-30 20:56:33,700 - INFO - 视频URL: https://www.youtube.com/watch?v=sk8x6SA-SlI
+2025-05-30 20:56:33,700 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:57:26,178 - INFO - 视频分析完成
+2025-05-30 20:57:26,180 - INFO - 成功解析JSON数据，共有 9 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=sk8x6SA-SlI', 'blogger_name': '@老李玩钱', 'video_date': '2025-05-29 20:10:57', 'news_event': '法院阻止特朗普关税政策', 'news_event_date': '2025-05-28', 'author_opinion': '虽然法院阻止了特朗普的关税政策，但特朗普政府表示将上诉，导致政策效果不确定。股市开盘高开但回落，显示市场对此类政策反复的波动持中立态度。', 'stock_symbol': 'all', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 20:57:26,196 - INFO - 成功插入 9 条分析结果到数据库。
+2025-05-30 20:57:26,595 - INFO - 找到频道: '美投讲美股' (ID: UCBUH38E0ngqvmTqdchWunwQ)
+2025-05-30 20:57:26,595 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:57:26,595 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:57:27,377 - WARNING - 在日期范围 2025-05-28 00:00:00-04:00 到 2025-05-30 23:59:59-04:00 内未找到非直播的上传视频
+2025-05-30 20:57:27,808 - INFO - 找到频道: 'Graham Stephan' (ID: UCV6KDgJskWaEckne5aPA0aQ)
+2025-05-30 20:57:27,809 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:57:27,809 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:57:28,348 - INFO - 获取到日期范围内的视频: 'No More Money After Paying Debt!'，发布时间: 2025-05-29 15:00:19-04:00
+2025-05-30 20:57:28,351 - INFO - 开始分析视频: No More Money After Paying Debt!
+2025-05-30 20:57:28,351 - INFO - 视频URL: https://www.youtube.com/watch?v=BEIcJ1WHvjg
+2025-05-30 20:57:28,351 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 20:57:51,245 - INFO - 视频分析完成
+2025-05-30 20:57:51,247 - INFO - 成功解析JSON数据，共有 4 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=BEIcJ1WHvjg', 'blogger_name': '@GrahamStephan', 'video_date': '2025-05-29 15:00:19', 'news_event': '关于向创业者提供启动资金但资金被用于偿还债务，导致其无钱启动业务的案例探讨。', 'news_event_date': 'none', 'author_opinion': '（一位博主提到）这是一个难题，因为启动资金被用于偿还债务，导致企业无法开始运营。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 20:57:51,252 - INFO - 成功插入 4 条分析结果到数据库。
+2025-05-30 20:57:51,733 - INFO - 找到频道: '贝拉聊财金' (ID: UCVomjkM_t0EcctTWSE1Jvxg)
+2025-05-30 20:57:51,734 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 20:57:51,734 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 20:57:52,409 - INFO - 获取到日期范围内的视频: '潘多拉的魔盒：这次是关上了？还是再次！被重新激活了？'，发布时间: 2025-05-29 22:56:44-04:00
+2025-05-30 20:57:52,409 - INFO - 获取到日期范围内的视频: '今天，市场发生的三件大事...！全市场关注：“TACO”交易...？'，发布时间: 2025-05-28 22:58:36-04:00
+2025-05-30 20:57:52,409 - INFO - 获取到日期范围内的视频: '美股爆了！三大利好同时来袭...！7万亿美元冲击波...?'，发布时间: 2025-05-28 02:00:41-04:00
+2025-05-30 20:57:52,410 - INFO - 开始分析视频: 潘多拉的魔盒：这次是关上了？还是再次！被重新激活了？
+2025-05-30 20:57:52,410 - INFO - 视频URL: https://www.youtube.com/watch?v=jOyPg3aHB2k
+2025-05-30 20:57:52,410 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:00:16,911 - INFO - 视频分析完成
+2025-05-30 21:00:16,913 - INFO - 成功解析JSON数据，共有 29 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=jOyPg3aHB2k', 'blogger_name': '@bellafinance', 'video_date': '2025-05-29 22:56:44', 'news_event': '美国国际贸易法院阻止了特朗普于4月2日宣布的关税政策生效。', 'news_event_date': '2025-04-02', 'author_opinion': '三位法官一致裁定特朗普越权，美国宪法赋予国会专有权管理贸易，总统用于保护美国经济的国际紧急权力无法凌驾于此。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:00:16,934 - INFO - 成功插入 29 条分析结果到数据库。
+2025-05-30 21:00:16,935 - INFO - 开始分析视频: 今天，市场发生的三件大事...！全市场关注：“TACO”交易...？
+2025-05-30 21:00:16,935 - INFO - 视频URL: https://www.youtube.com/watch?v=BZ9xpxnJYb8
+2025-05-30 21:00:16,935 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:01:36,850 - INFO - 视频分析完成
+2025-05-30 21:01:36,855 - INFO - 成功解析JSON数据，共有 14 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=BZ9xpxnJYb8', 'blogger_name': '@bellafinance', 'video_date': '2025-05-28 22:58:36', 'news_event': '美联储最新会议纪要显示，政策制定者基本一致认为经济不确定性加剧，失业率和通胀风险增加。', 'news_event_date': '2025-05-28', 'author_opinion': '政策制定者基本一致认为经济不确定性加剧，失业率和通胀风险增加。采取谨慎态度是合适的。', 'stock_symbol': 'all', 'author_prediction': '看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:01:36,873 - INFO - 成功插入 14 条分析结果到数据库。
+2025-05-30 21:01:36,874 - INFO - 开始分析视频: 美股爆了！三大利好同时来袭...！7万亿美元冲击波...?
+2025-05-30 21:01:36,874 - INFO - 视频URL: https://www.youtube.com/watch?v=mdCsj-9xi0k
+2025-05-30 21:01:36,874 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:03:14,565 - INFO - 视频分析完成
+2025-05-30 21:03:14,568 - INFO - 成功解析JSON数据，共有 22 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=mdCsj-9xi0k', 'blogger_name': '@bellafinance', 'video_date': '2025-05-28 02:00:41', 'news_event': '特朗普宣布对欧盟加征50%关税的威胁取得成功，促使欧盟加快了贸易谈判进程。', 'news_event_date': '2025-05-27', 'author_opinion': '这一消息点燃了投资者的乐观情绪，预示着美股市场可能高开高走。', 'stock_symbol': 'all', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:03:14,583 - INFO - 成功插入 22 条分析结果到数据库。
+2025-05-30 21:04:26,607 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:04:26,610 - INFO - YouTube服务构建成功
+2025-05-30 21:04:26,610 - INFO - 服务初始化成功
+2025-05-30 21:04:27,800 - WARNING - 未能找到名为 '@parkevtatevosiancfa9544' 的频道
+2025-05-30 21:04:28,196 - INFO - 找到频道: 'StockCharts TV' (ID: UC-W7dUPnSvZ4oTe_8vhk-qQ)
+2025-05-30 21:04:28,232 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:04:28,232 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:04:30,139 - INFO - 获取到日期范围内的视频: '2 Must-Know Signals to Tune Out Bearish Noise'，发布时间: 2025-05-29 12:08:22-04:00
+2025-05-30 21:04:30,140 - INFO - 获取到日期范围内的视频: 'Top Sectors to Watch + The 18 SMA Setup Every Trader Should Know'，发布时间: 2025-05-28 14:37:31-04:00
+2025-05-30 21:04:30,146 - INFO - 开始分析视频: 2 Must-Know Signals to Tune Out Bearish Noise
+2025-05-30 21:04:30,146 - INFO - 视频URL: https://www.youtube.com/watch?v=H17Q7B3oyCw
+2025-05-30 21:04:30,147 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:06:06,684 - INFO - 视频分析完成
+2025-05-30 21:06:06,687 - INFO - 成功解析JSON数据，共有 12 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=H17Q7B3oyCw', 'blogger_name': '@StockChartsTV', 'video_date': '2025-05-29 12:08:22', 'news_event': '博主回顾了截至2025年5月28日（周三）的市场表现，并指出将讨论多数交易者忽略的因素。', 'news_event_date': 'none', 'author_opinion': '市场周报涵盖了过去一周（5月21日至5月28日）的市场表现，博主会介绍一些交易者通常会忽略的分析维度和交易策略。', 'stock_symbol': 'all', 'author_prediction': '中立', 'impact_timeframe': '未来一周'}
+2025-05-30 21:06:06,713 - INFO - 成功插入 12 条分析结果到数据库。
+2025-05-30 21:06:06,714 - INFO - 开始分析视频: Top Sectors to Watch + The 18 SMA Setup Every Trader Should Know
+2025-05-30 21:06:06,714 - INFO - 视频URL: https://www.youtube.com/watch?v=B74SkOIPxN0
+2025-05-30 21:06:06,714 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:07:34,912 - INFO - 视频分析完成
+2025-05-30 21:07:34,921 - INFO - 成功解析JSON数据，共有 22 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=B74SkOIPxN0', 'blogger_name': '@StockChartsTV', 'video_date': '2025-05-28 14:37:31', 'news_event': '博主提及YouTube存在假冒其身份的频道。', 'news_event_date': 'none', 'author_opinion': '虚假频道有承诺高收益的缩略图和Gmail邮箱，这些都不是我，请投资者警惕，并仅通过我的官方渠道联系我。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:07:34,976 - INFO - 成功插入 22 条分析结果到数据库。
+2025-05-30 21:07:35,436 - INFO - 找到频道: 'Meet Kevin' (ID: UCUvvj5lwue7PspotMDjk5UA)
+2025-05-30 21:07:35,437 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:07:35,437 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:07:36,876 - WARNING - 在日期范围 2025-05-28 00:00:00-04:00 到 2025-05-30 23:59:59-04:00 内未找到非直播的上传视频
+2025-05-30 21:08:32,483 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:08:32,495 - INFO - YouTube服务构建成功
+2025-05-30 21:08:32,497 - INFO - 服务初始化成功
+2025-05-30 21:08:33,631 - INFO - 找到频道: 'ClayTrader' (ID: UCn2JOViAAWssWefchGpTNvw)
+2025-05-30 21:08:33,665 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:08:33,666 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:08:34,895 - WARNING - 在日期范围 2025-05-28 00:00:00-04:00 到 2025-05-30 23:59:59-04:00 内未找到非直播的上传视频
+2025-05-30 21:08:35,278 - INFO - 找到频道: 'land, plots and Property Agent' (ID: UCrodQqTuVvDFamg59JAXeMQ)
+2025-05-30 21:08:35,279 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:08:35,279 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:08:35,767 - WARNING - 在日期范围 2025-05-28 00:00:00-04:00 到 2025-05-30 23:59:59-04:00 内未找到非直播的上传视频
+2025-05-30 21:09:47,491 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:09:47,495 - INFO - YouTube服务构建成功
+2025-05-30 21:09:47,496 - INFO - 服务初始化成功
+2025-05-30 21:09:48,472 - INFO - 找到频道: 'Swing Trader Bro ' (ID: UCnQ9_DtfAEDeiYuzNesqyDQ)
+2025-05-30 21:09:48,508 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:09:48,508 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:09:49,012 - WARNING - 在日期范围 2025-05-28 00:00:00-04:00 到 2025-05-30 23:59:59-04:00 内未找到非直播的上传视频
+2025-05-30 21:10:22,348 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:10:22,352 - INFO - YouTube服务构建成功
+2025-05-30 21:10:22,352 - INFO - 服务初始化成功
+2025-05-30 21:10:23,424 - INFO - 找到频道: 'Stocks with Josh' (ID: UCNttUtm9vloDjo-a2jqkoNQ)
+2025-05-30 21:10:23,458 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:10:23,458 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:10:23,895 - INFO - 获取到日期范围内的视频: 'Nvidia +69%! But Tariffs Just Came Back…'，发布时间: 2025-05-29 23:00:32-04:00
+2025-05-30 21:10:23,895 - INFO - 获取到日期范围内的视频: 'NEW AI Stock Pick for 2025 🚨 NVDA Technicals 🔥Buy or Sell'，发布时间: 2025-05-29 18:24:14-04:00
+2025-05-30 21:10:23,895 - INFO - 获取到日期范围内的视频: '🔥 Bitcoin Conference Bombshells! 💣'，发布时间: 2025-05-29 16:33:45-04:00
+2025-05-30 21:10:23,900 - INFO - 开始分析视频: Nvidia +69%! But Tariffs Just Came Back…
+2025-05-30 21:10:23,901 - INFO - 视频URL: https://www.youtube.com/watch?v=JjopZv-RSfM
+2025-05-30 21:10:23,901 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:10:51,874 - INFO - 视频分析完成
+2025-05-30 21:10:51,876 - INFO - 成功解析JSON数据，共有 6 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=JjopZv-RSfM', 'blogger_name': 'Stocks with Josh', 'video_date': '2025-05-29 23:00:32', 'news_event': '联邦法院裁定特朗普的新关税超范围，但随后上诉法院推翻了裁决，重新实施了关税。', 'news_event_date': '2025-05-29', 'author_opinion': '联邦法官最初的裁决（取消关税）曾给市场带来积极提振，但上诉法院迅速推翻裁决，重新实施关税，这种反复无常的局面给投资者造成了困惑。', 'stock_symbol': 'all', 'author_prediction': '看跌', 'impact_timeframe': '未来一周'}
+2025-05-30 21:10:51,894 - INFO - 成功插入 6 条分析结果到数据库。
+2025-05-30 21:10:51,900 - INFO - 开始分析视频: NEW AI Stock Pick for 2025 🚨 NVDA Technicals 🔥Buy or Sell
+2025-05-30 21:10:51,900 - INFO - 视频URL: https://www.youtube.com/watch?v=Ue1jWUTCw9o
+2025-05-30 21:10:51,902 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:12:17,267 - INFO - 视频分析完成
+2025-05-30 21:12:17,335 - INFO - 成功解析JSON数据，共有 6 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=Ue1jWUTCw9o', 'blogger_name': 'Stocks with Josh', 'video_date': '2025-05-29 18:24:14', 'news_event': '市场目前处于多头阵营，且在整个5月持续上涨，七巨头达到高点。', 'news_event_date': '2025-05-31', 'author_opinion': '市场目前处于多头阵营，但已处于高位，需要警惕任何形式的隐形抛售。最好的情况是市场在高位盘整，不损失太多价格，最终在6月重新获得动能。但更可能的是，由于对关税战和通胀的不确定性，会出现获利回吐或回调。', 'stock_symbol': 'all', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:12:17,495 - INFO - 成功插入 6 条分析结果到数据库。
+2025-05-30 21:12:17,519 - INFO - 开始分析视频: 🔥 Bitcoin Conference Bombshells! 💣
+2025-05-30 21:12:17,521 - INFO - 视频URL: https://www.youtube.com/watch?v=GfD88VXtaBQ
+2025-05-30 21:12:17,521 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:12:49,610 - INFO - 视频分析完成
+2025-05-30 21:12:49,615 - INFO - 成功解析JSON数据，共有 4 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=GfD88VXtaBQ', 'blogger_name': 'Stocks with Josh', 'video_date': '2025-05-29 16:33:45', 'news_event': '比特币（Bitcoin）在比特币会议的主题演讲嘉宾（J.D. Vance）发言后出现了抛售。', 'news_event_date': '2025-05-28', 'author_opinion': '作者曾提前警告，比特币在会议主讲人发言后很可能会出现抛售，而实际情况确实如此，比特币价格下跌。', 'stock_symbol': 'none', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-05-30 21:12:49,651 - INFO - 成功插入 4 条分析结果到数据库。
+2025-05-30 21:13:41,746 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:13:41,750 - INFO - YouTube服务构建成功
+2025-05-30 21:13:41,751 - INFO - 服务初始化成功
+2025-05-30 21:13:42,768 - INFO - 找到频道: 'The Average Joe Investor' (ID: UCN9_N18CDKFh2n1rjd41NvQ)
+2025-05-30 21:13:42,789 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:13:42,790 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:13:43,812 - INFO - 获取到日期范围内的视频: 'What if You Sold Weekly Covered Calls on QQQ for 234 Weeks?'，发布时间: 2025-05-29 18:45:02-04:00
+2025-05-30 21:13:43,812 - INFO - 获取到日期范围内的视频: 'What if You Sold Monthly Covered Calls on QQQ for 5 Years?!'，发布时间: 2025-05-28 16:00:37-04:00
+2025-05-30 21:13:43,817 - INFO - 开始分析视频: What if You Sold Weekly Covered Calls on QQQ for 234 Weeks?
+2025-05-30 21:13:43,817 - INFO - 视频URL: https://www.youtube.com/watch?v=eT48eU1vfbE
+2025-05-30 21:13:43,817 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:14:08,188 - INFO - 视频分析完成
+2025-05-30 21:14:08,191 - INFO - 成功解析JSON数据，共有 5 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=eT48eU1vfbE', 'blogger_name': '@AverageJoeInvestor', 'video_date': '2025-05-29 18:45:02', 'news_event': '对过去4.5年（2020年12月至2025年5月）卖出10 Delta周度备兑看涨期权（QQQ）的策略进行回溯测试。', 'news_event_date': 'none', 'author_opinion': '卖出10 Delta的周度备兑看涨期权策略，在期权行权时选择展期（roll）的情况下，在过去4.5年内未能跑赢纳斯达克100指数（QQQ）的总回报。', 'stock_symbol': 'QQQ', 'author_prediction': '看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:14:08,212 - INFO - 成功插入 5 条分析结果到数据库。
+2025-05-30 21:14:08,213 - INFO - 开始分析视频: What if You Sold Monthly Covered Calls on QQQ for 5 Years?!
+2025-05-30 21:14:08,213 - INFO - 视频URL: https://www.youtube.com/watch?v=j4OY5YP1jWU
+2025-05-30 21:14:08,213 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:15:16,673 - INFO - 视频分析完成
+2025-05-30 21:15:16,675 - INFO - 成功解析JSON数据，共有 10 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=j4OY5YP1jWU', 'blogger_name': '@AverageJoeInvestor', 'video_date': '2025-05-28 16:00:37', 'news_event': '对QQQ的备兑看涨期权策略进行回测，历时近4.5年', 'news_event_date': 'none', 'author_opinion': '在这近四年半的时间里，各种策略的最终结果差异不大。', 'stock_symbol': 'QQQ', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-05-30 21:15:16,699 - INFO - 成功插入 10 条分析结果到数据库。
+2025-05-30 21:15:30,544 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-05-30 21:15:30,547 - INFO - YouTube服务构建成功
+2025-05-30 21:15:30,547 - INFO - 服务初始化成功
+2025-05-30 21:15:31,626 - INFO - 找到频道: '美股咖啡館' (ID: UCjrP2TtSTifuRJ76hW2IW1A)
+2025-05-30 21:15:31,666 - INFO - 将 start_date 转换为美东时区: 2025-05-28 00:00:00-04:00
+2025-05-30 21:15:31,666 - INFO - 将 end_date 转换为美东时区: 2025-05-30 23:59:59-04:00
+2025-05-30 21:15:32,239 - INFO - 获取到日期范围内的视频: 'Nvidia宣告無敵：晶片禁令也擋不住逆天成長！NVDA現在還能買嗎？'，发布时间: 2025-05-29 06:34:20-04:00
+2025-05-30 21:15:32,241 - INFO - 开始分析视频: Nvidia宣告無敵：晶片禁令也擋不住逆天成長！NVDA現在還能買嗎？
+2025-05-30 21:15:32,241 - INFO - 视频URL: https://www.youtube.com/watch?v=1d-o7_PhEVw
+2025-05-30 21:15:32,241 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:16:48,127 - INFO - 视频分析完成
+2025-05-30 21:16:48,129 - INFO - 成功解析JSON数据，共有 9 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=1d-o7_PhEVw', 'blogger_name': '@nick_valueinvesting', 'video_date': '2025-05-29 06:34:20', 'news_event': 'NVIDIA (NVDA) 公布了2026财年第一季度（Q1 FY26）财报，业绩大幅超出市场预期，营收、每股收益双双超预期，盘后股价上涨超过5%。', 'news_event_date': '2025-05-28', 'author_opinion': '此次财报表现非常亮眼，远超市场预期，市场情绪偏正面。与上一季度股价下跌的情况形成对比，表明公司不再仅仅是击败预期，而是持续大幅超越预期。', 'stock_symbol': 'NVDA', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一周'}
+2025-05-30 21:16:48,148 - INFO - 成功插入 9 条分析结果到数据库。
+2025-05-30 21:22:49,571 - INFO - 开始分析股票: ['all', 'SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-05-30 21:22:49,573 - INFO - 时间范围: 2025-05-28 到 2025-05-30
+2025-05-30 21:22:49,573 - INFO - 分析日期: 2025-05-30
+2025-05-30 21:22:49,573 - INFO - Gemini 客户端初始化成功
+2025-05-30 21:22:49,573 - INFO - 获取股票 ['all', 'SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA'] 在 2025-05-28 到 2025-05-30 期间的数据
+2025-05-30 21:22:49,579 - INFO - 获取到 185 条原始数据
+2025-05-30 21:22:49,579 - INFO - 分析股票 AAPL (1/9)
+2025-05-30 21:22:49,579 - INFO - 开始分析股票 AAPL 的数据
+2025-05-30 21:22:49,579 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:23:05,091 - INFO - JSON解析成功
+2025-05-30 21:23:05,091 - INFO - 股票 AAPL 分析完成
+2025-05-30 21:23:05,098 - INFO - 股票 AAPL 分析结果已保存，总分: 0.550
+2025-05-30 21:23:05,098 - INFO - 分析股票 AMZN (2/9)
+2025-05-30 21:23:05,099 - INFO - 开始分析股票 AMZN 的数据
+2025-05-30 21:23:05,100 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:23:15,635 - INFO - JSON解析成功
+2025-05-30 21:23:15,637 - INFO - 股票 AMZN 分析完成
+2025-05-30 21:23:15,645 - INFO - 股票 AMZN 分析结果已保存，总分: 0.550
+2025-05-30 21:23:15,646 - INFO - 分析股票 GOOGL (3/9)
+2025-05-30 21:23:15,646 - INFO - 开始分析股票 GOOGL 的数据
+2025-05-30 21:23:15,646 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:23:23,428 - INFO - JSON解析成功
+2025-05-30 21:23:23,430 - INFO - 股票 GOOGL 分析完成
+2025-05-30 21:23:23,436 - INFO - 股票 GOOGL 分析结果已保存，总分: 0.500
+2025-05-30 21:23:23,436 - INFO - 分析股票 META (4/9)
+2025-05-30 21:23:23,436 - INFO - 开始分析股票 META 的数据
+2025-05-30 21:23:23,437 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:23:34,870 - INFO - JSON解析成功
+2025-05-30 21:23:34,872 - INFO - 股票 META 分析完成
+2025-05-30 21:23:34,875 - INFO - 股票 META 分析结果已保存，总分: 0.500
+2025-05-30 21:23:34,876 - INFO - 分析股票 NVDA (5/9)
+2025-05-30 21:23:34,876 - INFO - 开始分析股票 NVDA 的数据
+2025-05-30 21:23:34,876 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:25:53,819 - INFO - JSON解析成功
+2025-05-30 21:25:53,821 - INFO - 股票 NVDA 分析完成
+2025-05-30 21:25:53,845 - INFO - 股票 NVDA 分析结果已保存，总分: 0.560
+2025-05-30 21:25:53,845 - INFO - 分析股票 QQQ (6/9)
+2025-05-30 21:25:53,846 - INFO - 开始分析股票 QQQ 的数据
+2025-05-30 21:25:53,846 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:26:48,508 - INFO - JSON解析成功
+2025-05-30 21:26:48,511 - INFO - 股票 QQQ 分析完成
+2025-05-30 21:26:48,525 - INFO - 股票 QQQ 分析结果已保存，总分: 0.000
+2025-05-30 21:26:48,525 - INFO - 分析股票 SPY (7/9)
+2025-05-30 21:26:48,525 - INFO - 开始分析股票 SPY 的数据
+2025-05-30 21:26:48,526 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:27:33,077 - INFO - JSON解析成功
+2025-05-30 21:27:33,080 - INFO - 股票 SPY 分析完成
+2025-05-30 21:27:33,101 - INFO - 股票 SPY 分析结果已保存，总分: 0.080
+2025-05-30 21:27:33,102 - INFO - 分析股票 TSLA (8/9)
+2025-05-30 21:27:33,103 - INFO - 开始分析股票 TSLA 的数据
+2025-05-30 21:27:33,103 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:28:32,357 - INFO - JSON解析成功
+2025-05-30 21:28:32,361 - INFO - 股票 TSLA 分析完成
+2025-05-30 21:28:32,385 - INFO - 股票 TSLA 分析结果已保存，总分: 0.270
+2025-05-30 21:28:32,385 - INFO - 分析股票 all (9/9)
+2025-05-30 21:28:32,386 - INFO - 开始分析股票 all 的数据
+2025-05-30 21:28:32,386 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:30:55,448 - INFO - JSON解析成功
+2025-05-30 21:30:55,451 - INFO - 股票 all 分析完成
+2025-05-30 21:30:55,477 - INFO - 股票 all 分析结果已保存，总分: 0.050
+2025-05-30 21:30:55,478 - INFO - 分析完成！成功分析 9/9 个股票
+2025-05-30 21:30:55,478 - INFO - 主分析完成！
+2025-05-30 21:56:55,768 - INFO - 开始分析股票: ['all', 'SPY', 'QQQ', 'NVDA', 'TSLA']
+2025-05-30 21:56:55,771 - INFO - 时间范围: 2025-05-29 到 2025-05-30
+2025-05-30 21:56:55,771 - INFO - 分析日期: 2025-05-30
+2025-05-30 21:56:55,771 - INFO - Gemini 客户端初始化成功
+2025-05-30 21:56:55,771 - INFO - 获取股票 ['all', 'SPY', 'QQQ', 'NVDA', 'TSLA'] 在 2025-05-29 到 2025-05-30 期间的数据
+2025-05-30 21:56:55,779 - INFO - 获取到 105 条原始数据
+2025-05-30 21:56:55,780 - INFO - 分析股票 NVDA (1/5)
+2025-05-30 21:56:55,780 - INFO - 开始分析股票 NVDA 的数据
+2025-05-30 21:56:55,780 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:58:07,285 - INFO - JSON解析成功
+2025-05-30 21:58:07,287 - INFO - 股票 NVDA 分析完成
+2025-05-30 21:58:07,301 - INFO - 股票 NVDA 分析结果已保存，总分: 0.440
+2025-05-30 21:58:07,301 - INFO - 分析股票 QQQ (2/5)
+2025-05-30 21:58:07,302 - INFO - 开始分析股票 QQQ 的数据
+2025-05-30 21:58:07,302 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:58:42,980 - INFO - JSON解析成功
+2025-05-30 21:58:42,982 - INFO - 股票 QQQ 分析完成
+2025-05-30 21:58:42,991 - INFO - 股票 QQQ 分析结果已保存，总分: -0.020
+2025-05-30 21:58:42,991 - INFO - 分析股票 SPY (3/5)
+2025-05-30 21:58:42,992 - INFO - 开始分析股票 SPY 的数据
+2025-05-30 21:58:42,992 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:59:20,067 - INFO - JSON解析成功
+2025-05-30 21:59:20,068 - INFO - 股票 SPY 分析完成
+2025-05-30 21:59:20,086 - INFO - 股票 SPY 分析结果已保存，总分: 0.130
+2025-05-30 21:59:20,087 - INFO - 分析股票 TSLA (4/5)
+2025-05-30 21:59:20,088 - INFO - 开始分析股票 TSLA 的数据
+2025-05-30 21:59:20,088 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 21:59:43,145 - INFO - JSON解析成功
+2025-05-30 21:59:43,147 - INFO - 股票 TSLA 分析完成
+2025-05-30 21:59:43,156 - INFO - 股票 TSLA 分析结果已保存，总分: 0.200
+2025-05-30 21:59:43,156 - INFO - 分析股票 all (5/5)
+2025-05-30 21:59:43,157 - INFO - 开始分析股票 all 的数据
+2025-05-30 21:59:43,157 - INFO - AFC is enabled with max remote calls: 10.
+2025-05-30 22:00:39,229 - INFO - JSON解析成功
+2025-05-30 22:00:39,230 - INFO - 股票 all 分析完成
+2025-05-30 22:00:39,251 - INFO - 股票 all 分析结果已保存，总分: 0.065
+2025-05-30 22:00:39,251 - INFO - 分析完成！成功分析 5/5 个股票
+2025-05-30 22:00:39,251 - INFO - 主分析完成！

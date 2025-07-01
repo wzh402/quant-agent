@@ -1,0 +1,1076 @@
+2025-06-27 11:44:43,442 - INFO - 开始每日自动分析流程
+2025-06-27 11:44:43,442 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-27 11:44:43,445 - INFO - 数据库表初始化完成
+2025-06-27 11:44:43,446 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-27 11:44:43,449 - INFO - YouTube服务初始化成功
+2025-06-27 11:44:43,449 - INFO - Gemini客户端初始化成功
+2025-06-27 11:44:43,449 - INFO - YouTube Pipeline 初始化成功
+2025-06-27 11:44:43,517 - INFO - 开始分析时间范围: 2025-06-25 00:00:00 到 2025-06-26 23:59:59
+2025-06-27 11:44:43,517 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-06-27 11:44:43,518 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-06-27 11:44:43,518 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-06-27 11:44:44,398 - INFO - 找到 50 个视频
+2025-06-27 11:44:44,398 - INFO - 获取视频: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 11:44:44,398 - INFO - 获取视频: 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25)
+2025-06-27 11:44:44,399 - INFO - 获取视频: 美股真是专治各种不服啊！NaNa说美股(2025.06.25)
+2025-06-27 11:44:44,399 - INFO - 过滤后取 3 个最新视频
+2025-06-27 11:44:44,463 - INFO - 视频已存储到数据库: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 11:44:44,470 - INFO - 视频 https://www.youtube.com/watch?v=ETuWdwAnxUg 已存在，跳过视频信息存储
+2025-06-27 11:44:44,470 - INFO - 视频已存储到数据库: 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25)
+2025-06-27 11:44:44,474 - INFO - 视频 https://www.youtube.com/watch?v=uIGsLISWnNc 已存在，跳过视频信息存储
+2025-06-27 11:44:44,474 - INFO - 视频已存储到数据库: 美股真是专治各种不服啊！NaNa说美股(2025.06.25)
+2025-06-27 11:44:44,474 - INFO - 频道 @NaNaShuoMeiGu 找到 3 个视频
+2025-06-27 11:44:44,541 - INFO - 开始分析视频: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 11:44:44,541 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 11:45:52,057 - INFO - 视频分析完成
+2025-06-27 11:45:52,061 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=kdrLuHRxmcc",
+        "blogger_name": "@NaNaShuoMeiGu",
+        "video_date": "2025-06-26 17:47:57",
+        "news_event": "标普500指数盘中触及历史新
+2025-06-27 11:45:52,061 - WARNING - 视频 涨得空头都抑郁了！NaNa说美股(2025.06.26) JSON解析失败，第 1 次尝试，准备重新分析
+2025-06-27 11:45:52,062 - INFO - 开始分析视频: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 11:45:52,062 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 11:47:33,332 - INFO - 视频分析完成
+2025-06-27 11:47:33,335 - INFO - 成功解析JSON，提取 26 条记录
+2025-06-27 11:47:33,766 - INFO - 成功插入 26 条分析结果
+2025-06-27 11:47:33,767 - INFO - 视频 涨得空头都抑郁了！NaNa说美股(2025.06.26) 分析完成，共 26 条结果
+2025-06-27 11:48:03,835 - INFO - 视频 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25) 已分析过，跳过
+2025-06-27 11:48:03,856 - INFO - 视频 美股真是专治各种不服啊！NaNa说美股(2025.06.25) 已分析过，跳过
+2025-06-27 11:48:03,856 - INFO - 频道 @NaNaShuoMeiGu 成功分析 3/3 个视频
+2025-06-27 11:48:04,866 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-06-27 11:48:04,868 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-06-27 11:48:04,868 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-06-27 11:48:05,413 - INFO - 找到 50 个视频
+2025-06-27 11:48:05,414 - INFO - 获取视频: 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】
+2025-06-27 11:48:05,414 - INFO - 获取视频: 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。
+2025-06-27 11:48:05,415 - INFO - 过滤后取 2 个最新视频
+2025-06-27 11:48:05,444 - INFO - 视频 https://www.youtube.com/watch?v=tiyBwJZ9Jvg 已存在，跳过视频信息存储
+2025-06-27 11:48:05,445 - INFO - 视频已存储到数据库: 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】
+2025-06-27 11:48:05,453 - INFO - 视频 https://www.youtube.com/watch?v=KiRlLyZiARk 已存在，跳过视频信息存储
+2025-06-27 11:48:05,453 - INFO - 视频已存储到数据库: 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。
+2025-06-27 11:48:05,453 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-06-27 11:48:05,473 - INFO - 视频 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】 已分析过，跳过
+2025-06-27 11:48:05,490 - INFO - 视频 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。 已分析过，跳过
+2025-06-27 11:48:05,490 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-06-27 11:48:06,500 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-06-27 11:48:06,502 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-06-27 11:48:06,502 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-06-27 11:48:06,946 - INFO - 找到 50 个视频
+2025-06-27 11:48:06,947 - INFO - 过滤后取 0 个最新视频
+2025-06-27 11:48:06,948 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-06-27 11:48:07,955 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-06-27 11:48:07,958 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-06-27 11:48:07,959 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-06-27 11:48:08,406 - INFO - 找到 50 个视频
+2025-06-27 11:48:08,406 - INFO - 获取视频: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 11:48:08,406 - INFO - 获取视频: 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！
+2025-06-27 11:48:08,406 - INFO - 获取视频: 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！
+2025-06-27 11:48:08,407 - INFO - 过滤后取 3 个最新视频
+2025-06-27 11:48:08,421 - INFO - 视频已存储到数据库: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 11:48:08,427 - INFO - 视频 https://www.youtube.com/watch?v=cwKwGsW6CnI 已存在，跳过视频信息存储
+2025-06-27 11:48:08,427 - INFO - 视频已存储到数据库: 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！
+2025-06-27 11:48:08,434 - INFO - 视频 https://www.youtube.com/watch?v=gFkgH_TdIw4 已存在，跳过视频信息存储
+2025-06-27 11:48:08,434 - INFO - 视频已存储到数据库: 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！
+2025-06-27 11:48:08,434 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-06-27 11:48:08,458 - INFO - 开始分析视频: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 11:48:08,458 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 11:54:50,106 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-06-27 11:54:50,110 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-06-27 12:05:26,975 - INFO - 开始分析视频: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 12:05:26,979 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:07:10,516 - INFO - 视频分析完成
+2025-06-27 12:07:10,518 - INFO - 成功解析JSON，提取 22 条记录
+2025-06-27 12:07:10,884 - INFO - 成功插入 22 条分析结果
+2025-06-27 12:07:10,885 - INFO - 视频 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！ 分析完成，共 22 条结果
+2025-06-27 12:07:40,946 - INFO - 视频 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！ 已分析过，跳过
+2025-06-27 12:07:40,965 - INFO - 视频 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！ 已分析过，跳过
+2025-06-27 12:07:40,965 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-06-27 12:07:41,975 - INFO - 处理频道: @美股研究社 (5/19)
+2025-06-27 12:07:41,977 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-06-27 12:07:41,977 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-06-27 12:07:43,054 - INFO - 找到 50 个视频
+2025-06-27 12:07:43,055 - INFO - 获取视频: 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？
+2025-06-27 12:07:43,055 - INFO - 获取视频: NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？
+2025-06-27 12:07:43,055 - INFO - 获取视频: 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！
+2025-06-27 12:07:43,056 - INFO - 过滤后取 3 个最新视频
+2025-06-27 12:07:43,091 - INFO - 视频已存储到数据库: 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？
+2025-06-27 12:07:43,096 - INFO - 视频 https://www.youtube.com/watch?v=vTI3s_A1SIU 已存在，跳过视频信息存储
+2025-06-27 12:07:43,097 - INFO - 视频已存储到数据库: NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？
+2025-06-27 12:07:43,102 - INFO - 视频 https://www.youtube.com/watch?v=ETwYs3kQcyw 已存在，跳过视频信息存储
+2025-06-27 12:07:43,103 - INFO - 视频已存储到数据库: 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！
+2025-06-27 12:07:43,103 - INFO - 频道 @美股研究社 找到 3 个视频
+2025-06-27 12:07:43,122 - INFO - 开始分析视频: 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？
+2025-06-27 12:07:43,122 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:09:47,715 - INFO - 视频分析完成
+2025-06-27 12:09:47,718 - INFO - 成功解析JSON，提取 26 条记录
+2025-06-27 12:09:48,070 - INFO - 成功插入 26 条分析结果
+2025-06-27 12:09:48,070 - INFO - 视频 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？ 分析完成，共 26 条结果
+2025-06-27 12:10:18,124 - INFO - 视频 NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？ 已分析过，跳过
+2025-06-27 12:10:18,145 - INFO - 视频 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！ 已分析过，跳过
+2025-06-27 12:10:18,145 - INFO - 频道 @美股研究社 成功分析 3/3 个视频
+2025-06-27 12:10:19,155 - INFO - 处理频道: @TradesMax (6/19)
+2025-06-27 12:10:19,156 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-06-27 12:10:19,156 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-06-27 12:10:19,620 - INFO - 找到 50 个视频
+2025-06-27 12:10:19,621 - INFO - 过滤后取 0 个最新视频
+2025-06-27 12:10:19,621 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-06-27 12:10:20,632 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-06-27 12:10:20,634 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-06-27 12:10:20,634 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-06-27 12:10:21,146 - INFO - 找到 50 个视频
+2025-06-27 12:10:21,146 - INFO - 获取视频: 5支芯片股，终极大比拼！买哪个？
+2025-06-27 12:10:21,147 - INFO - 过滤后取 1 个最新视频
+2025-06-27 12:10:21,164 - INFO - 视频已存储到数据库: 5支芯片股，终极大比拼！买哪个？
+2025-06-27 12:10:21,164 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-06-27 12:10:21,191 - INFO - 开始分析视频: 5支芯片股，终极大比拼！买哪个？
+2025-06-27 12:10:21,191 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:11:45,295 - INFO - 视频分析完成
+2025-06-27 12:11:45,297 - INFO - 成功解析JSON，提取 11 条记录
+2025-06-27 12:11:45,470 - INFO - 成功插入 11 条分析结果
+2025-06-27 12:11:45,471 - INFO - 视频 5支芯片股，终极大比拼！买哪个？ 分析完成，共 11 条结果
+2025-06-27 12:12:15,481 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-06-27 12:12:16,487 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-06-27 12:12:16,492 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-06-27 12:12:16,492 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-06-27 12:12:16,941 - INFO - 找到 50 个视频
+2025-06-27 12:12:16,943 - INFO - 过滤后取 0 个最新视频
+2025-06-27 12:12:16,943 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-06-27 12:12:17,954 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-06-27 12:12:17,955 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-06-27 12:12:17,955 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-06-27 12:12:18,499 - INFO - 找到 50 个视频
+2025-06-27 12:12:18,500 - INFO - 获取视频: 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走
+2025-06-27 12:12:18,500 - INFO - 获取视频: 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？
+2025-06-27 12:12:18,500 - INFO - 获取视频: 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间
+2025-06-27 12:12:18,501 - INFO - 过滤后取 3 个最新视频
+2025-06-27 12:12:18,552 - INFO - 视频已存储到数据库: 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走
+2025-06-27 12:12:18,557 - INFO - 视频 https://www.youtube.com/watch?v=D3SGQ6Y4y3w 已存在，跳过视频信息存储
+2025-06-27 12:12:18,557 - INFO - 视频已存储到数据库: 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？
+2025-06-27 12:12:18,561 - INFO - 视频 https://www.youtube.com/watch?v=FOMXz6LNQCY 已存在，跳过视频信息存储
+2025-06-27 12:12:18,562 - INFO - 视频已存储到数据库: 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间
+2025-06-27 12:12:18,562 - INFO - 频道 @MeiTouNews 找到 3 个视频
+2025-06-27 12:12:18,583 - INFO - 开始分析视频: 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走
+2025-06-27 12:12:18,584 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:14:15,110 - INFO - 视频分析完成
+2025-06-27 12:14:15,112 - INFO - 成功解析JSON，提取 17 条记录
+2025-06-27 12:14:15,363 - INFO - 成功插入 17 条分析结果
+2025-06-27 12:14:15,363 - INFO - 视频 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走 分析完成，共 17 条结果
+2025-06-27 12:14:45,428 - INFO - 视频 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？ 已分析过，跳过
+2025-06-27 12:14:45,446 - INFO - 视频 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间 已分析过，跳过
+2025-06-27 12:14:45,446 - INFO - 频道 @MeiTouNews 成功分析 3/3 个视频
+2025-06-27 12:14:46,456 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-06-27 12:14:46,457 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-06-27 12:14:46,457 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-06-27 12:14:46,880 - INFO - 找到 50 个视频
+2025-06-27 12:14:46,881 - INFO - 获取视频: It’s Over: The Car Market Bubble Just Popped
+2025-06-27 12:14:46,881 - INFO - 获取视频: This Tinder Hack Gets UNLIMITED Matches
+2025-06-27 12:14:46,881 - INFO - 获取视频: I Bought a Tesla Roadster For Only $6k
+2025-06-27 12:14:46,882 - INFO - 过滤后取 3 个最新视频
+2025-06-27 12:14:46,905 - INFO - 视频已存储到数据库: It’s Over: The Car Market Bubble Just Popped
+2025-06-27 12:14:46,910 - INFO - 视频 https://www.youtube.com/watch?v=VCkkIMv0CSA 已存在，跳过视频信息存储
+2025-06-27 12:14:46,911 - INFO - 视频已存储到数据库: This Tinder Hack Gets UNLIMITED Matches
+2025-06-27 12:14:46,917 - INFO - 视频 https://www.youtube.com/watch?v=d4Zt2TMtp6A 已存在，跳过视频信息存储
+2025-06-27 12:14:46,918 - INFO - 视频已存储到数据库: I Bought a Tesla Roadster For Only $6k
+2025-06-27 12:14:46,918 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-06-27 12:14:46,939 - INFO - 开始分析视频: It’s Over: The Car Market Bubble Just Popped
+2025-06-27 12:14:46,939 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:16:19,057 - INFO - 视频分析完成
+2025-06-27 12:16:19,061 - INFO - 成功解析JSON，提取 31 条记录
+2025-06-27 12:16:19,480 - INFO - 成功插入 31 条分析结果
+2025-06-27 12:16:19,480 - INFO - 视频 It’s Over: The Car Market Bubble Just Popped 分析完成，共 31 条结果
+2025-06-27 12:16:49,535 - INFO - 视频 This Tinder Hack Gets UNLIMITED Matches 已分析过，跳过
+2025-06-27 12:16:49,556 - INFO - 视频 I Bought a Tesla Roadster For Only $6k 已分析过，跳过
+2025-06-27 12:16:49,556 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-06-27 12:16:50,566 - INFO - 处理频道: @bellafinance (11/19)
+2025-06-27 12:16:50,567 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-06-27 12:16:50,567 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-06-27 12:16:51,296 - INFO - 找到 50 个视频
+2025-06-27 12:16:51,297 - INFO - 获取视频: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 12:16:51,297 - INFO - 获取视频: 美股，重大变革...！即将面临现时检验！
+2025-06-27 12:16:51,297 - INFO - 获取视频: 利好大爆发...！大戏已经落幕...？牛市如何操作...？
+2025-06-27 12:16:51,298 - INFO - 过滤后取 3 个最新视频
+2025-06-27 12:16:51,311 - INFO - 视频已存储到数据库: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 12:16:51,317 - INFO - 视频 https://www.youtube.com/watch?v=fwmxLkcpzFo 已存在，跳过视频信息存储
+2025-06-27 12:16:51,318 - INFO - 视频已存储到数据库: 美股，重大变革...！即将面临现时检验！
+2025-06-27 12:16:51,324 - INFO - 视频 https://www.youtube.com/watch?v=cu3E770b0j8 已存在，跳过视频信息存储
+2025-06-27 12:16:51,325 - INFO - 视频已存储到数据库: 利好大爆发...！大戏已经落幕...？牛市如何操作...？
+2025-06-27 12:16:51,325 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-06-27 12:16:51,349 - INFO - 开始分析视频: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 12:16:51,349 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:16:56,356 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:16:56,357 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-06-27 12:17:56,367 - INFO - 开始分析视频: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 12:17:56,369 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:20:03,688 - INFO - 视频分析完成
+2025-06-27 12:20:03,691 - INFO - 成功解析JSON，提取 28 条记录
+2025-06-27 12:20:04,068 - INFO - 成功插入 28 条分析结果
+2025-06-27 12:20:04,069 - INFO - 视频 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy 分析完成，共 28 条结果
+2025-06-27 12:20:34,076 - INFO - 视频 美股，重大变革...！即将面临现时检验！ 已分析过，跳过
+2025-06-27 12:20:34,089 - INFO - 视频 利好大爆发...！大戏已经落幕...？牛市如何操作...？ 已分析过，跳过
+2025-06-27 12:20:34,089 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-06-27 12:20:35,099 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-06-27 12:20:35,100 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-06-27 12:20:35,100 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-06-27 12:20:35,617 - INFO - 找到 50 个视频
+2025-06-27 12:20:35,618 - INFO - 获取视频: 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！
+2025-06-27 12:20:35,619 - INFO - 获取视频: Hims & Hers驚傳詐欺狂跌35%：現在買入or先逃再說？| HIMS 緊急更新
+2025-06-27 12:20:35,619 - INFO - 过滤后取 2 个最新视频
+2025-06-27 12:20:35,634 - INFO - 视频已存储到数据库: 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！
+2025-06-27 12:20:35,641 - INFO - 视频 https://www.youtube.com/watch?v=lvaIBu8QXIc 已存在，跳过视频信息存储
+2025-06-27 12:20:35,641 - INFO - 视频已存储到数据库: Hims & Hers驚傳詐欺狂跌35%：現在買入or先逃再說？| HIMS 緊急更新
+2025-06-27 12:20:35,641 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-06-27 12:20:35,666 - INFO - 开始分析视频: 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！
+2025-06-27 12:20:35,666 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:22:06,376 - INFO - 视频分析完成
+2025-06-27 12:22:06,378 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-27 12:22:06,533 - INFO - 成功插入 9 条分析结果
+2025-06-27 12:22:06,533 - INFO - 视频 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！ 分析完成，共 9 条结果
+2025-06-27 12:22:36,587 - INFO - 视频 Hims & Hers驚傳詐欺狂跌35%：現在買入or先逃再說？| HIMS 緊急更新 已分析过，跳过
+2025-06-27 12:22:36,587 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-06-27 12:22:37,597 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-06-27 12:22:37,599 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-27 12:22:37,599 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-27 12:22:38,918 - INFO - 找到 50 个视频
+2025-06-27 12:22:38,918 - INFO - 获取视频: Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks
+2025-06-27 12:22:38,918 - INFO - 获取视频: Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy
+2025-06-27 12:22:38,919 - INFO - 获取视频: Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia
+2025-06-27 12:22:38,919 - INFO - 获取视频: Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews
+2025-06-27 12:22:38,919 - INFO - 获取视频: Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis
+2025-06-27 12:22:38,919 - INFO - 获取视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:22:38,919 - INFO - 获取视频: Should Investors Buy Micron Stock Right Now? | MU Stock Analysis
+2025-06-27 12:22:38,919 - INFO - 获取视频: You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News
+2025-06-27 12:22:38,919 - INFO - 获取视频: Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks
+2025-06-27 12:22:38,920 - INFO - 获取视频: Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks
+2025-06-27 12:22:38,920 - INFO - 获取视频: Huge News for Adobe Stock Investors! | ADBE Stock Analysis
+2025-06-27 12:22:38,920 - INFO - 获取视频: Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis
+2025-06-27 12:22:38,920 - INFO - 获取视频: Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock
+2025-06-27 12:22:38,920 - INFO - 获取视频: Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve
+2025-06-27 12:22:38,920 - INFO - 获取视频: Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks
+2025-06-27 12:22:38,920 - INFO - 获取视频: Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis
+2025-06-27 12:22:38,920 - INFO - 获取视频: Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut
+2025-06-27 12:22:38,921 - INFO - 获取视频: Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis
+2025-06-27 12:22:38,921 - INFO - 获取视频: Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law!
+2025-06-27 12:22:38,921 - INFO - 获取视频: Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News
+2025-06-27 12:22:38,921 - INFO - 获取视频: Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl
+2025-06-27 12:22:38,921 - INFO - 获取视频: Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing
+2025-06-27 12:22:38,921 - INFO - 获取视频: Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock
+2025-06-27 12:22:38,921 - INFO - 获取视频: Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock
+2025-06-27 12:22:38,922 - INFO - 过滤后取 24 个最新视频
+2025-06-27 12:22:38,935 - INFO - 视频已存储到数据库: Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks
+2025-06-27 12:22:38,943 - INFO - 视频已存储到数据库: Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy
+2025-06-27 12:22:38,950 - INFO - 视频已存储到数据库: Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia
+2025-06-27 12:22:38,957 - INFO - 视频已存储到数据库: Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews
+2025-06-27 12:22:38,963 - INFO - 视频已存储到数据库: Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis
+2025-06-27 12:22:38,968 - INFO - 视频已存储到数据库: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:22:38,973 - INFO - 视频已存储到数据库: Should Investors Buy Micron Stock Right Now? | MU Stock Analysis
+2025-06-27 12:22:38,979 - INFO - 视频已存储到数据库: You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News
+2025-06-27 12:22:38,983 - INFO - 视频已存储到数据库: Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks
+2025-06-27 12:22:38,987 - INFO - 视频已存储到数据库: Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks
+2025-06-27 12:22:38,992 - INFO - 视频已存储到数据库: Huge News for Adobe Stock Investors! | ADBE Stock Analysis
+2025-06-27 12:22:38,995 - INFO - 视频已存储到数据库: Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis
+2025-06-27 12:22:38,998 - INFO - 视频 https://www.youtube.com/watch?v=krvrWdWHZRg 已存在，跳过视频信息存储
+2025-06-27 12:22:38,999 - INFO - 视频已存储到数据库: Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock
+2025-06-27 12:22:39,002 - INFO - 视频 https://www.youtube.com/watch?v=5T1JV3td8mk 已存在，跳过视频信息存储
+2025-06-27 12:22:39,002 - INFO - 视频已存储到数据库: Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve
+2025-06-27 12:22:39,005 - INFO - 视频 https://www.youtube.com/watch?v=r9r7QIx897M 已存在，跳过视频信息存储
+2025-06-27 12:22:39,005 - INFO - 视频已存储到数据库: Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks
+2025-06-27 12:22:39,008 - INFO - 视频 https://www.youtube.com/watch?v=E9hbOXcF4MM 已存在，跳过视频信息存储
+2025-06-27 12:22:39,008 - INFO - 视频已存储到数据库: Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis
+2025-06-27 12:22:39,011 - INFO - 视频 https://www.youtube.com/watch?v=vtnGBkhkJLY 已存在，跳过视频信息存储
+2025-06-27 12:22:39,011 - INFO - 视频已存储到数据库: Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut
+2025-06-27 12:22:39,013 - INFO - 视频 https://www.youtube.com/watch?v=fhz0SkpRoDc 已存在，跳过视频信息存储
+2025-06-27 12:22:39,014 - INFO - 视频已存储到数据库: Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis
+2025-06-27 12:22:39,016 - INFO - 视频 https://www.youtube.com/watch?v=fT2vxIJERR8 已存在，跳过视频信息存储
+2025-06-27 12:22:39,017 - INFO - 视频已存储到数据库: Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law!
+2025-06-27 12:22:39,020 - INFO - 视频 https://www.youtube.com/watch?v=6Jzfx99sqmQ 已存在，跳过视频信息存储
+2025-06-27 12:22:39,020 - INFO - 视频已存储到数据库: Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News
+2025-06-27 12:22:39,022 - INFO - 视频 https://www.youtube.com/watch?v=26U42nbJX-U 已存在，跳过视频信息存储
+2025-06-27 12:22:39,023 - INFO - 视频已存储到数据库: Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl
+2025-06-27 12:22:39,025 - INFO - 视频 https://www.youtube.com/watch?v=O_6ut_0r0B8 已存在，跳过视频信息存储
+2025-06-27 12:22:39,025 - INFO - 视频已存储到数据库: Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing
+2025-06-27 12:22:39,028 - INFO - 视频 https://www.youtube.com/watch?v=6kH9Kcd7nGo 已存在，跳过视频信息存储
+2025-06-27 12:22:39,029 - INFO - 视频已存储到数据库: Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock
+2025-06-27 12:22:39,031 - INFO - 视频 https://www.youtube.com/watch?v=pnyZEWtJ6ZA 已存在，跳过视频信息存储
+2025-06-27 12:22:39,031 - INFO - 视频已存储到数据库: Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock
+2025-06-27 12:22:39,031 - INFO - 频道 @parkevtatevosiancfa9544 找到 24 个视频
+2025-06-27 12:22:39,044 - INFO - 开始分析视频: Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks
+2025-06-27 12:22:39,044 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:23:16,708 - INFO - 视频分析完成
+2025-06-27 12:23:16,710 - INFO - 成功解析JSON，提取 5 条记录
+2025-06-27 12:23:16,818 - INFO - 成功插入 5 条分析结果
+2025-06-27 12:23:16,818 - INFO - 视频 Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks 分析完成，共 5 条结果
+2025-06-27 12:23:46,864 - INFO - 开始分析视频: Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy
+2025-06-27 12:23:46,864 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:24:16,573 - INFO - 视频分析完成
+2025-06-27 12:24:16,575 - INFO - 成功解析JSON，提取 10 条记录
+2025-06-27 12:24:16,742 - INFO - 成功插入 10 条分析结果
+2025-06-27 12:24:16,743 - INFO - 视频 Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy 分析完成，共 10 条结果
+2025-06-27 12:24:46,798 - INFO - 开始分析视频: Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia
+2025-06-27 12:24:46,798 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:25:10,852 - INFO - 视频分析完成
+2025-06-27 12:25:10,853 - INFO - 成功解析JSON，提取 8 条记录
+2025-06-27 12:25:10,995 - INFO - 成功插入 8 条分析结果
+2025-06-27 12:25:10,995 - INFO - 视频 Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia 分析完成，共 8 条结果
+2025-06-27 12:25:41,044 - INFO - 开始分析视频: Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews
+2025-06-27 12:25:41,045 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:26:05,802 - INFO - 视频分析完成
+2025-06-27 12:26:05,803 - INFO - 成功解析JSON，提取 4 条记录
+2025-06-27 12:26:05,896 - INFO - 成功插入 4 条分析结果
+2025-06-27 12:26:05,896 - INFO - 视频 Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews 分析完成，共 4 条结果
+2025-06-27 12:26:35,962 - INFO - 开始分析视频: Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis
+2025-06-27 12:26:35,962 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:28:00,277 - INFO - 视频分析完成
+2025-06-27 12:28:00,280 - INFO - 成功解析JSON，提取 17 条记录
+2025-06-27 12:28:00,534 - INFO - 成功插入 17 条分析结果
+2025-06-27 12:28:00,535 - INFO - 视频 Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis 分析完成，共 17 条结果
+2025-06-27 12:28:30,599 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:28:30,600 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:28:35,606 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:28:35,607 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-06-27 12:29:35,614 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:29:35,615 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:29:40,621 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:29:40,622 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 120.0秒后重试
+2025-06-27 12:31:40,632 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:31:40,636 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:31:44,160 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:31:44,161 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:31:44,161 - WARNING - 视频 Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis 分析失败，第 1 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:31:44,161 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:31:44,161 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:31:49,168 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:31:49,169 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-06-27 12:32:49,180 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:32:49,183 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:32:52,268 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:32:52,268 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 120.0秒后重试
+2025-06-27 12:34:52,274 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:34:52,276 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:34:55,447 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:34:55,447 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:34:55,448 - WARNING - 视频 Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis 分析失败，第 2 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:34:55,448 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:34:55,448 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:35:00,454 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-27 12:35:00,454 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-06-27 12:36:00,461 - INFO - 开始分析视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 12:36:00,471 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:36:35,522 - INFO - 视频分析完成
+2025-06-27 12:36:35,524 - INFO - 成功解析JSON，提取 5 条记录
+2025-06-27 12:36:35,674 - INFO - 成功插入 5 条分析结果
+2025-06-27 12:36:35,674 - INFO - 视频 Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis 分析完成，共 5 条结果
+2025-06-27 12:37:05,742 - INFO - 开始分析视频: Should Investors Buy Micron Stock Right Now? | MU Stock Analysis
+2025-06-27 12:37:05,742 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:38:17,595 - INFO - 视频分析完成
+2025-06-27 12:38:17,596 - INFO - 成功解析JSON，提取 22 条记录
+2025-06-27 12:38:17,914 - INFO - 成功插入 22 条分析结果
+2025-06-27 12:38:17,914 - INFO - 视频 Should Investors Buy Micron Stock Right Now? | MU Stock Analysis 分析完成，共 22 条结果
+2025-06-27 12:38:47,959 - INFO - 开始分析视频: You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News
+2025-06-27 12:38:47,959 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:39:36,464 - INFO - 视频分析完成
+2025-06-27 12:39:36,465 - INFO - 成功解析JSON，提取 10 条记录
+2025-06-27 12:39:36,638 - INFO - 成功插入 10 条分析结果
+2025-06-27 12:39:36,639 - INFO - 视频 You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News 分析完成，共 10 条结果
+2025-06-27 12:40:06,684 - INFO - 开始分析视频: Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks
+2025-06-27 12:40:06,685 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:40:36,366 - INFO - 视频分析完成
+2025-06-27 12:40:36,367 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-27 12:40:36,506 - INFO - 成功插入 7 条分析结果
+2025-06-27 12:40:36,506 - INFO - 视频 Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks 分析完成，共 7 条结果
+2025-06-27 12:41:06,566 - INFO - 开始分析视频: Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks
+2025-06-27 12:41:06,566 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:41:37,914 - INFO - 视频分析完成
+2025-06-27 12:41:37,915 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-27 12:41:38,078 - INFO - 成功插入 9 条分析结果
+2025-06-27 12:41:38,078 - INFO - 视频 Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks 分析完成，共 9 条结果
+2025-06-27 12:42:08,144 - INFO - 开始分析视频: Huge News for Adobe Stock Investors! | ADBE Stock Analysis
+2025-06-27 12:42:08,145 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:42:49,954 - INFO - 视频分析完成
+2025-06-27 12:42:49,955 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-27 12:42:50,117 - INFO - 成功插入 9 条分析结果
+2025-06-27 12:42:50,117 - INFO - 视频 Huge News for Adobe Stock Investors! | ADBE Stock Analysis 分析完成，共 9 条结果
+2025-06-27 12:43:20,162 - INFO - 开始分析视频: Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis
+2025-06-27 12:43:20,162 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:43:57,897 - INFO - 视频分析完成
+2025-06-27 12:43:57,899 - INFO - 成功解析JSON，提取 5 条记录
+2025-06-27 12:43:58,012 - INFO - 成功插入 5 条分析结果
+2025-06-27 12:43:58,012 - INFO - 视频 Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis 分析完成，共 5 条结果
+2025-06-27 12:44:28,080 - INFO - 视频 Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock 已分析过，跳过
+2025-06-27 12:44:28,098 - INFO - 视频 Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve 已分析过，跳过
+2025-06-27 12:44:28,113 - INFO - 视频 Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks 已分析过，跳过
+2025-06-27 12:44:28,126 - INFO - 视频 Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis 已分析过，跳过
+2025-06-27 12:44:28,139 - INFO - 视频 Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut 已分析过，跳过
+2025-06-27 12:44:28,157 - INFO - 视频 Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis 已分析过，跳过
+2025-06-27 12:44:28,169 - INFO - 视频 Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law! 已分析过，跳过
+2025-06-27 12:44:28,182 - INFO - 视频 Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News 已分析过，跳过
+2025-06-27 12:44:28,194 - INFO - 视频 Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl 已分析过，跳过
+2025-06-27 12:44:28,206 - INFO - 视频 Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing 已分析过，跳过
+2025-06-27 12:44:28,219 - INFO - 视频 Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock 已分析过，跳过
+2025-06-27 12:44:28,231 - INFO - 视频 Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock 已分析过，跳过
+2025-06-27 12:44:28,231 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 24/24 个视频
+2025-06-27 12:44:29,241 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-06-27 12:44:29,242 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-06-27 12:44:29,242 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-06-27 12:44:31,321 - INFO - 找到 50 个视频
+2025-06-27 12:44:31,322 - INFO - 获取视频: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 12:44:31,323 - INFO - 获取视频: From Drift to Lift: Spotting Breakouts Before Momentum Hits
+2025-06-27 12:44:31,323 - INFO - 获取视频: OptionsPlay: Find Highest Probability Counter-Trend  Setups
+2025-06-27 12:44:31,323 - INFO - 获取视频: How to Use Fibonacci Retracements to Spot Key Levels
+2025-06-27 12:44:31,324 - INFO - 过滤后取 4 个最新视频
+2025-06-27 12:44:31,361 - INFO - 视频已存储到数据库: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 12:44:31,365 - INFO - 视频 https://www.youtube.com/watch?v=i88wy-LJOGY 已存在，跳过视频信息存储
+2025-06-27 12:44:31,365 - INFO - 视频已存储到数据库: From Drift to Lift: Spotting Breakouts Before Momentum Hits
+2025-06-27 12:44:31,370 - INFO - 视频 https://www.youtube.com/watch?v=9wlWKC1hRf4 已存在，跳过视频信息存储
+2025-06-27 12:44:31,370 - INFO - 视频已存储到数据库: OptionsPlay: Find Highest Probability Counter-Trend  Setups
+2025-06-27 12:44:31,375 - INFO - 视频 https://www.youtube.com/watch?v=AvyYEyidaPs 已存在，跳过视频信息存储
+2025-06-27 12:44:31,375 - INFO - 视频已存储到数据库: How to Use Fibonacci Retracements to Spot Key Levels
+2025-06-27 12:44:31,375 - INFO - 频道 @StockChartsTV 找到 4 个视频
+2025-06-27 12:44:31,392 - INFO - 开始分析视频: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 12:44:31,392 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:45:54,231 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-06-27 12:45:54,233 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-06-27 12:55:32,612 - INFO - 开始分析视频: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 12:55:32,613 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:56:39,273 - INFO - 视频分析完成
+2025-06-27 12:56:39,275 - INFO - 成功解析JSON，提取 10 条记录
+2025-06-27 12:56:41,170 - INFO - 成功插入 10 条分析结果
+2025-06-27 12:56:41,187 - INFO - 视频 NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard 分析完成，共 10 条结果
+2025-06-27 12:57:11,304 - INFO - 视频 From Drift to Lift: Spotting Breakouts Before Momentum Hits 已分析过，跳过
+2025-06-27 12:57:11,322 - INFO - 视频 OptionsPlay: Find Highest Probability Counter-Trend  Setups 已分析过，跳过
+2025-06-27 12:57:11,336 - INFO - 视频 How to Use Fibonacci Retracements to Spot Key Levels 已分析过，跳过
+2025-06-27 12:57:11,336 - INFO - 频道 @StockChartsTV 成功分析 4/4 个视频
+2025-06-27 12:57:12,342 - INFO - 处理频道: @claytrader (15/19)
+2025-06-27 12:57:12,344 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-06-27 12:57:12,344 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-06-27 12:57:32,582 - INFO - 找到 50 个视频
+2025-06-27 12:57:32,584 - INFO - 过滤后取 0 个最新视频
+2025-06-27 12:57:32,584 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-06-27 12:57:33,594 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-06-27 12:57:33,597 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-06-27 12:57:33,597 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-06-27 12:57:34,455 - INFO - 找到 50 个视频
+2025-06-27 12:57:34,455 - INFO - 获取视频: 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water.
+2025-06-27 12:57:34,456 - INFO - 获取视频: Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today
+2025-06-27 12:57:34,456 - INFO - 获取视频: SwingTrader Status Update: July 1, 2025
+2025-06-27 12:57:34,456 - INFO - 获取视频: Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today
+2025-06-27 12:57:34,456 - INFO - 获取视频: 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket
+2025-06-27 12:57:34,457 - INFO - 获取视频: Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today
+2025-06-27 12:57:34,457 - INFO - 过滤后取 6 个最新视频
+2025-06-27 12:57:34,505 - INFO - 视频已存储到数据库: 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water.
+2025-06-27 12:57:34,511 - INFO - 视频已存储到数据库: Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today
+2025-06-27 12:57:34,516 - INFO - 视频已存储到数据库: SwingTrader Status Update: July 1, 2025
+2025-06-27 12:57:34,520 - INFO - 视频 https://www.youtube.com/watch?v=G7M1M8Gohiw 已存在，跳过视频信息存储
+2025-06-27 12:57:34,520 - INFO - 视频已存储到数据库: Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today
+2025-06-27 12:57:34,524 - INFO - 视频 https://www.youtube.com/watch?v=slCIw_0Kcc0 已存在，跳过视频信息存储
+2025-06-27 12:57:34,524 - INFO - 视频已存储到数据库: 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket
+2025-06-27 12:57:34,528 - INFO - 视频 https://www.youtube.com/watch?v=NspoDhsCbKk 已存在，跳过视频信息存储
+2025-06-27 12:57:34,528 - INFO - 视频已存储到数据库: Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today
+2025-06-27 12:57:34,528 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-06-27 12:57:34,551 - INFO - 开始分析视频: 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water.
+2025-06-27 12:57:34,551 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 12:57:58,970 - INFO - 视频分析完成
+2025-06-27 12:57:58,972 - INFO - 成功解析JSON，提取 4 条记录
+2025-06-27 12:57:59,066 - INFO - 成功插入 4 条分析结果
+2025-06-27 12:57:59,066 - INFO - 视频 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water. 分析完成，共 4 条结果
+2025-06-27 12:58:29,121 - INFO - 开始分析视频: Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today
+2025-06-27 12:58:29,121 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 13:00:38,779 - INFO - 视频分析完成
+2025-06-27 13:00:38,782 - INFO - 成功解析JSON，提取 21 条记录
+2025-06-27 13:00:39,086 - INFO - 成功插入 21 条分析结果
+2025-06-27 13:00:39,086 - INFO - 视频 Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today 分析完成，共 21 条结果
+2025-06-27 13:01:09,151 - INFO - 开始分析视频: SwingTrader Status Update: July 1, 2025
+2025-06-27 13:01:09,152 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 13:01:46,362 - INFO - 视频分析完成
+2025-06-27 13:01:46,365 - INFO - 成功解析JSON，提取 15 条记录
+2025-06-27 13:01:46,599 - INFO - 成功插入 15 条分析结果
+2025-06-27 13:01:46,599 - INFO - 视频 SwingTrader Status Update: July 1, 2025 分析完成，共 15 条结果
+2025-06-27 13:02:16,669 - INFO - 视频 Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today 已分析过，跳过
+2025-06-27 13:02:16,688 - INFO - 视频 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket 已分析过，跳过
+2025-06-27 13:02:16,702 - INFO - 视频 Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today 已分析过，跳过
+2025-06-27 13:02:16,702 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-06-27 13:02:17,712 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-06-27 13:02:17,713 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-06-27 13:02:17,713 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-06-27 13:02:18,632 - INFO - 找到 50 个视频
+2025-06-27 13:02:18,633 - INFO - 获取视频: Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx
+2025-06-27 13:02:18,633 - INFO - 获取视频: 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍
+2025-06-27 13:02:18,634 - INFO - 获取视频: ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉
+2025-06-27 13:02:18,634 - INFO - 获取视频: Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks
+2025-06-27 13:02:18,634 - INFO - 获取视频: 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔
+2025-06-27 13:02:18,634 - INFO - 获取视频: 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬
+2025-06-27 13:02:18,634 - INFO - 获取视频: Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx
+2025-06-27 13:02:18,634 - INFO - 获取视频: 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️
+2025-06-27 13:02:18,634 - INFO - 获取视频: 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨
+2025-06-27 13:02:18,635 - INFO - 过滤后取 9 个最新视频
+2025-06-27 13:02:18,667 - INFO - 视频已存储到数据库: Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx
+2025-06-27 13:02:18,674 - INFO - 视频已存储到数据库: 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍
+2025-06-27 13:02:18,680 - INFO - 视频已存储到数据库: ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉
+2025-06-27 13:02:18,685 - INFO - 视频 https://www.youtube.com/watch?v=LSj_YVkaUkY 已存在，跳过视频信息存储
+2025-06-27 13:02:18,685 - INFO - 视频已存储到数据库: Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks
+2025-06-27 13:02:18,689 - INFO - 视频 https://www.youtube.com/watch?v=PW4XJQ8LPv4 已存在，跳过视频信息存储
+2025-06-27 13:02:18,689 - INFO - 视频已存储到数据库: 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔
+2025-06-27 13:02:18,693 - INFO - 视频 https://www.youtube.com/watch?v=zNH5IkRZqRA 已存在，跳过视频信息存储
+2025-06-27 13:02:18,693 - INFO - 视频已存储到数据库: 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬
+2025-06-27 13:02:18,696 - INFO - 视频 https://www.youtube.com/watch?v=MzX6GQfGvTE 已存在，跳过视频信息存储
+2025-06-27 13:02:18,697 - INFO - 视频已存储到数据库: Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx
+2025-06-27 13:02:18,700 - INFO - 视频 https://www.youtube.com/watch?v=a_r7fnxO8Hc 已存在，跳过视频信息存储
+2025-06-27 13:02:18,700 - INFO - 视频已存储到数据库: 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️
+2025-06-27 13:02:18,704 - INFO - 视频 https://www.youtube.com/watch?v=5h796-faAmY 已存在，跳过视频信息存储
+2025-06-27 13:02:18,704 - INFO - 视频已存储到数据库: 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨
+2025-06-27 13:02:18,704 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-06-27 13:02:18,718 - INFO - 开始分析视频: Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx
+2025-06-27 13:02:18,718 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 13:03:30,404 - INFO - 视频分析完成
+2025-06-27 13:03:30,407 - INFO - 成功解析JSON，提取 6 条记录
+2025-06-27 13:03:30,522 - INFO - 成功插入 6 条分析结果
+2025-06-27 13:03:30,522 - INFO - 视频 Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx 分析完成，共 6 条结果
+2025-06-27 13:04:00,561 - INFO - 开始分析视频: 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍
+2025-06-27 13:04:00,561 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 13:04:21,190 - INFO - 视频分析完成
+2025-06-27 13:04:21,191 - INFO - 成功解析JSON，提取 3 条记录
+2025-06-27 13:04:21,264 - INFO - 成功插入 3 条分析结果
+2025-06-27 13:04:21,264 - INFO - 视频 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍 分析完成，共 3 条结果
+2025-06-27 13:04:51,321 - INFO - 开始分析视频: ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉
+2025-06-27 13:04:51,321 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 13:05:06,801 - INFO - 视频分析完成
+2025-06-27 13:05:06,802 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-27 13:05:06,848 - INFO - 成功插入 1 条分析结果
+2025-06-27 13:05:06,848 - INFO - 视频 ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉 分析完成，共 1 条结果
+2025-06-27 13:05:36,904 - INFO - 视频 Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks 已分析过，跳过
+2025-06-27 13:05:36,925 - INFO - 视频 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔 已分析过，跳过
+2025-06-27 13:05:36,942 - INFO - 视频 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬 已分析过，跳过
+2025-06-27 13:05:36,956 - INFO - 视频 Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx 已分析过，跳过
+2025-06-27 13:05:36,969 - INFO - 视频 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️ 已分析过，跳过
+2025-06-27 13:05:36,982 - INFO - 视频 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨 已分析过，跳过
+2025-06-27 13:05:36,982 - INFO - 频道 @StockswithJosh 成功分析 9/9 个视频
+2025-06-27 13:05:37,993 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-06-27 13:05:37,993 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-27 13:05:37,993 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-27 13:05:38,443 - INFO - 找到 50 个视频
+2025-06-27 13:05:38,443 - INFO - 获取视频: Stock Market After Hours: NEW ALL TIME HIGHS
+2025-06-27 13:05:38,443 - INFO - 获取视频: 3 Stocks I just ADDED to my Portfolio
+2025-06-27 13:05:38,445 - INFO - 过滤后取 2 个最新视频
+2025-06-27 13:05:38,459 - INFO - 视频 https://www.youtube.com/watch?v=Fr68_uKiwjc 已存在，跳过视频信息存储
+2025-06-27 13:05:38,459 - INFO - 视频已存储到数据库: Stock Market After Hours: NEW ALL TIME HIGHS
+2025-06-27 13:05:38,465 - INFO - 视频 https://www.youtube.com/watch?v=5afJcceXeiM 已存在，跳过视频信息存储
+2025-06-27 13:05:38,465 - INFO - 视频已存储到数据库: 3 Stocks I just ADDED to my Portfolio
+2025-06-27 13:05:38,465 - INFO - 频道 @MarkRoussinCPA 找到 2 个视频
+2025-06-27 13:05:38,490 - INFO - 视频 Stock Market After Hours: NEW ALL TIME HIGHS 已分析过，跳过
+2025-06-27 13:05:38,509 - INFO - 视频 3 Stocks I just ADDED to my Portfolio 已分析过，跳过
+2025-06-27 13:05:38,509 - INFO - 频道 @MarkRoussinCPA 成功分析 2/2 个视频
+2025-06-27 13:05:39,519 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-06-27 13:05:39,521 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-06-27 13:05:39,521 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-06-27 13:05:40,081 - INFO - 找到 50 个视频
+2025-06-27 13:05:40,081 - INFO - 获取视频: Does Selling Daily Covered Calls Beat the Index? (30 Delta)
+2025-06-27 13:05:40,082 - INFO - 过滤后取 1 个最新视频
+2025-06-27 13:05:40,091 - INFO - 视频 https://www.youtube.com/watch?v=iwKAlX0zW3Q 已存在，跳过视频信息存储
+2025-06-27 13:05:40,091 - INFO - 视频已存储到数据库: Does Selling Daily Covered Calls Beat the Index? (30 Delta)
+2025-06-27 13:05:40,091 - INFO - 频道 @AverageJoeInvestor 找到 1 个视频
+2025-06-27 13:05:40,120 - INFO - 视频 Does Selling Daily Covered Calls Beat the Index? (30 Delta) 已分析过，跳过
+2025-06-27 13:05:40,120 - INFO - 频道 @AverageJoeInvestor 成功分析 1/1 个视频
+2025-06-27 13:05:41,123 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-06-27 13:05:41,123 - INFO - YouTube视频分析完成
+2025-06-27 13:05:41,123 - INFO - 跳过主分析和结果报告生成
+2025-06-27 13:05:41,123 - INFO - 每日自动分析流程完成！
+2025-06-27 18:38:53,362 - INFO - 开始每日自动分析流程
+2025-06-27 18:38:53,364 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-27 18:38:53,367 - INFO - 数据库表初始化完成
+2025-06-27 18:38:53,368 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-27 18:38:53,370 - INFO - YouTube服务初始化成功
+2025-06-27 18:38:53,370 - INFO - Gemini客户端初始化成功
+2025-06-27 18:38:53,370 - INFO - YouTube Pipeline 初始化成功
+2025-06-27 18:38:53,443 - INFO - 开始分析时间范围: 2025-06-26 00:00:00 到 2025-06-27 23:59:59
+2025-06-27 18:38:53,443 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-06-27 18:38:53,444 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-06-27 18:38:53,444 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-06-27 18:38:54,074 - INFO - 找到 50 个视频
+2025-06-27 18:38:54,075 - INFO - 获取视频: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 18:38:54,075 - INFO - 获取视频: 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25)
+2025-06-27 18:38:54,075 - INFO - 获取视频: 美股真是专治各种不服啊！NaNa说美股(2025.06.25)
+2025-06-27 18:38:54,076 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:38:54,134 - INFO - 视频 https://www.youtube.com/watch?v=kdrLuHRxmcc 已存在，跳过视频信息存储
+2025-06-27 18:38:54,134 - INFO - 视频已存储到数据库: 涨得空头都抑郁了！NaNa说美股(2025.06.26)
+2025-06-27 18:38:54,138 - INFO - 视频 https://www.youtube.com/watch?v=ETuWdwAnxUg 已存在，跳过视频信息存储
+2025-06-27 18:38:54,138 - INFO - 视频已存储到数据库: 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25)
+2025-06-27 18:38:54,142 - INFO - 视频 https://www.youtube.com/watch?v=uIGsLISWnNc 已存在，跳过视频信息存储
+2025-06-27 18:38:54,143 - INFO - 视频已存储到数据库: 美股真是专治各种不服啊！NaNa说美股(2025.06.25)
+2025-06-27 18:38:54,143 - INFO - 频道 @NaNaShuoMeiGu 找到 3 个视频
+2025-06-27 18:38:54,203 - INFO - 视频 涨得空头都抑郁了！NaNa说美股(2025.06.26) 已分析过，跳过
+2025-06-27 18:38:54,216 - INFO - 视频 不知不觉我跟了这节奏😡😭~~~NaNa说美股(2025.06.25) 已分析过，跳过
+2025-06-27 18:38:54,230 - INFO - 视频 美股真是专治各种不服啊！NaNa说美股(2025.06.25) 已分析过，跳过
+2025-06-27 18:38:54,230 - INFO - 频道 @NaNaShuoMeiGu 成功分析 3/3 个视频
+2025-06-27 18:38:55,235 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-06-27 18:38:55,237 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-06-27 18:38:55,237 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-06-27 18:38:55,748 - INFO - 找到 50 个视频
+2025-06-27 18:38:55,748 - INFO - 获取视频: 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】
+2025-06-27 18:38:55,749 - INFO - 获取视频: 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。
+2025-06-27 18:38:55,749 - INFO - 过滤后取 2 个最新视频
+2025-06-27 18:38:55,759 - INFO - 视频 https://www.youtube.com/watch?v=tiyBwJZ9Jvg 已存在，跳过视频信息存储
+2025-06-27 18:38:55,760 - INFO - 视频已存储到数据库: 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】
+2025-06-27 18:38:55,768 - INFO - 视频 https://www.youtube.com/watch?v=KiRlLyZiARk 已存在，跳过视频信息存储
+2025-06-27 18:38:55,768 - INFO - 视频已存储到数据库: 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。
+2025-06-27 18:38:55,769 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-06-27 18:38:55,797 - INFO - 视频 美股：机构擦黑板，更新标普目标价。特斯拉两连跌，英伟达王者归来。【2025-06-25】 已分析过，跳过
+2025-06-27 18:38:55,817 - INFO - 视频 美股：ARK抛售，CRCL终于开跌，鲍威尔国会证词。 已分析过，跳过
+2025-06-27 18:38:55,817 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-06-27 18:38:56,822 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-06-27 18:38:56,824 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-06-27 18:38:56,824 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-06-27 18:38:57,345 - INFO - 找到 50 个视频
+2025-06-27 18:38:57,345 - INFO - 过滤后取 0 个最新视频
+2025-06-27 18:38:57,345 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-06-27 18:38:58,350 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-06-27 18:38:58,351 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-06-27 18:38:58,351 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-06-27 18:38:58,693 - INFO - 找到 50 个视频
+2025-06-27 18:38:58,693 - INFO - 获取视频: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 18:38:58,693 - INFO - 获取视频: 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！
+2025-06-27 18:38:58,693 - INFO - 获取视频: 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！
+2025-06-27 18:38:58,694 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:38:58,703 - INFO - 视频 https://www.youtube.com/watch?v=pmysyjRR170 已存在，跳过视频信息存储
+2025-06-27 18:38:58,704 - INFO - 视频已存储到数据库: 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！
+2025-06-27 18:38:58,714 - INFO - 视频 https://www.youtube.com/watch?v=cwKwGsW6CnI 已存在，跳过视频信息存储
+2025-06-27 18:38:58,715 - INFO - 视频已存储到数据库: 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！
+2025-06-27 18:38:58,723 - INFO - 视频 https://www.youtube.com/watch?v=gFkgH_TdIw4 已存在，跳过视频信息存储
+2025-06-27 18:38:58,723 - INFO - 视频已存储到数据库: 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！
+2025-06-27 18:38:58,723 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-06-27 18:38:58,746 - INFO - 视频 美股 NVDA、AMD、MRVL大涨后，谁会接过半导体大旗？哎，TSLA你们太快了！NKE暴涨，谨慎追高！ 已分析过，跳过
+2025-06-27 18:38:58,767 - INFO - 视频 美股 机构推动标普500突破！NVDA老Baby回来了！TSLA让他们再忙两天！AAPL、MU、GOOG！ 已分析过，跳过
+2025-06-27 18:38:58,782 - INFO - 视频 美股 TSLA持仓计划更新！NVDA何时起飞？SOXX即将变盘！AMD、MRVL、ASML！ 已分析过，跳过
+2025-06-27 18:38:58,782 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-06-27 18:38:59,787 - INFO - 处理频道: @美股研究社 (5/19)
+2025-06-27 18:38:59,789 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-06-27 18:38:59,789 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-06-27 18:39:00,624 - INFO - 找到 50 个视频
+2025-06-27 18:39:00,624 - INFO - 获取视频: 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？
+2025-06-27 18:39:00,624 - INFO - 获取视频: NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？
+2025-06-27 18:39:00,624 - INFO - 获取视频: 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！
+2025-06-27 18:39:00,625 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:39:00,642 - INFO - 视频 https://www.youtube.com/watch?v=VP98VUplJag 已存在，跳过视频信息存储
+2025-06-27 18:39:00,642 - INFO - 视频已存储到数据库: 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？
+2025-06-27 18:39:00,649 - INFO - 视频 https://www.youtube.com/watch?v=vTI3s_A1SIU 已存在，跳过视频信息存储
+2025-06-27 18:39:00,649 - INFO - 视频已存储到数据库: NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？
+2025-06-27 18:39:00,659 - INFO - 视频 https://www.youtube.com/watch?v=ETwYs3kQcyw 已存在，跳过视频信息存储
+2025-06-27 18:39:00,659 - INFO - 视频已存储到数据库: 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！
+2025-06-27 18:39:00,659 - INFO - 频道 @美股研究社 找到 3 个视频
+2025-06-27 18:39:00,686 - INFO - 视频 三大指数逼近历史新高，养老金季度末再平衡来袭，为什么市场应该泼一泼冷水了？ 已分析过，跳过
+2025-06-27 18:39:00,703 - INFO - 视频 NVDA再次领涨芯片股，AMD继续稳坐钓鱼台，芯片股复苏行情尚未结束，指数能借助利好吗？ 已分析过，跳过
+2025-06-27 18:39:00,719 - INFO - 视频 芯片板块再次领涨美股，地缘政治风险彻底消失，市场做好了重回新高的准备！ 已分析过，跳过
+2025-06-27 18:39:00,720 - INFO - 频道 @美股研究社 成功分析 3/3 个视频
+2025-06-27 18:39:01,725 - INFO - 处理频道: @TradesMax (6/19)
+2025-06-27 18:39:01,726 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-06-27 18:39:01,726 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-06-27 18:39:02,090 - INFO - 找到 50 个视频
+2025-06-27 18:39:02,091 - INFO - 过滤后取 0 个最新视频
+2025-06-27 18:39:02,091 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-06-27 18:39:03,096 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-06-27 18:39:03,097 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-06-27 18:39:03,098 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-06-27 18:39:03,487 - INFO - 找到 50 个视频
+2025-06-27 18:39:03,487 - INFO - 获取视频: 5支芯片股，终极大比拼！买哪个？
+2025-06-27 18:39:03,488 - INFO - 过滤后取 1 个最新视频
+2025-06-27 18:39:03,493 - INFO - 视频 https://www.youtube.com/watch?v=fo2SfcXW9QE 已存在，跳过视频信息存储
+2025-06-27 18:39:03,493 - INFO - 视频已存储到数据库: 5支芯片股，终极大比拼！买哪个？
+2025-06-27 18:39:03,493 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-06-27 18:39:03,512 - INFO - 视频 5支芯片股，终极大比拼！买哪个？ 已分析过，跳过
+2025-06-27 18:39:03,512 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-06-27 18:39:04,517 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-06-27 18:39:04,521 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-06-27 18:39:04,521 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-06-27 18:39:05,060 - INFO - 找到 50 个视频
+2025-06-27 18:39:05,061 - INFO - 过滤后取 0 个最新视频
+2025-06-27 18:39:05,061 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-06-27 18:39:06,067 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-06-27 18:39:06,069 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-06-27 18:39:06,069 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-06-27 18:39:06,596 - INFO - 找到 50 个视频
+2025-06-27 18:39:06,596 - INFO - 获取视频: 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走
+2025-06-27 18:39:06,596 - INFO - 获取视频: 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？
+2025-06-27 18:39:06,597 - INFO - 获取视频: 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间
+2025-06-27 18:39:06,597 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:39:06,614 - INFO - 视频 https://www.youtube.com/watch?v=k-W8FgJTcy4 已存在，跳过视频信息存储
+2025-06-27 18:39:06,614 - INFO - 视频已存储到数据库: 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走
+2025-06-27 18:39:06,622 - INFO - 视频 https://www.youtube.com/watch?v=D3SGQ6Y4y3w 已存在，跳过视频信息存储
+2025-06-27 18:39:06,622 - INFO - 视频已存储到数据库: 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？
+2025-06-27 18:39:06,630 - INFO - 视频 https://www.youtube.com/watch?v=FOMXz6LNQCY 已存在，跳过视频信息存储
+2025-06-27 18:39:06,630 - INFO - 视频已存储到数据库: 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间
+2025-06-27 18:39:06,630 - INFO - 频道 @MeiTouNews 找到 3 个视频
+2025-06-27 18:39:06,657 - INFO - 视频 美债巨变，德银预估的贝森特大棋！架空鲍威尔，川普打算提前提名主席；经济裂痕，7月降息在即？欧盟“怂了”？自降关税求协议；Core Scientific暴涨33%，特斯拉高管出走 已分析过，跳过
+2025-06-27 18:39:06,674 - INFO - 视频 全球逐渐碎片化、封闭化；欧洲聪明钱跑路了，美股依然为王！银行松绑难救美债，AI或成最大赢家；美光粉碎预期，AI存储大放异彩；FedEx大跌，取消全年指引，但拐点临近？ 已分析过，跳过
+2025-06-27 18:39:06,689 - INFO - 视频 以伊停战，油价暴跌！鲍威尔撑不住了，不排除7月降息的可能；特斯拉遭调查，Uber携手Waymo，股价大涨；稳定币进入地方银行，Circle最危险的瞬间 已分析过，跳过
+2025-06-27 18:39:06,689 - INFO - 频道 @MeiTouNews 成功分析 3/3 个视频
+2025-06-27 18:39:07,694 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-06-27 18:39:07,696 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-06-27 18:39:07,696 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-06-27 18:39:08,068 - INFO - 找到 50 个视频
+2025-06-27 18:39:08,068 - INFO - 获取视频: It’s Over: The Car Market Bubble Just Popped
+2025-06-27 18:39:08,068 - INFO - 获取视频: This Tinder Hack Gets UNLIMITED Matches
+2025-06-27 18:39:08,068 - INFO - 获取视频: I Bought a Tesla Roadster For Only $6k
+2025-06-27 18:39:08,069 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:39:08,078 - INFO - 视频 https://www.youtube.com/watch?v=ukUd0NZ0MAU 已存在，跳过视频信息存储
+2025-06-27 18:39:08,079 - INFO - 视频已存储到数据库: It’s Over: The Car Market Bubble Just Popped
+2025-06-27 18:39:08,086 - INFO - 视频 https://www.youtube.com/watch?v=VCkkIMv0CSA 已存在，跳过视频信息存储
+2025-06-27 18:39:08,087 - INFO - 视频已存储到数据库: This Tinder Hack Gets UNLIMITED Matches
+2025-06-27 18:39:08,093 - INFO - 视频 https://www.youtube.com/watch?v=d4Zt2TMtp6A 已存在，跳过视频信息存储
+2025-06-27 18:39:08,093 - INFO - 视频已存储到数据库: I Bought a Tesla Roadster For Only $6k
+2025-06-27 18:39:08,093 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-06-27 18:39:08,118 - INFO - 视频 It’s Over: The Car Market Bubble Just Popped 已分析过，跳过
+2025-06-27 18:39:08,136 - INFO - 视频 This Tinder Hack Gets UNLIMITED Matches 已分析过，跳过
+2025-06-27 18:39:08,152 - INFO - 视频 I Bought a Tesla Roadster For Only $6k 已分析过，跳过
+2025-06-27 18:39:08,152 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-06-27 18:39:09,157 - INFO - 处理频道: @bellafinance (11/19)
+2025-06-27 18:39:09,159 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-06-27 18:39:09,159 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-06-27 18:39:09,738 - INFO - 找到 50 个视频
+2025-06-27 18:39:09,738 - INFO - 获取视频: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 18:39:09,738 - INFO - 获取视频: 美股，重大变革...！即将面临现时检验！
+2025-06-27 18:39:09,739 - INFO - 获取视频: 利好大爆发...！大戏已经落幕...？牛市如何操作...？
+2025-06-27 18:39:09,739 - INFO - 过滤后取 3 个最新视频
+2025-06-27 18:39:09,749 - INFO - 视频 https://www.youtube.com/watch?v=6VHTSERtYBo 已存在，跳过视频信息存储
+2025-06-27 18:39:09,749 - INFO - 视频已存储到数据库: 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy
+2025-06-27 18:39:09,762 - INFO - 视频 https://www.youtube.com/watch?v=fwmxLkcpzFo 已存在，跳过视频信息存储
+2025-06-27 18:39:09,762 - INFO - 视频已存储到数据库: 美股，重大变革...！即将面临现时检验！
+2025-06-27 18:39:09,769 - INFO - 视频 https://www.youtube.com/watch?v=cu3E770b0j8 已存在，跳过视频信息存储
+2025-06-27 18:39:09,769 - INFO - 视频已存储到数据库: 利好大爆发...！大戏已经落幕...？牛市如何操作...？
+2025-06-27 18:39:09,769 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-06-27 18:39:09,792 - INFO - 视频 势不可挡！又出大招了？"宾夕法尼亚计划" 来了 ...？  #川普 #daddy 已分析过，跳过
+2025-06-27 18:39:09,810 - INFO - 视频 美股，重大变革...！即将面临现时检验！ 已分析过，跳过
+2025-06-27 18:39:09,825 - INFO - 视频 利好大爆发...！大戏已经落幕...？牛市如何操作...？ 已分析过，跳过
+2025-06-27 18:39:09,825 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-06-27 18:39:10,830 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-06-27 18:39:10,831 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-06-27 18:39:10,832 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-06-27 18:39:11,278 - INFO - 找到 50 个视频
+2025-06-27 18:39:11,279 - INFO - 获取视频: 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！
+2025-06-27 18:39:11,280 - INFO - 过滤后取 1 个最新视频
+2025-06-27 18:39:11,290 - INFO - 视频 https://www.youtube.com/watch?v=SRgjl1W48zc 已存在，跳过视频信息存储
+2025-06-27 18:39:11,291 - INFO - 视频已存储到数据库: 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！
+2025-06-27 18:39:11,291 - INFO - 频道 @nick_valueinvesting 找到 1 个视频
+2025-06-27 18:39:11,324 - INFO - 视频 晶片股爆發：Nvidia破歷史新高！半導體還能買嗎？估值已經過高？！ 已分析过，跳过
+2025-06-27 18:39:11,324 - INFO - 频道 @nick_valueinvesting 成功分析 1/1 个视频
+2025-06-27 18:39:12,330 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-06-27 18:39:12,331 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-27 18:39:12,331 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-27 18:39:13,551 - INFO - 找到 50 个视频
+2025-06-27 18:39:13,552 - INFO - 获取视频: Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks
+2025-06-27 18:39:13,552 - INFO - 获取视频: Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy
+2025-06-27 18:39:13,552 - INFO - 获取视频: Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia
+2025-06-27 18:39:13,552 - INFO - 获取视频: Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews
+2025-06-27 18:39:13,553 - INFO - 获取视频: Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis
+2025-06-27 18:39:13,553 - INFO - 获取视频: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 18:39:13,553 - INFO - 获取视频: Should Investors Buy Micron Stock Right Now? | MU Stock Analysis
+2025-06-27 18:39:13,553 - INFO - 获取视频: You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News
+2025-06-27 18:39:13,553 - INFO - 获取视频: Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks
+2025-06-27 18:39:13,553 - INFO - 获取视频: Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks
+2025-06-27 18:39:13,553 - INFO - 获取视频: Huge News for Adobe Stock Investors! | ADBE Stock Analysis
+2025-06-27 18:39:13,554 - INFO - 获取视频: Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis
+2025-06-27 18:39:13,554 - INFO - 获取视频: Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock
+2025-06-27 18:39:13,554 - INFO - 获取视频: Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve
+2025-06-27 18:39:13,554 - INFO - 获取视频: Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks
+2025-06-27 18:39:13,554 - INFO - 获取视频: Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis
+2025-06-27 18:39:13,554 - INFO - 获取视频: Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut
+2025-06-27 18:39:13,554 - INFO - 获取视频: Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis
+2025-06-27 18:39:13,554 - INFO - 获取视频: Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law!
+2025-06-27 18:39:13,555 - INFO - 获取视频: Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News
+2025-06-27 18:39:13,555 - INFO - 获取视频: Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl
+2025-06-27 18:39:13,555 - INFO - 获取视频: Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing
+2025-06-27 18:39:13,555 - INFO - 获取视频: Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock
+2025-06-27 18:39:13,555 - INFO - 获取视频: Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock
+2025-06-27 18:39:13,555 - INFO - 过滤后取 24 个最新视频
+2025-06-27 18:39:13,564 - INFO - 视频 https://www.youtube.com/watch?v=oAb1DQqMWtA 已存在，跳过视频信息存储
+2025-06-27 18:39:13,564 - INFO - 视频已存储到数据库: Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks
+2025-06-27 18:39:13,571 - INFO - 视频 https://www.youtube.com/watch?v=aIiwJocWcOE 已存在，跳过视频信息存储
+2025-06-27 18:39:13,571 - INFO - 视频已存储到数据库: Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy
+2025-06-27 18:39:13,579 - INFO - 视频 https://www.youtube.com/watch?v=eXlGGdcegko 已存在，跳过视频信息存储
+2025-06-27 18:39:13,579 - INFO - 视频已存储到数据库: Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia
+2025-06-27 18:39:13,586 - INFO - 视频 https://www.youtube.com/watch?v=3-FC8YQ1ndw 已存在，跳过视频信息存储
+2025-06-27 18:39:13,587 - INFO - 视频已存储到数据库: Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews
+2025-06-27 18:39:13,591 - INFO - 视频 https://www.youtube.com/watch?v=Z2Wvxi0OsCE 已存在，跳过视频信息存储
+2025-06-27 18:39:13,591 - INFO - 视频已存储到数据库: Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis
+2025-06-27 18:39:13,596 - INFO - 视频 https://www.youtube.com/watch?v=U15OyuCj7vk 已存在，跳过视频信息存储
+2025-06-27 18:39:13,596 - INFO - 视频已存储到数据库: Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis
+2025-06-27 18:39:13,600 - INFO - 视频 https://www.youtube.com/watch?v=A82-q5N_YoA 已存在，跳过视频信息存储
+2025-06-27 18:39:13,601 - INFO - 视频已存储到数据库: Should Investors Buy Micron Stock Right Now? | MU Stock Analysis
+2025-06-27 18:39:13,605 - INFO - 视频 https://www.youtube.com/watch?v=zZ-GUL_XoJk 已存在，跳过视频信息存储
+2025-06-27 18:39:13,605 - INFO - 视频已存储到数据库: You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News
+2025-06-27 18:39:13,609 - INFO - 视频 https://www.youtube.com/watch?v=nFlp-sNvmzo 已存在，跳过视频信息存储
+2025-06-27 18:39:13,609 - INFO - 视频已存储到数据库: Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks
+2025-06-27 18:39:13,613 - INFO - 视频 https://www.youtube.com/watch?v=uLmEPeHi2AU 已存在，跳过视频信息存储
+2025-06-27 18:39:13,614 - INFO - 视频已存储到数据库: Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks
+2025-06-27 18:39:13,617 - INFO - 视频 https://www.youtube.com/watch?v=C-D9zGZ2kG4 已存在，跳过视频信息存储
+2025-06-27 18:39:13,618 - INFO - 视频已存储到数据库: Huge News for Adobe Stock Investors! | ADBE Stock Analysis
+2025-06-27 18:39:13,621 - INFO - 视频 https://www.youtube.com/watch?v=PmypKAoZKos 已存在，跳过视频信息存储
+2025-06-27 18:39:13,621 - INFO - 视频已存储到数据库: Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis
+2025-06-27 18:39:13,625 - INFO - 视频 https://www.youtube.com/watch?v=krvrWdWHZRg 已存在，跳过视频信息存储
+2025-06-27 18:39:13,625 - INFO - 视频已存储到数据库: Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock
+2025-06-27 18:39:13,629 - INFO - 视频 https://www.youtube.com/watch?v=5T1JV3td8mk 已存在，跳过视频信息存储
+2025-06-27 18:39:13,629 - INFO - 视频已存储到数据库: Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve
+2025-06-27 18:39:13,633 - INFO - 视频 https://www.youtube.com/watch?v=r9r7QIx897M 已存在，跳过视频信息存储
+2025-06-27 18:39:13,633 - INFO - 视频已存储到数据库: Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks
+2025-06-27 18:39:13,636 - INFO - 视频 https://www.youtube.com/watch?v=E9hbOXcF4MM 已存在，跳过视频信息存储
+2025-06-27 18:39:13,636 - INFO - 视频已存储到数据库: Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis
+2025-06-27 18:39:13,639 - INFO - 视频 https://www.youtube.com/watch?v=vtnGBkhkJLY 已存在，跳过视频信息存储
+2025-06-27 18:39:13,640 - INFO - 视频已存储到数据库: Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut
+2025-06-27 18:39:13,643 - INFO - 视频 https://www.youtube.com/watch?v=fhz0SkpRoDc 已存在，跳过视频信息存储
+2025-06-27 18:39:13,643 - INFO - 视频已存储到数据库: Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis
+2025-06-27 18:39:13,646 - INFO - 视频 https://www.youtube.com/watch?v=fT2vxIJERR8 已存在，跳过视频信息存储
+2025-06-27 18:39:13,646 - INFO - 视频已存储到数据库: Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law!
+2025-06-27 18:39:13,649 - INFO - 视频 https://www.youtube.com/watch?v=6Jzfx99sqmQ 已存在，跳过视频信息存储
+2025-06-27 18:39:13,649 - INFO - 视频已存储到数据库: Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News
+2025-06-27 18:39:13,652 - INFO - 视频 https://www.youtube.com/watch?v=26U42nbJX-U 已存在，跳过视频信息存储
+2025-06-27 18:39:13,652 - INFO - 视频已存储到数据库: Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl
+2025-06-27 18:39:13,656 - INFO - 视频 https://www.youtube.com/watch?v=O_6ut_0r0B8 已存在，跳过视频信息存储
+2025-06-27 18:39:13,656 - INFO - 视频已存储到数据库: Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing
+2025-06-27 18:39:13,659 - INFO - 视频 https://www.youtube.com/watch?v=6kH9Kcd7nGo 已存在，跳过视频信息存储
+2025-06-27 18:39:13,659 - INFO - 视频已存储到数据库: Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock
+2025-06-27 18:39:13,662 - INFO - 视频 https://www.youtube.com/watch?v=pnyZEWtJ6ZA 已存在，跳过视频信息存储
+2025-06-27 18:39:13,662 - INFO - 视频已存储到数据库: Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock
+2025-06-27 18:39:13,662 - INFO - 频道 @parkevtatevosiancfa9544 找到 24 个视频
+2025-06-27 18:39:13,675 - INFO - 视频 Incredible News for BigBear Stock Investors! | #bbai #bbaistock #bigbearaistock #aistocks #stocks 已分析过，跳过
+2025-06-27 18:39:13,689 - INFO - 视频 Micron Stock Soars After Great Quarter! | #micronstock #semiconductorstocks #aistocks #aistockstobuy 已分析过，跳过
+2025-06-27 18:39:13,703 - INFO - 视频 Nvidia CEO Jensen Huang Shocks Nvidia Stock Investors! | #nvda #nvdastockanalysis #nvdastock #nvidia 已分析过，跳过
+2025-06-27 18:39:13,716 - INFO - 视频 Terrible News for Tesla Stock Investors! | #tslastock #teslastock #teslastockanalysis #tslastocknews 已分析过，跳过
+2025-06-27 18:39:13,730 - INFO - 视频 Unfortunate News for Tesla Stock Investors! | TSLA Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,743 - INFO - 视频 Great News for BigBear.ai Stock Investors! | BBAI Stock Analysis | Bigbear Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,758 - INFO - 视频 Should Investors Buy Micron Stock Right Now? | MU Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,772 - INFO - 视频 You Won't Believe What Nvidia CEO Jensen Huang Just Said! | NVDA Stock Analysis | Nvidia Stock News 已分析过，跳过
+2025-06-27 18:39:13,785 - INFO - 视频 Don't Sleep on Hims & Hers Stock After Novo Nordisk Fallout | #himsstock #hims #novonordisk #stocks 已分析过，跳过
+2025-06-27 18:39:13,799 - INFO - 视频 Adobe is Harnessing Artificial Intelligence to Boost Competitive Advantage | #stockmarket #aistocks 已分析过，跳过
+2025-06-27 18:39:13,812 - INFO - 视频 Huge News for Adobe Stock Investors! | ADBE Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,826 - INFO - 视频 Hims & Hers Stock Financial Analysis Following Huge Stock Price Crash| HIMS Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,839 - INFO - 视频 Very Little Reason for Investors to be Concerned About Nvidia CEO Selling Nvidia Stock | #nvdastock 已分析过，跳过
+2025-06-27 18:39:13,852 - INFO - 视频 Federal Reserve Chairman Jerome Powell Will Cut Interest Rates? | #stockmarket #news #federalreserve 已分析过，跳过
+2025-06-27 18:39:13,865 - INFO - 视频 Hims Stock Analysis! | #stockmarket #bestgrowthstocks #stockmarkettips #himsstock #trading #aistocks 已分析过，跳过
+2025-06-27 18:39:13,878 - INFO - 视频 Nvidia CEO Jensen Huang Is Selling Nvidia Stock! | NVDA Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,891 - INFO - 视频 Prediction! Federal Reserve Chairman Jerome Powell's Next Move Will Be an Interest Rate Cut 已分析过，跳过
+2025-06-27 18:39:13,905 - INFO - 视频 Down Over 30%, What's Going on With Hims & Hers stock? | HIMS Stock Analysis 已分析过，跳过
+2025-06-27 18:39:13,917 - INFO - 视频 Huge News for Hims & Hers Stock Investors as Novo Nordisk Accuses the Company of Breaking the Law! 已分析过，跳过
+2025-06-27 18:39:13,931 - INFO - 视频 Massive News for Hims & Hers Stock Investors! | HIMS Stock Analysis | NVO Stock News 已分析过，跳过
+2025-06-27 18:39:13,943 - INFO - 视频 Huge News Tesla Stock Investors! | #tslastock #teslastock #teslanews #teslastockanalysis #tsla #tesl 已分析过，跳过
+2025-06-27 18:39:13,957 - INFO - 视频 Massive News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Robotaxi Testing 已分析过，跳过
+2025-06-27 18:39:13,970 - INFO - 视频 Why Hims & Hers Stock is Crashing and is it a Buying Opportunity? | HIMS Stock Analysis | NVO Stock 已分析过，跳过
+2025-06-27 18:39:13,983 - INFO - 视频 Stock Markets Jump as Oil Prices Fall #stockmarket #aistocks #tslastock #bestgrowthstocks #nvdastock 已分析过，跳过
+2025-06-27 18:39:13,983 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 24/24 个视频
+2025-06-27 18:39:14,988 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-06-27 18:39:14,991 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-06-27 18:39:14,991 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-06-27 18:39:16,303 - INFO - 找到 50 个视频
+2025-06-27 18:39:16,303 - INFO - 获取视频: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 18:39:16,304 - INFO - 获取视频: From Drift to Lift: Spotting Breakouts Before Momentum Hits
+2025-06-27 18:39:16,304 - INFO - 获取视频: OptionsPlay: Find Highest Probability Counter-Trend  Setups
+2025-06-27 18:39:16,304 - INFO - 获取视频: How to Use Fibonacci Retracements to Spot Key Levels
+2025-06-27 18:39:16,305 - INFO - 过滤后取 4 个最新视频
+2025-06-27 18:39:16,322 - INFO - 视频 https://www.youtube.com/watch?v=B10gqLy9_S0 已存在，跳过视频信息存储
+2025-06-27 18:39:16,322 - INFO - 视频已存储到数据库: NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard
+2025-06-27 18:39:16,330 - INFO - 视频 https://www.youtube.com/watch?v=i88wy-LJOGY 已存在，跳过视频信息存储
+2025-06-27 18:39:16,330 - INFO - 视频已存储到数据库: From Drift to Lift: Spotting Breakouts Before Momentum Hits
+2025-06-27 18:39:16,336 - INFO - 视频 https://www.youtube.com/watch?v=9wlWKC1hRf4 已存在，跳过视频信息存储
+2025-06-27 18:39:16,336 - INFO - 视频已存储到数据库: OptionsPlay: Find Highest Probability Counter-Trend  Setups
+2025-06-27 18:39:16,350 - INFO - 视频 https://www.youtube.com/watch?v=AvyYEyidaPs 已存在，跳过视频信息存储
+2025-06-27 18:39:16,350 - INFO - 视频已存储到数据库: How to Use Fibonacci Retracements to Spot Key Levels
+2025-06-27 18:39:16,350 - INFO - 频道 @StockChartsTV 找到 4 个视频
+2025-06-27 18:39:16,383 - INFO - 视频 NEW! 5 Significant Additions To Our Professionally-Curated Market Summary Dashboard 已分析过，跳过
+2025-06-27 18:39:16,399 - INFO - 视频 From Drift to Lift: Spotting Breakouts Before Momentum Hits 已分析过，跳过
+2025-06-27 18:39:16,413 - INFO - 视频 OptionsPlay: Find Highest Probability Counter-Trend  Setups 已分析过，跳过
+2025-06-27 18:39:16,426 - INFO - 视频 How to Use Fibonacci Retracements to Spot Key Levels 已分析过，跳过
+2025-06-27 18:39:16,427 - INFO - 频道 @StockChartsTV 成功分析 4/4 个视频
+2025-06-27 18:39:17,432 - INFO - 处理频道: @claytrader (15/19)
+2025-06-27 18:39:17,434 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-06-27 18:39:17,434 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-06-27 18:39:18,437 - INFO - 找到 50 个视频
+2025-06-27 18:39:18,438 - INFO - 过滤后取 0 个最新视频
+2025-06-27 18:39:18,438 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-06-27 18:39:19,443 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-06-27 18:39:19,445 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-06-27 18:39:19,445 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-06-27 18:39:20,388 - INFO - 找到 50 个视频
+2025-06-27 18:39:20,388 - INFO - 获取视频: 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water.
+2025-06-27 18:39:20,388 - INFO - 获取视频: Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today
+2025-06-27 18:39:20,389 - INFO - 获取视频: SwingTrader Status Update: July 1, 2025
+2025-06-27 18:39:20,389 - INFO - 获取视频: Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today
+2025-06-27 18:39:20,389 - INFO - 获取视频: 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket
+2025-06-27 18:39:20,389 - INFO - 获取视频: Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today
+2025-06-27 18:39:20,390 - INFO - 过滤后取 6 个最新视频
+2025-06-27 18:39:20,400 - INFO - 视频 https://www.youtube.com/watch?v=Yq9Z2v3OCKk 已存在，跳过视频信息存储
+2025-06-27 18:39:20,400 - INFO - 视频已存储到数据库: 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water.
+2025-06-27 18:39:20,409 - INFO - 视频 https://www.youtube.com/watch?v=XXg-e9jGCH4 已存在，跳过视频信息存储
+2025-06-27 18:39:20,410 - INFO - 视频已存储到数据库: Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today
+2025-06-27 18:39:20,417 - INFO - 视频 https://www.youtube.com/watch?v=JoSqrYvgbE0 已存在，跳过视频信息存储
+2025-06-27 18:39:20,417 - INFO - 视频已存储到数据库: SwingTrader Status Update: July 1, 2025
+2025-06-27 18:39:20,423 - INFO - 视频 https://www.youtube.com/watch?v=G7M1M8Gohiw 已存在，跳过视频信息存储
+2025-06-27 18:39:20,423 - INFO - 视频已存储到数据库: Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today
+2025-06-27 18:39:20,429 - INFO - 视频 https://www.youtube.com/watch?v=slCIw_0Kcc0 已存在，跳过视频信息存储
+2025-06-27 18:39:20,429 - INFO - 视频已存储到数据库: 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket
+2025-06-27 18:39:20,435 - INFO - 视频 https://www.youtube.com/watch?v=NspoDhsCbKk 已存在，跳过视频信息存储
+2025-06-27 18:39:20,435 - INFO - 视频已存储到数据库: Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today
+2025-06-27 18:39:20,435 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-06-27 18:39:20,455 - INFO - 视频 🏀 Jim Roppel explains why markets are like trying to hold a basketball under water. 已分析过，跳过
+2025-06-27 18:39:20,471 - INFO - 视频 Nasdaq, S&P 500 Rally Near All-Time Highs: Micron, NRG Energy, SEI In Focus | Stock Market Today 已分析过，跳过
+2025-06-27 18:39:20,485 - INFO - 视频 SwingTrader Status Update: July 1, 2025 已分析过，跳过
+2025-06-27 18:39:20,499 - INFO - 视频 Small Caps Lag As Nasdaq Battles Near 20K: Rubrik, WPM, TechnipFMC In Focus: | Stock Market Today 已分析过，跳过
+2025-06-27 18:39:20,512 - INFO - 视频 📈 Stocks have held up in 2025—how should you invest in the second half? #Investing #stockmarket 已分析过，跳过
+2025-06-27 18:39:20,526 - INFO - 视频 Full Steam Ahead As Indexes Follow Up: Axon, Shopify, BKNG In Focus |  Stock Market Today 已分析过，跳过
+2025-06-27 18:39:20,526 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-06-27 18:39:21,531 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-06-27 18:39:21,533 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-06-27 18:39:21,533 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-06-27 18:39:22,183 - INFO - 找到 50 个视频
+2025-06-27 18:39:22,184 - INFO - 获取视频: Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx
+2025-06-27 18:39:22,184 - INFO - 获取视频: 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍
+2025-06-27 18:39:22,184 - INFO - 获取视频: ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉
+2025-06-27 18:39:22,184 - INFO - 获取视频: Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks
+2025-06-27 18:39:22,185 - INFO - 获取视频: 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔
+2025-06-27 18:39:22,185 - INFO - 获取视频: 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬
+2025-06-27 18:39:22,185 - INFO - 获取视频: Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx
+2025-06-27 18:39:22,185 - INFO - 获取视频: 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️
+2025-06-27 18:39:22,185 - INFO - 获取视频: 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨
+2025-06-27 18:39:22,186 - INFO - 过滤后取 9 个最新视频
+2025-06-27 18:39:22,202 - INFO - 视频 https://www.youtube.com/watch?v=jB3_hq8qgUc 已存在，跳过视频信息存储
+2025-06-27 18:39:22,203 - INFO - 视频已存储到数据库: Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx
+2025-06-27 18:39:22,210 - INFO - 视频 https://www.youtube.com/watch?v=xiy_hwsUK4c 已存在，跳过视频信息存储
+2025-06-27 18:39:22,210 - INFO - 视频已存储到数据库: 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍
+2025-06-27 18:39:22,216 - INFO - 视频 https://www.youtube.com/watch?v=hOP1WIc2WyU 已存在，跳过视频信息存储
+2025-06-27 18:39:22,217 - INFO - 视频已存储到数据库: ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉
+2025-06-27 18:39:22,222 - INFO - 视频 https://www.youtube.com/watch?v=LSj_YVkaUkY 已存在，跳过视频信息存储
+2025-06-27 18:39:22,222 - INFO - 视频已存储到数据库: Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks
+2025-06-27 18:39:22,227 - INFO - 视频 https://www.youtube.com/watch?v=PW4XJQ8LPv4 已存在，跳过视频信息存储
+2025-06-27 18:39:22,227 - INFO - 视频已存储到数据库: 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔
+2025-06-27 18:39:22,232 - INFO - 视频 https://www.youtube.com/watch?v=zNH5IkRZqRA 已存在，跳过视频信息存储
+2025-06-27 18:39:22,233 - INFO - 视频已存储到数据库: 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬
+2025-06-27 18:39:22,237 - INFO - 视频 https://www.youtube.com/watch?v=MzX6GQfGvTE 已存在，跳过视频信息存储
+2025-06-27 18:39:22,238 - INFO - 视频已存储到数据库: Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx
+2025-06-27 18:39:22,242 - INFO - 视频 https://www.youtube.com/watch?v=a_r7fnxO8Hc 已存在，跳过视频信息存储
+2025-06-27 18:39:22,242 - INFO - 视频已存储到数据库: 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️
+2025-06-27 18:39:22,246 - INFO - 视频 https://www.youtube.com/watch?v=5h796-faAmY 已存在，跳过视频信息存储
+2025-06-27 18:39:22,246 - INFO - 视频已存储到数据库: 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨
+2025-06-27 18:39:22,246 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-06-27 18:39:22,263 - INFO - 视频 Bullish Golden Cross 🚨 How to Trade? #spy #cpng #nvda #tsla #nflx 已分析过，跳过
+2025-06-27 18:39:22,277 - INFO - 视频 🐭 All Aboard the Mouse Train? Key Levels to Watch on DISNEY! 🔍 已分析过，跳过
+2025-06-27 18:39:22,291 - INFO - 视频 ⚠️ AMD Rally May Hit Resistance Between $145–$153! 📉 已分析过，跳过
+2025-06-27 18:39:22,304 - INFO - 视频 Why Everyone's Suddenly Bullish | #TSLA #AMD #DIS & AI Stocks 已分析过，跳过
+2025-06-27 18:39:22,317 - INFO - 视频 📉 Tesla’s Robo Taxi Bubble: Is It About to Pop? 🤔 已分析过，跳过
+2025-06-27 18:39:22,330 - INFO - 视频 🧭 Tesla Bulls vs Bears: $360 or $325 Will Decide It All! 😬 已分析过，跳过
+2025-06-27 18:39:22,343 - INFO - 视频 Is Tesla’s robotaxi bubble ready to burst? 🚨 #spy #bbai #nflx 已分析过，跳过
+2025-06-27 18:39:22,356 - INFO - 视频 🚨 Bitcoin's Last Stand: Will $90K Save Us? 🛡️ 已分析过，跳过
+2025-06-27 18:39:22,369 - INFO - 视频 📉 Market Pullback Came Fast — Will Trade Wars Kill the Rally? 🧨 已分析过，跳过
+2025-06-27 18:39:22,369 - INFO - 频道 @StockswithJosh 成功分析 9/9 个视频
+2025-06-27 18:39:23,374 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-06-27 18:39:23,375 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-27 18:39:23,375 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-27 18:39:23,899 - INFO - 找到 50 个视频
+2025-06-27 18:39:23,899 - INFO - 获取视频: Stock Market After Hours: NEW ALL TIME HIGHS
+2025-06-27 18:39:23,900 - INFO - 获取视频: 3 Stocks I just ADDED to my Portfolio
+2025-06-27 18:39:23,900 - INFO - 过滤后取 2 个最新视频
+2025-06-27 18:39:23,910 - INFO - 视频 https://www.youtube.com/watch?v=Fr68_uKiwjc 已存在，跳过视频信息存储
+2025-06-27 18:39:23,910 - INFO - 视频已存储到数据库: Stock Market After Hours: NEW ALL TIME HIGHS
+2025-06-27 18:39:23,917 - INFO - 视频 https://www.youtube.com/watch?v=5afJcceXeiM 已存在，跳过视频信息存储
+2025-06-27 18:39:23,918 - INFO - 视频已存储到数据库: 3 Stocks I just ADDED to my Portfolio
+2025-06-27 18:39:23,918 - INFO - 频道 @MarkRoussinCPA 找到 2 个视频
+2025-06-27 18:39:23,949 - INFO - 视频 Stock Market After Hours: NEW ALL TIME HIGHS 已分析过，跳过
+2025-06-27 18:39:23,968 - INFO - 视频 3 Stocks I just ADDED to my Portfolio 已分析过，跳过
+2025-06-27 18:39:23,968 - INFO - 频道 @MarkRoussinCPA 成功分析 2/2 个视频
+2025-06-27 18:39:24,973 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-06-27 18:39:24,975 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-06-27 18:39:24,975 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-06-27 18:39:25,529 - INFO - 找到 50 个视频
+2025-06-27 18:39:25,530 - INFO - 获取视频: Does Selling Daily Covered Calls Beat the Index? (30 Delta)
+2025-06-27 18:39:25,530 - INFO - 过滤后取 1 个最新视频
+2025-06-27 18:39:25,540 - INFO - 视频 https://www.youtube.com/watch?v=iwKAlX0zW3Q 已存在，跳过视频信息存储
+2025-06-27 18:39:25,540 - INFO - 视频已存储到数据库: Does Selling Daily Covered Calls Beat the Index? (30 Delta)
+2025-06-27 18:39:25,540 - INFO - 频道 @AverageJoeInvestor 找到 1 个视频
+2025-06-27 18:39:25,569 - INFO - 视频 Does Selling Daily Covered Calls Beat the Index? (30 Delta) 已分析过，跳过
+2025-06-27 18:39:25,569 - INFO - 频道 @AverageJoeInvestor 成功分析 1/1 个视频
+2025-06-27 18:39:26,574 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-06-27 18:39:26,575 - INFO - YouTube视频分析完成
+2025-06-27 18:39:26,575 - INFO - 步骤2: 开始主分析...
+2025-06-27 18:39:26,577 - INFO - 数据库表初始化完成
+2025-06-27 18:39:26,579 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,579 - INFO - 主分析器初始化成功
+2025-06-27 18:39:26,678 - INFO - 开始主分析
+2025-06-27 18:39:26,679 - INFO - 时间范围: 2025-06-26 00:00:00 到 2025-06-27 23:59:59
+2025-06-27 18:39:26,679 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-06-27 18:39:26,698 - INFO - 获取到 176 条原始数据
+2025-06-27 18:39:26,699 - INFO - 开始并行分析 9 个股票，使用 9 个线程
+2025-06-27 18:39:26,699 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,699 - INFO - 开始分析股票 AAPL 的主数据
+2025-06-27 18:39:26,699 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,701 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,701 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,701 - INFO - 开始分析股票 AMZN 的主数据
+2025-06-27 18:39:26,701 - INFO - 开始分析股票 GOOGL 的主数据
+2025-06-27 18:39:26,701 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,701 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,701 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,701 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,702 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,702 - INFO - 开始分析股票 META 的主数据
+2025-06-27 18:39:26,702 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,702 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,702 - INFO - Gemini客户端初始化成功
+2025-06-27 18:39:26,702 - INFO - 开始分析股票 MSFT 的主数据
+2025-06-27 18:39:26,703 - INFO - 开始分析股票 NVDA 的主数据
+2025-06-27 18:39:26,703 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,703 - INFO - 开始分析股票 QQQ 的主数据
+2025-06-27 18:39:26,704 - INFO - 开始分析股票 SPY 的主数据
+2025-06-27 18:39:26,705 - INFO - 开始分析股票 TSLA 的主数据
+2025-06-27 18:39:26,705 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,705 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,705 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,705 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:26,706 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-27 18:39:38,615 - INFO - 主分析JSON解析成功
+2025-06-27 18:39:38,616 - INFO - 股票 META 主分析完成
+2025-06-27 18:39:38,764 - INFO - 成功插入股票 META 的主分析结果
+2025-06-27 18:39:38,765 - INFO - 股票 META 分析完成，总分: 0.665
+2025-06-27 18:39:38,765 - INFO - 股票 META 处理成功
+2025-06-27 18:39:40,561 - INFO - 主分析JSON解析成功
+2025-06-27 18:39:40,561 - INFO - 股票 AMZN 主分析完成
+2025-06-27 18:39:40,584 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-06-27 18:39:40,584 - INFO - 股票 AMZN 分析完成，总分: 0.650
+2025-06-27 18:39:40,584 - INFO - 股票 AMZN 处理成功
+2025-06-27 18:39:47,217 - INFO - 主分析JSON解析成功
+2025-06-27 18:39:47,218 - INFO - 股票 MSFT 主分析完成
+2025-06-27 18:39:47,326 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-06-27 18:39:47,326 - INFO - 股票 MSFT 分析完成，总分: 0.400
+2025-06-27 18:39:47,326 - INFO - 股票 MSFT 处理成功
+2025-06-27 18:39:48,854 - INFO - 主分析JSON解析成功
+2025-06-27 18:39:48,854 - INFO - 股票 GOOGL 主分析完成
+2025-06-27 18:39:48,873 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-06-27 18:39:48,873 - INFO - 股票 GOOGL 分析完成，总分: 0.325
+2025-06-27 18:39:48,873 - INFO - 股票 GOOGL 处理成功
+2025-06-27 18:39:57,760 - INFO - 主分析JSON解析成功
+2025-06-27 18:39:57,762 - INFO - 股票 QQQ 主分析完成
+2025-06-27 18:39:57,869 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-06-27 18:39:57,869 - INFO - 股票 QQQ 分析完成，总分: 0.425
+2025-06-27 18:39:57,870 - INFO - 股票 QQQ 处理成功
+2025-06-27 18:40:05,976 - INFO - 主分析JSON解析成功
+2025-06-27 18:40:05,977 - INFO - 股票 AAPL 主分析完成
+2025-06-27 18:40:06,063 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-06-27 18:40:06,064 - INFO - 股票 AAPL 分析完成，总分: 0.250
+2025-06-27 18:40:06,064 - INFO - 股票 AAPL 处理成功
+2025-06-27 18:40:07,425 - INFO - 主分析JSON解析成功
+2025-06-27 18:40:07,426 - INFO - 股票 NVDA 主分析完成
+2025-06-27 18:40:07,464 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-06-27 18:40:07,464 - INFO - 股票 NVDA 分析完成，总分: 0.464
+2025-06-27 18:40:07,465 - INFO - 股票 NVDA 处理成功
+2025-06-27 18:40:17,017 - INFO - 主分析JSON解析成功
+2025-06-27 18:40:17,019 - INFO - 股票 TSLA 主分析完成
+2025-06-27 18:40:17,191 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-06-27 18:40:17,191 - INFO - 股票 TSLA 分析完成，总分: -0.146
+2025-06-27 18:40:17,192 - INFO - 股票 TSLA 处理成功
+2025-06-27 18:41:04,663 - INFO - 主分析JSON解析成功
+2025-06-27 18:41:04,664 - INFO - 股票 SPY 主分析完成
+2025-06-27 18:41:04,837 - INFO - 成功插入股票 SPY 的主分析结果
+2025-06-27 18:41:04,838 - INFO - 股票 SPY 分析完成，总分: 0.120
+2025-06-27 18:41:04,838 - INFO - 股票 SPY 处理成功
+2025-06-27 18:41:04,839 - INFO - 分析完成: 9/9 个股票成功处理
+2025-06-27 18:41:04,839 - INFO - 主分析完成！成功分析 9/9 个股票
+2025-06-27 18:41:04,839 - INFO - 主分析完成
+2025-06-27 18:41:04,839 - INFO - 步骤3: 生成结果报告...
+2025-06-27 18:41:04,905 - INFO - 结果已导出到文件: results/result_2025-06-27.txt
+2025-06-27 18:41:04,905 - INFO - 结果报告生成完成
+2025-06-27 18:41:04,905 - INFO - 每日自动分析流程完成！

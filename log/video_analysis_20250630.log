@@ -1,0 +1,915 @@
+2025-06-30 19:33:33,777 - INFO - 开始每日自动分析流程
+2025-06-30 19:33:33,782 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-30 19:33:33,792 - INFO - 数据库表初始化完成
+2025-06-30 19:33:33,794 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-30 19:33:33,801 - INFO - YouTube服务初始化成功
+2025-06-30 19:33:33,804 - INFO - Gemini客户端初始化成功
+2025-06-30 19:33:33,804 - INFO - YouTube Pipeline 初始化成功
+2025-06-30 19:33:33,885 - INFO - 开始分析时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 19:33:33,885 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-06-30 19:33:33,886 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-06-30 19:33:33,886 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-06-30 19:33:34,762 - INFO - 找到 50 个视频
+2025-06-30 19:33:34,763 - INFO - 获取视频: 下一个多头战场在哪？NaNa说美股(2025.06.27)
+2025-06-30 19:33:34,764 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:33:34,826 - INFO - 视频已存储到数据库: 下一个多头战场在哪？NaNa说美股(2025.06.27)
+2025-06-30 19:33:34,827 - INFO - 频道 @NaNaShuoMeiGu 找到 1 个视频
+2025-06-30 19:33:34,888 - INFO - 开始分析视频: 下一个多头战场在哪？NaNa说美股(2025.06.27)
+2025-06-30 19:33:34,889 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:34:44,984 - INFO - 视频分析完成
+2025-06-30 19:34:44,986 - INFO - 成功解析JSON，提取 11 条记录
+2025-06-30 19:34:45,242 - INFO - 成功插入 11 条分析结果
+2025-06-30 19:34:45,242 - INFO - 视频 下一个多头战场在哪？NaNa说美股(2025.06.27) 分析完成，共 11 条结果
+2025-06-30 19:35:15,249 - INFO - 频道 @NaNaShuoMeiGu 成功分析 1/1 个视频
+2025-06-30 19:35:16,255 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-06-30 19:35:16,259 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-06-30 19:35:16,261 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-06-30 19:35:16,746 - INFO - 找到 50 个视频
+2025-06-30 19:35:16,747 - INFO - 获取视频: 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】
+2025-06-30 19:35:16,749 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:35:16,799 - INFO - 视频已存储到数据库: 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】
+2025-06-30 19:35:16,800 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-06-30 19:35:16,831 - INFO - 开始分析视频: 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】
+2025-06-30 19:35:16,831 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:36:44,575 - INFO - 视频分析完成
+2025-06-30 19:36:44,577 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=gnA5MNbTV9c",
+        "blogger_name": "@SUNNYFINANCE",
+        "video_date": "2025-06-27 21:14:51",
+        "news_event": "标普500指数和纳斯达克指数创
+2025-06-30 19:36:44,577 - WARNING - 视频 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】 JSON解析失败，第 1 次尝试，准备重新分析
+2025-06-30 19:36:44,577 - INFO - 开始分析视频: 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】
+2025-06-30 19:36:44,577 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:37:29,529 - INFO - 视频分析完成
+2025-06-30 19:37:29,538 - INFO - 成功解析JSON，提取 17 条记录
+2025-06-30 19:37:29,824 - INFO - 成功插入 17 条分析结果
+2025-06-30 19:37:29,824 - INFO - 视频 美股：川普收拾加拿大。谷歌尾盘急升，怎么回事。【2025-06-27】 分析完成，共 17 条结果
+2025-06-30 19:37:59,829 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-06-30 19:38:00,835 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-06-30 19:38:00,839 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-06-30 19:38:00,839 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-06-30 19:38:01,407 - INFO - 找到 50 个视频
+2025-06-30 19:38:01,408 - INFO - 获取视频: 6月27日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股
+2025-06-30 19:38:01,409 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:38:01,449 - INFO - 视频已存储到数据库: 6月27日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股
+2025-06-30 19:38:01,449 - INFO - 频道 @David_analyze_stock 找到 1 个视频
+2025-06-30 19:38:01,479 - INFO - 开始分析视频: 6月27日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股
+2025-06-30 19:38:01,479 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:40:01,534 - INFO - 视频分析完成
+2025-06-30 19:40:01,536 - INFO - 成功解析JSON，提取 19 条记录
+2025-06-30 19:40:01,828 - INFO - 成功插入 19 条分析结果
+2025-06-30 19:40:01,828 - INFO - 视频 6月27日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股 分析完成，共 19 条结果
+2025-06-30 19:40:31,838 - INFO - 频道 @David_analyze_stock 成功分析 1/1 个视频
+2025-06-30 19:40:32,845 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-06-30 19:40:32,850 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-06-30 19:40:32,851 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-06-30 19:40:33,577 - INFO - 找到 50 个视频
+2025-06-30 19:40:33,577 - INFO - 获取视频: 美股 TSLA无语，NVDA发育！分化，机构继续押注哪些权重？标普前瞻点位范围，哪里高估？哪是机会？
+2025-06-30 19:40:33,578 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:40:33,619 - INFO - 视频已存储到数据库: 美股 TSLA无语，NVDA发育！分化，机构继续押注哪些权重？标普前瞻点位范围，哪里高估？哪是机会？
+2025-06-30 19:40:33,619 - INFO - 频道 @RhinoFinance 找到 1 个视频
+2025-06-30 19:40:33,644 - INFO - 开始分析视频: 美股 TSLA无语，NVDA发育！分化，机构继续押注哪些权重？标普前瞻点位范围，哪里高估？哪是机会？
+2025-06-30 19:40:33,645 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:42:51,888 - INFO - 视频分析完成
+2025-06-30 19:42:51,890 - INFO - 成功解析JSON，提取 20 条记录
+2025-06-30 19:42:52,217 - INFO - 成功插入 20 条分析结果
+2025-06-30 19:42:52,217 - INFO - 视频 美股 TSLA无语，NVDA发育！分化，机构继续押注哪些权重？标普前瞻点位范围，哪里高估？哪是机会？ 分析完成，共 20 条结果
+2025-06-30 19:43:22,227 - INFO - 频道 @RhinoFinance 成功分析 1/1 个视频
+2025-06-30 19:43:23,238 - INFO - 处理频道: @美股研究社 (5/19)
+2025-06-30 19:43:23,242 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-06-30 19:43:23,242 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-06-30 19:43:24,140 - INFO - 找到 50 个视频
+2025-06-30 19:43:24,141 - INFO - 过滤后取 0 个最新视频
+2025-06-30 19:43:24,141 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-06-30 19:43:25,142 - INFO - 处理频道: @TradesMax (6/19)
+2025-06-30 19:43:25,144 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-06-30 19:43:25,144 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-06-30 19:43:25,644 - INFO - 找到 50 个视频
+2025-06-30 19:43:25,646 - INFO - 获取视频: 美股7家加密巨头冲击IPO！能否再现 #crcl 奇迹  #美股
+2025-06-30 19:43:25,646 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:43:25,683 - INFO - 视频已存储到数据库: 美股7家加密巨头冲击IPO！能否再现 #crcl 奇迹  #美股
+2025-06-30 19:43:25,683 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-06-30 19:43:25,712 - INFO - 开始分析视频: 美股7家加密巨头冲击IPO！能否再现 #crcl 奇迹  #美股
+2025-06-30 19:43:25,712 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:43:56,409 - INFO - 视频分析完成
+2025-06-30 19:43:56,410 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-30 19:43:56,603 - INFO - 成功插入 9 条分析结果
+2025-06-30 19:43:56,603 - INFO - 视频 美股7家加密巨头冲击IPO！能否再现 #crcl 奇迹  #美股 分析完成，共 9 条结果
+2025-06-30 19:44:26,613 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-06-30 19:44:27,616 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-06-30 19:44:27,619 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-06-30 19:44:27,619 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-06-30 19:44:28,170 - INFO - 找到 50 个视频
+2025-06-30 19:44:28,171 - INFO - 过滤后取 0 个最新视频
+2025-06-30 19:44:28,171 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-06-30 19:44:29,182 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-06-30 19:44:29,183 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-06-30 19:44:29,184 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-06-30 19:44:29,711 - INFO - 找到 50 个视频
+2025-06-30 19:44:29,712 - INFO - 过滤后取 0 个最新视频
+2025-06-30 19:44:29,713 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-06-30 19:44:30,715 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-06-30 19:44:30,718 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-06-30 19:44:30,719 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-06-30 19:44:31,354 - INFO - 找到 50 个视频
+2025-06-30 19:44:31,354 - INFO - 获取视频: 川普和加拿大翻脸，下周加关税！中美稀土协议达成；耐克反转启动？摆脱不了英伟达，黄仁勋“嘲讽”自研芯片；PCE热，但石油要增产！
+2025-06-30 19:44:31,354 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:44:31,398 - INFO - 视频已存储到数据库: 川普和加拿大翻脸，下周加关税！中美稀土协议达成；耐克反转启动？摆脱不了英伟达，黄仁勋“嘲讽”自研芯片；PCE热，但石油要增产！
+2025-06-30 19:44:31,398 - INFO - 频道 @MeiTouNews 找到 1 个视频
+2025-06-30 19:44:31,418 - INFO - 开始分析视频: 川普和加拿大翻脸，下周加关税！中美稀土协议达成；耐克反转启动？摆脱不了英伟达，黄仁勋“嘲讽”自研芯片；PCE热，但石油要增产！
+2025-06-30 19:44:31,418 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:47:03,414 - INFO - 视频分析完成
+2025-06-30 19:47:03,416 - INFO - 成功解析JSON，提取 16 条记录
+2025-06-30 19:47:03,714 - INFO - 成功插入 16 条分析结果
+2025-06-30 19:47:03,714 - INFO - 视频 川普和加拿大翻脸，下周加关税！中美稀土协议达成；耐克反转启动？摆脱不了英伟达，黄仁勋“嘲讽”自研芯片；PCE热，但石油要增产！ 分析完成，共 16 条结果
+2025-06-30 19:47:33,720 - INFO - 频道 @MeiTouNews 成功分析 1/1 个视频
+2025-06-30 19:47:34,728 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-06-30 19:47:34,740 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-06-30 19:47:34,741 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-06-30 19:47:35,125 - INFO - 找到 50 个视频
+2025-06-30 19:47:35,125 - INFO - 获取视频: Caleb Hammer STOLE My Idea!!
+2025-06-30 19:47:35,125 - INFO - 获取视频: How To Become A Millionaire!
+2025-06-30 19:47:35,126 - INFO - 过滤后取 2 个最新视频
+2025-06-30 19:47:35,187 - INFO - 视频已存储到数据库: Caleb Hammer STOLE My Idea!!
+2025-06-30 19:47:35,191 - INFO - 视频已存储到数据库: How To Become A Millionaire!
+2025-06-30 19:47:35,191 - INFO - 频道 @GrahamStephan 找到 2 个视频
+2025-06-30 19:47:35,263 - INFO - 开始分析视频: Caleb Hammer STOLE My Idea!!
+2025-06-30 19:47:35,263 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:48:01,067 - INFO - 视频分析完成
+2025-06-30 19:48:01,068 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-30 19:48:01,223 - INFO - 成功插入 1 条分析结果
+2025-06-30 19:48:01,223 - INFO - 视频 Caleb Hammer STOLE My Idea!! 分析完成，共 1 条结果
+2025-06-30 19:48:31,336 - INFO - 开始分析视频: How To Become A Millionaire!
+2025-06-30 19:48:31,339 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:48:41,913 - INFO - 视频分析完成
+2025-06-30 19:48:41,915 - INFO - 成功解析JSON，提取 0 条记录
+2025-06-30 19:48:41,915 - WARNING - 解析结果为空列表
+2025-06-30 19:48:41,915 - WARNING - 视频 How To Become A Millionaire! 没有有效的分析结果
+2025-06-30 19:48:41,915 - WARNING - 视频 How To Become A Millionaire! 没有有效的分析结果
+2025-06-30 19:48:41,915 - INFO - 频道 @GrahamStephan 成功分析 1/2 个视频
+2025-06-30 19:48:42,917 - INFO - 处理频道: @bellafinance (11/19)
+2025-06-30 19:48:42,926 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-06-30 19:48:42,927 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-06-30 19:48:43,590 - INFO - 找到 50 个视频
+2025-06-30 19:48:43,591 - INFO - 获取视频: 周末重磅：美国将迎大洗牌！美股： 下周大事提前看...！
+2025-06-30 19:48:43,591 - INFO - 获取视频: 反转来了吗...?突发：战争重启...?!谁是最后的赢家...?  #川普 #伊朗 #以色列
+2025-06-30 19:48:43,591 - INFO - 获取视频: 美股： 破新高后会如何...？
+2025-06-30 19:48:43,592 - INFO - 过滤后取 3 个最新视频
+2025-06-30 19:48:43,655 - INFO - 视频已存储到数据库: 周末重磅：美国将迎大洗牌！美股： 下周大事提前看...！
+2025-06-30 19:48:43,659 - INFO - 视频已存储到数据库: 反转来了吗...?突发：战争重启...?!谁是最后的赢家...?  #川普 #伊朗 #以色列
+2025-06-30 19:48:43,665 - INFO - 视频已存储到数据库: 美股： 破新高后会如何...？
+2025-06-30 19:48:43,665 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-06-30 19:48:43,735 - INFO - 开始分析视频: 周末重磅：美国将迎大洗牌！美股： 下周大事提前看...！
+2025-06-30 19:48:43,736 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:50:02,188 - INFO - 视频分析完成
+2025-06-30 19:50:02,191 - INFO - 成功解析JSON，提取 40 条记录
+2025-06-30 19:50:02,879 - INFO - 成功插入 40 条分析结果
+2025-06-30 19:50:02,879 - INFO - 视频 周末重磅：美国将迎大洗牌！美股： 下周大事提前看...！ 分析完成，共 40 条结果
+2025-06-30 19:50:32,984 - INFO - 开始分析视频: 反转来了吗...?突发：战争重启...?!谁是最后的赢家...?  #川普 #伊朗 #以色列
+2025-06-30 19:50:32,987 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:51:18,593 - INFO - 开始每日自动分析流程
+2025-06-30 19:51:18,593 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-30 19:51:18,596 - INFO - 数据库表初始化完成
+2025-06-30 19:51:18,597 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-30 19:51:18,600 - INFO - YouTube服务初始化成功
+2025-06-30 19:51:18,600 - INFO - Gemini客户端初始化成功
+2025-06-30 19:51:18,600 - INFO - YouTube Pipeline 初始化成功
+2025-06-30 19:51:18,673 - INFO - 开始分析时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 19:51:18,673 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/7)
+2025-06-30 19:51:18,674 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-30 19:51:18,674 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-30 19:51:20,081 - INFO - 找到 50 个视频
+2025-06-30 19:51:20,081 - INFO - 获取视频: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 19:51:20,081 - INFO - 获取视频: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 19:51:20,081 - INFO - 获取视频: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 19:51:20,081 - INFO - 获取视频: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 19:51:20,081 - INFO - 获取视频: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 19:51:20,081 - INFO - 获取视频: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 19:51:20,081 - INFO - 获取视频: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 19:51:20,081 - INFO - 获取视频: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 19:51:20,081 - INFO - 获取视频: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 19:51:20,081 - INFO - 获取视频: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 19:51:20,081 - INFO - 获取视频: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 19:51:20,082 - INFO - 获取视频: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 19:51:20,082 - INFO - 获取视频: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 19:51:20,082 - INFO - 获取视频: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 19:51:20,082 - INFO - 获取视频: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 19:51:20,082 - INFO - 获取视频: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 19:51:20,082 - INFO - 获取视频: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 19:51:20,082 - INFO - 获取视频: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 19:51:20,082 - INFO - 获取视频: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 19:51:20,082 - INFO - 获取视频: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 19:51:20,082 - INFO - 过滤后取 20 个最新视频
+2025-06-30 19:51:20,140 - INFO - 视频已存储到数据库: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 19:51:20,145 - INFO - 视频已存储到数据库: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 19:51:20,149 - INFO - 视频已存储到数据库: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 19:51:20,156 - INFO - 视频已存储到数据库: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 19:51:20,167 - INFO - 视频已存储到数据库: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 19:51:20,175 - INFO - 视频已存储到数据库: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 19:51:20,182 - INFO - 视频已存储到数据库: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 19:51:20,188 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 19:51:20,196 - INFO - 视频已存储到数据库: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 19:51:20,204 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 19:51:20,209 - INFO - 视频已存储到数据库: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 19:51:20,214 - INFO - 视频已存储到数据库: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 19:51:20,218 - INFO - 视频已存储到数据库: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 19:51:20,223 - INFO - 视频已存储到数据库: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 19:51:20,227 - INFO - 视频已存储到数据库: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 19:51:20,232 - INFO - 视频已存储到数据库: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 19:51:20,236 - INFO - 视频已存储到数据库: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 19:51:20,240 - INFO - 视频已存储到数据库: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 19:51:20,244 - INFO - 视频已存储到数据库: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 19:51:20,249 - INFO - 视频已存储到数据库: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 19:51:20,249 - INFO - 频道 @parkevtatevosiancfa9544 找到 20 个视频
+2025-06-30 19:51:20,312 - INFO - 开始分析视频: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 19:51:20,312 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:51:48,126 - INFO - 开始每日自动分析流程
+2025-06-30 19:51:48,127 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-30 19:51:48,132 - INFO - 数据库表初始化完成
+2025-06-30 19:51:48,135 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-30 19:51:48,138 - INFO - YouTube服务初始化成功
+2025-06-30 19:51:48,138 - INFO - Gemini客户端初始化成功
+2025-06-30 19:51:48,139 - INFO - YouTube Pipeline 初始化成功
+2025-06-30 19:51:48,219 - INFO - 开始分析时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 19:51:48,219 - INFO - 处理频道: @claytrader (1/5)
+2025-06-30 19:51:48,220 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-06-30 19:51:48,220 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-06-30 19:51:49,623 - INFO - 找到 50 个视频
+2025-06-30 19:51:49,623 - INFO - 过滤后取 0 个最新视频
+2025-06-30 19:51:49,624 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-06-30 19:51:50,629 - INFO - 处理频道: @investorsbusinessdaily (2/5)
+2025-06-30 19:51:50,631 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-06-30 19:51:50,631 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-06-30 19:51:51,590 - INFO - 找到 50 个视频
+2025-06-30 19:51:51,590 - INFO - 获取视频: Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD
+2025-06-30 19:51:51,591 - INFO - 获取视频: Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks
+2025-06-30 19:51:51,591 - INFO - 获取视频: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 19:51:51,592 - INFO - 过滤后取 3 个最新视频
+2025-06-30 19:51:51,658 - INFO - 视频已存储到数据库: Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD
+2025-06-30 19:51:51,663 - INFO - 视频已存储到数据库: Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks
+2025-06-30 19:51:51,669 - INFO - 视频已存储到数据库: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 19:51:51,669 - INFO - 频道 @investorsbusinessdaily 找到 3 个视频
+2025-06-30 19:51:51,737 - INFO - 开始分析视频: Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD
+2025-06-30 19:51:51,737 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:51:55,894 - INFO - 视频分析完成
+2025-06-30 19:51:55,895 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-30 19:51:56,014 - INFO - 成功插入 7 条分析结果
+2025-06-30 19:51:56,015 - INFO - 视频 反转来了吗...?突发：战争重启...?!谁是最后的赢家...?  #川普 #伊朗 #以色列 分析完成，共 7 条结果
+2025-06-30 19:52:05,003 - INFO - 开始每日自动分析流程
+2025-06-30 19:52:05,004 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-30 19:52:05,004 - INFO - 数据库表初始化完成
+2025-06-30 19:52:05,005 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-30 19:52:05,007 - INFO - YouTube服务初始化成功
+2025-06-30 19:52:05,007 - INFO - Gemini客户端初始化成功
+2025-06-30 19:52:05,007 - INFO - YouTube Pipeline 初始化成功
+2025-06-30 19:52:05,072 - INFO - 开始分析时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 19:52:05,072 - INFO - 处理频道: @MarkRoussinCPA (1/2)
+2025-06-30 19:52:05,073 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-30 19:52:05,073 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-30 19:52:05,817 - INFO - 找到 50 个视频
+2025-06-30 19:52:05,817 - INFO - 获取视频: 5 BEST Stocks to BUY in July 2025
+2025-06-30 19:52:05,817 - INFO - 过滤后取 1 个最新视频
+2025-06-30 19:52:05,864 - INFO - 视频已存储到数据库: 5 BEST Stocks to BUY in July 2025
+2025-06-30 19:52:05,864 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-06-30 19:52:05,886 - INFO - 开始分析视频: 5 BEST Stocks to BUY in July 2025
+2025-06-30 19:52:05,886 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:52:26,122 - INFO - 开始分析视频: 美股： 破新高后会如何...？
+2025-06-30 19:52:26,122 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:52:28,160 - INFO - 视频分析完成
+2025-06-30 19:52:28,161 - INFO - 成功解析JSON，提取 8 条记录
+2025-06-30 19:52:28,312 - INFO - 成功插入 8 条分析结果
+2025-06-30 19:52:28,312 - INFO - 视频 Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock 分析完成，共 8 条结果
+2025-06-30 19:52:58,435 - INFO - 开始分析视频: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 19:52:58,437 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:53:21,549 - INFO - 视频分析完成
+2025-06-30 19:53:21,551 - INFO - 成功解析JSON，提取 6 条记录
+2025-06-30 19:53:21,679 - INFO - 成功插入 6 条分析结果
+2025-06-30 19:53:21,679 - INFO - 视频 5 BEST Stocks to BUY in July 2025 分析完成，共 6 条结果
+2025-06-30 19:53:23,498 - INFO - 视频分析完成
+2025-06-30 19:53:23,499 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-30 19:53:23,617 - INFO - 成功插入 7 条分析结果
+2025-06-30 19:53:23,617 - INFO - 视频 Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD 分析完成，共 7 条结果
+2025-06-30 19:53:41,006 - INFO - 视频分析完成
+2025-06-30 19:53:41,008 - INFO - 成功解析JSON，提取 11 条记录
+2025-06-30 19:53:41,206 - INFO - 成功插入 11 条分析结果
+2025-06-30 19:53:41,206 - INFO - 视频 Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock 分析完成，共 11 条结果
+2025-06-30 19:53:51,680 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-06-30 19:53:52,687 - INFO - 处理频道: @AverageJoeInvestor (2/2)
+2025-06-30 19:53:52,691 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-06-30 19:53:52,691 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-06-30 19:53:53,470 - INFO - 找到 50 个视频
+2025-06-30 19:53:53,471 - INFO - 获取视频: I Sold 10 Delta Covered Calls on QQQ for 651 Days?!
+2025-06-30 19:53:53,471 - INFO - 获取视频: Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST)
+2025-06-30 19:53:53,472 - INFO - 过滤后取 2 个最新视频
+2025-06-30 19:53:53,514 - INFO - 视频已存储到数据库: I Sold 10 Delta Covered Calls on QQQ for 651 Days?!
+2025-06-30 19:53:53,518 - INFO - 视频已存储到数据库: Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST)
+2025-06-30 19:53:53,518 - INFO - 频道 @AverageJoeInvestor 找到 2 个视频
+2025-06-30 19:53:53,538 - INFO - 视频分析完成
+2025-06-30 19:53:53,539 - INFO - 成功解析JSON，提取 15 条记录
+2025-06-30 19:53:53,541 - INFO - 开始分析视频: I Sold 10 Delta Covered Calls on QQQ for 651 Days?!
+2025-06-30 19:53:53,541 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:53:53,642 - INFO - 开始分析视频: Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks
+2025-06-30 19:53:53,643 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:53:53,750 - INFO - 成功插入 15 条分析结果
+2025-06-30 19:53:53,750 - INFO - 视频 美股： 破新高后会如何...？ 分析完成，共 15 条结果
+2025-06-30 19:54:11,258 - INFO - 开始分析视频: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 19:54:11,259 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:54:23,757 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-06-30 19:54:24,764 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-06-30 19:54:24,768 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-06-30 19:54:24,768 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-06-30 19:54:25,577 - INFO - 找到 50 个视频
+2025-06-30 19:54:25,580 - INFO - 获取视频: 五組熱門股終極比較：買入一個，賣掉另一個！我第一個賣出的是...？
+2025-06-30 19:54:25,580 - INFO - 获取视频: 美股創歷史新高：估值完全失控？！如何在股市高點投資？| 中美貿易協定 | NKE 財報
+2025-06-30 19:54:25,581 - INFO - 过滤后取 2 个最新视频
+2025-06-30 19:54:25,602 - INFO - 视频已存储到数据库: 五組熱門股終極比較：買入一個，賣掉另一個！我第一個賣出的是...？
+2025-06-30 19:54:25,610 - INFO - 视频已存储到数据库: 美股創歷史新高：估值完全失控？！如何在股市高點投資？| 中美貿易協定 | NKE 財報
+2025-06-30 19:54:25,610 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-06-30 19:54:25,638 - INFO - 开始分析视频: 五組熱門股終極比較：買入一個，賣掉另一個！我第一個賣出的是...？
+2025-06-30 19:54:25,639 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:54:51,351 - INFO - 视频分析完成
+2025-06-30 19:54:51,351 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-30 19:54:51,504 - INFO - 成功插入 7 条分析结果
+2025-06-30 19:54:51,505 - INFO - 视频 What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks 分析完成，共 7 条结果
+2025-06-30 19:54:53,103 - INFO - 视频分析完成
+2025-06-30 19:54:53,104 - INFO - 成功解析JSON，提取 3 条记录
+2025-06-30 19:54:53,161 - INFO - 成功插入 3 条分析结果
+2025-06-30 19:54:53,162 - INFO - 视频 I Sold 10 Delta Covered Calls on QQQ for 651 Days?! 分析完成，共 3 条结果
+2025-06-30 19:55:05,892 - INFO - 视频分析完成
+2025-06-30 19:55:05,894 - INFO - 成功解析JSON，提取 30 条记录
+2025-06-30 19:55:06,527 - INFO - 成功插入 30 条分析结果
+2025-06-30 19:55:06,527 - INFO - 视频 Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks 分析完成，共 30 条结果
+2025-06-30 19:55:21,562 - INFO - 开始分析视频: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 19:55:21,562 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:55:23,187 - INFO - 开始分析视频: Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST)
+2025-06-30 19:55:23,187 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:55:36,610 - INFO - 开始分析视频: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 19:55:36,611 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:56:08,054 - INFO - 视频分析完成
+2025-06-30 19:56:08,056 - INFO - 成功解析JSON，提取 10 条记录
+2025-06-30 19:56:08,231 - INFO - 成功插入 10 条分析结果
+2025-06-30 19:56:08,232 - INFO - 视频 五組熱門股終極比較：買入一個，賣掉另一個！我第一個賣出的是...？ 分析完成，共 10 条结果
+2025-06-30 19:56:08,868 - INFO - 视频分析完成
+2025-06-30 19:56:08,873 - INFO - 成功解析JSON，提取 3 条记录
+2025-06-30 19:56:08,974 - INFO - 成功插入 3 条分析结果
+2025-06-30 19:56:08,974 - INFO - 视频 Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction 分析完成，共 3 条结果
+2025-06-30 19:56:36,437 - INFO - 视频分析完成
+2025-06-30 19:56:36,437 - INFO - 成功解析JSON，提取 6 条记录
+2025-06-30 19:56:36,543 - INFO - 成功插入 6 条分析结果
+2025-06-30 19:56:36,543 - INFO - 视频 Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST) 分析完成，共 6 条结果
+2025-06-30 19:56:38,263 - INFO - 开始分析视频: 美股創歷史新高：估值完全失控？！如何在股市高點投資？| 中美貿易協定 | NKE 財報
+2025-06-30 19:56:38,263 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:56:39,001 - INFO - 开始分析视频: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 19:56:39,005 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:57:06,549 - INFO - 频道 @AverageJoeInvestor 成功分析 2/2 个视频
+2025-06-30 19:57:07,555 - INFO - 管道运行完成！成功处理 2/2 个频道
+2025-06-30 19:57:07,556 - INFO - YouTube视频分析完成
+2025-06-30 19:57:07,556 - INFO - 跳过主分析和结果报告生成
+2025-06-30 19:57:07,556 - INFO - 每日自动分析流程完成！
+2025-06-30 19:57:29,515 - INFO - 视频分析完成
+2025-06-30 19:57:29,517 - INFO - 成功解析JSON，提取 6 条记录
+2025-06-30 19:57:29,706 - INFO - 成功插入 6 条分析结果
+2025-06-30 19:57:29,706 - INFO - 视频 Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks 分析完成，共 6 条结果
+2025-06-30 19:57:59,815 - INFO - 开始分析视频: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 19:57:59,816 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:58:20,556 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 19:58:20,557 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 19:58:20,558 - ERROR - 处理视频 Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 19:58:20,559 - INFO - 频道 @investorsbusinessdaily 成功分析 2/3 个视频
+2025-06-30 19:58:21,564 - INFO - 处理频道: @StockswithJosh (3/5)
+2025-06-30 19:58:21,567 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-06-30 19:58:21,567 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-06-30 19:58:22,531 - INFO - 找到 50 个视频
+2025-06-30 19:58:22,533 - INFO - 获取视频: 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐
+2025-06-30 19:58:22,533 - INFO - 获取视频: 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆
+2025-06-30 19:58:22,533 - INFO - 获取视频: 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯
+2025-06-30 19:58:22,533 - INFO - 获取视频: 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭
+2025-06-30 19:58:22,533 - INFO - 获取视频: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 19:58:22,533 - INFO - 获取视频: 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔
+2025-06-30 19:58:22,533 - INFO - 获取视频: 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰
+2025-06-30 19:58:22,534 - INFO - 过滤后取 7 个最新视频
+2025-06-30 19:58:22,593 - INFO - 视频已存储到数据库: 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐
+2025-06-30 19:58:22,598 - INFO - 视频已存储到数据库: 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆
+2025-06-30 19:58:22,604 - INFO - 视频已存储到数据库: 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯
+2025-06-30 19:58:22,608 - INFO - 视频已存储到数据库: 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭
+2025-06-30 19:58:22,612 - INFO - 视频已存储到数据库: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 19:58:22,617 - INFO - 视频已存储到数据库: 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔
+2025-06-30 19:58:22,621 - INFO - 视频已存储到数据库: 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰
+2025-06-30 19:58:22,621 - INFO - 频道 @StockswithJosh 找到 7 个视频
+2025-06-30 19:58:22,655 - INFO - 开始分析视频: 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐
+2025-06-30 19:58:22,656 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:58:39,400 - INFO - 视频分析完成
+2025-06-30 19:58:39,402 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-30 19:58:39,464 - INFO - 成功插入 2 条分析结果
+2025-06-30 19:58:39,464 - INFO - 视频 Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis 分析完成，共 2 条结果
+2025-06-30 19:58:44,411 - INFO - 视频分析完成
+2025-06-30 19:58:44,412 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-30 19:58:44,449 - INFO - 成功插入 2 条分析结果
+2025-06-30 19:58:44,449 - INFO - 视频 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐 分析完成，共 2 条结果
+2025-06-30 19:59:09,577 - INFO - 开始分析视频: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 19:59:09,578 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:59:14,483 - INFO - 开始分析视频: 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆
+2025-06-30 19:59:14,484 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 19:59:25,048 - INFO - 视频分析完成
+2025-06-30 19:59:25,049 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-30 19:59:25,111 - INFO - 成功插入 2 条分析结果
+2025-06-30 19:59:25,112 - INFO - 视频 Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu 分析完成，共 2 条结果
+2025-06-30 19:59:42,150 - INFO - 视频分析完成
+2025-06-30 19:59:42,151 - INFO - 成功解析JSON，提取 4 条记录
+2025-06-30 19:59:42,248 - INFO - 成功插入 4 条分析结果
+2025-06-30 19:59:42,249 - INFO - 视频 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆 分析完成，共 4 条结果
+2025-06-30 19:59:55,177 - INFO - 开始分析视频: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 19:59:55,178 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:00:12,303 - INFO - 开始分析视频: 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯
+2025-06-30 20:00:12,303 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:00:35,007 - INFO - 视频分析完成
+2025-06-30 20:00:35,009 - INFO - 成功解析JSON，提取 8 条记录
+2025-06-30 20:00:35,162 - INFO - 成功插入 8 条分析结果
+2025-06-30 20:00:35,162 - INFO - 视频 Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis | 分析完成，共 8 条结果
+2025-06-30 20:00:55,897 - INFO - 视频分析完成
+2025-06-30 20:00:55,899 - INFO - 成功解析JSON，提取 6 条记录
+2025-06-30 20:00:56,019 - INFO - 成功插入 6 条分析结果
+2025-06-30 20:00:56,019 - INFO - 视频 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯 分析完成，共 6 条结果
+2025-06-30 20:01:05,229 - INFO - 开始分析视频: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 20:01:05,234 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:01:26,216 - INFO - 开始分析视频: 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭
+2025-06-30 20:01:26,217 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:01:44,129 - INFO - 视频分析完成
+2025-06-30 20:01:44,130 - INFO - 成功解析JSON，提取 4 条记录
+2025-06-30 20:01:44,264 - INFO - 成功插入 4 条分析结果
+2025-06-30 20:01:44,264 - INFO - 视频 Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis 分析完成，共 4 条结果
+2025-06-30 20:01:56,209 - INFO - 视频分析完成
+2025-06-30 20:01:56,210 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-30 20:01:56,282 - INFO - 成功插入 2 条分析结果
+2025-06-30 20:01:56,282 - INFO - 视频 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭 分析完成，共 2 条结果
+2025-06-30 20:02:14,318 - INFO - 开始分析视频: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:02:14,320 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:02:26,340 - INFO - 开始分析视频: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 20:02:26,340 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:02:48,130 - INFO - 视频分析完成
+2025-06-30 20:02:48,131 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-30 20:02:48,278 - INFO - 成功插入 7 条分析结果
+2025-06-30 20:02:48,278 - INFO - 视频 Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks 分析完成，共 7 条结果
+2025-06-30 20:03:17,607 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-06-30 20:03:17,609 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-06-30 20:03:18,367 - INFO - 开始分析视频: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 20:03:18,367 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:04:10,152 - INFO - 视频分析完成
+2025-06-30 20:04:10,154 - INFO - 成功解析JSON，提取 4 条记录
+2025-06-30 20:04:10,280 - INFO - 成功插入 4 条分析结果
+2025-06-30 20:04:10,280 - INFO - 视频 Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis 分析完成，共 4 条结果
+2025-06-30 20:04:17,620 - INFO - 开始分析视频: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 20:04:17,622 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:04:40,399 - INFO - 开始分析视频: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:04:40,401 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:04:54,484 - WARNING - Gemini返回空响应
+2025-06-30 20:04:54,485 - WARNING - 视频 美股創歷史新高：估值完全失控？！如何在股市高點投資？| 中美貿易協定 | NKE 財報 没有有效的分析结果
+2025-06-30 20:04:54,486 - INFO - 频道 @nick_valueinvesting 成功分析 1/2 个视频
+2025-06-30 20:04:55,491 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-06-30 20:04:55,494 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-30 20:04:55,495 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-30 20:04:56,915 - INFO - 找到 50 个视频
+2025-06-30 20:04:56,917 - INFO - 获取视频: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 20:04:56,917 - INFO - 获取视频: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 20:04:56,917 - INFO - 获取视频: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 20:04:56,917 - INFO - 获取视频: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 20:04:56,918 - INFO - 获取视频: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:04:56,918 - INFO - 获取视频: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 20:04:56,918 - INFO - 获取视频: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 20:04:56,918 - INFO - 获取视频: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 20:04:56,918 - INFO - 获取视频: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 20:04:56,918 - INFO - 获取视频: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:04:56,918 - INFO - 获取视频: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 20:04:56,919 - INFO - 获取视频: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:04:56,919 - INFO - 获取视频: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 20:04:56,919 - INFO - 获取视频: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:04:56,919 - INFO - 获取视频: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 20:04:56,919 - INFO - 获取视频: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 20:04:56,919 - INFO - 获取视频: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 20:04:56,919 - INFO - 获取视频: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 20:04:56,919 - INFO - 获取视频: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 20:04:56,920 - INFO - 获取视频: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 20:04:56,920 - INFO - 过滤后取 20 个最新视频
+2025-06-30 20:04:56,978 - INFO - 视频 https://www.youtube.com/watch?v=iEEb2HAhZQM 已存在，跳过视频信息存储
+2025-06-30 20:04:56,979 - INFO - 视频已存储到数据库: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 20:04:56,982 - INFO - 视频 https://www.youtube.com/watch?v=SyboJGHUpfs 已存在，跳过视频信息存储
+2025-06-30 20:04:56,982 - INFO - 视频已存储到数据库: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 20:04:56,987 - INFO - 视频 https://www.youtube.com/watch?v=hU0irm_Y9LI 已存在，跳过视频信息存储
+2025-06-30 20:04:56,987 - INFO - 视频已存储到数据库: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 20:04:56,994 - INFO - 视频 https://www.youtube.com/watch?v=iPRPx0psWuE 已存在，跳过视频信息存储
+2025-06-30 20:04:56,994 - INFO - 视频已存储到数据库: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 20:04:56,997 - INFO - 视频 https://www.youtube.com/watch?v=PUkTVmG8jZA 已存在，跳过视频信息存储
+2025-06-30 20:04:56,997 - INFO - 视频已存储到数据库: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:04:57,001 - INFO - 视频 https://www.youtube.com/watch?v=a7q7_SbEw4Q 已存在，跳过视频信息存储
+2025-06-30 20:04:57,001 - INFO - 视频已存储到数据库: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 20:04:57,004 - INFO - 视频 https://www.youtube.com/watch?v=KlCHLgmF_sk 已存在，跳过视频信息存储
+2025-06-30 20:04:57,005 - INFO - 视频已存储到数据库: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 20:04:57,007 - INFO - 视频 https://www.youtube.com/watch?v=iVNAhbYxxvo 已存在，跳过视频信息存储
+2025-06-30 20:04:57,008 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 20:04:57,011 - INFO - 视频 https://www.youtube.com/watch?v=IeUvavGvxz0 已存在，跳过视频信息存储
+2025-06-30 20:04:57,012 - INFO - 视频已存储到数据库: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 20:04:57,016 - INFO - 视频 https://www.youtube.com/watch?v=ecytN9uNLR0 已存在，跳过视频信息存储
+2025-06-30 20:04:57,016 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:04:57,020 - INFO - 视频 https://www.youtube.com/watch?v=XBeZD3nLSC8 已存在，跳过视频信息存储
+2025-06-30 20:04:57,021 - INFO - 视频已存储到数据库: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 20:04:57,024 - INFO - 视频 https://www.youtube.com/watch?v=iWki7twpOVw 已存在，跳过视频信息存储
+2025-06-30 20:04:57,024 - INFO - 视频已存储到数据库: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:04:57,027 - INFO - 视频 https://www.youtube.com/watch?v=craNdBm_1ZQ 已存在，跳过视频信息存储
+2025-06-30 20:04:57,027 - INFO - 视频已存储到数据库: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 20:04:57,031 - INFO - 视频 https://www.youtube.com/watch?v=0eLJQzRm8ic 已存在，跳过视频信息存储
+2025-06-30 20:04:57,031 - INFO - 视频已存储到数据库: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:04:57,034 - INFO - 视频 https://www.youtube.com/watch?v=Gb_FISYCtcM 已存在，跳过视频信息存储
+2025-06-30 20:04:57,035 - INFO - 视频已存储到数据库: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 20:04:57,038 - INFO - 视频 https://www.youtube.com/watch?v=gjup7u6iDug 已存在，跳过视频信息存储
+2025-06-30 20:04:57,038 - INFO - 视频已存储到数据库: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 20:04:57,041 - INFO - 视频 https://www.youtube.com/watch?v=FsHpejtxmN4 已存在，跳过视频信息存储
+2025-06-30 20:04:57,041 - INFO - 视频已存储到数据库: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 20:04:57,045 - INFO - 视频 https://www.youtube.com/watch?v=wMtZEFoOeg8 已存在，跳过视频信息存储
+2025-06-30 20:04:57,045 - INFO - 视频已存储到数据库: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 20:04:57,048 - INFO - 视频 https://www.youtube.com/watch?v=MTyLOPFhj7A 已存在，跳过视频信息存储
+2025-06-30 20:04:57,049 - INFO - 视频已存储到数据库: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 20:04:57,052 - INFO - 视频 https://www.youtube.com/watch?v=45iFeuNmQz8 已存在，跳过视频信息存储
+2025-06-30 20:04:57,052 - INFO - 视频已存储到数据库: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 20:04:57,052 - INFO - 频道 @parkevtatevosiancfa9544 找到 20 个视频
+2025-06-30 20:04:57,117 - INFO - 视频 Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock 已分析过，跳过
+2025-06-30 20:04:57,142 - INFO - 视频 Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock 已分析过，跳过
+2025-06-30 20:04:57,160 - INFO - 视频 What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks 已分析过，跳过
+2025-06-30 20:04:57,174 - INFO - 视频 Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction 已分析过，跳过
+2025-06-30 20:04:57,188 - INFO - 视频 Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks 已分析过，跳过
+2025-06-30 20:04:57,203 - INFO - 视频 Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis 已分析过，跳过
+2025-06-30 20:04:57,217 - INFO - 视频 Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu 已分析过，跳过
+2025-06-30 20:04:57,231 - INFO - 视频 Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis | 已分析过，跳过
+2025-06-30 20:04:57,246 - INFO - 视频 Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis 已分析过，跳过
+2025-06-30 20:04:57,263 - INFO - 视频 Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks 已分析过，跳过
+2025-06-30 20:04:57,278 - INFO - 视频 Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis 已分析过，跳过
+2025-06-30 20:04:57,292 - INFO - 开始分析视频: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:04:57,292 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:05:22,721 - INFO - 视频分析完成
+2025-06-30 20:05:22,722 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-30 20:05:22,767 - INFO - 成功插入 1 条分析结果
+2025-06-30 20:05:22,767 - INFO - 视频 Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy 分析完成，共 1 条结果
+2025-06-30 20:05:38,695 - INFO - 视频分析完成
+2025-06-30 20:05:38,696 - INFO - 成功解析JSON，提取 16 条记录
+2025-06-30 20:05:38,995 - INFO - 成功插入 16 条分析结果
+2025-06-30 20:05:38,995 - INFO - 视频 Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅ 分析完成，共 16 条结果
+2025-06-30 20:05:52,833 - INFO - 开始分析视频: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 20:05:52,834 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:06:09,054 - INFO - 开始分析视频: 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔
+2025-06-30 20:06:09,055 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:06:29,331 - INFO - 视频分析完成
+2025-06-30 20:06:29,333 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-30 20:06:29,394 - INFO - 成功插入 1 条分析结果
+2025-06-30 20:06:29,394 - INFO - 视频 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔 分析完成，共 1 条结果
+2025-06-30 20:06:59,453 - INFO - 开始分析视频: 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰
+2025-06-30 20:06:59,454 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:07:21,434 - INFO - 视频分析完成
+2025-06-30 20:07:21,434 - INFO - 成功解析JSON，提取 7 条记录
+2025-06-30 20:07:21,582 - INFO - 成功插入 7 条分析结果
+2025-06-30 20:07:21,583 - INFO - 视频 What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy 分析完成，共 7 条结果
+2025-06-30 20:07:25,135 - INFO - 视频分析完成
+2025-06-30 20:07:25,136 - INFO - 成功解析JSON，提取 3 条记录
+2025-06-30 20:07:25,180 - INFO - 成功插入 3 条分析结果
+2025-06-30 20:07:25,180 - INFO - 视频 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰 分析完成，共 3 条结果
+2025-06-30 20:07:51,681 - INFO - 开始分析视频: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:07:51,681 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:07:55,188 - INFO - 频道 @StockswithJosh 成功分析 7/7 个视频
+2025-06-30 20:07:56,196 - INFO - 处理频道: @MarkRoussinCPA (4/5)
+2025-06-30 20:07:56,199 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-30 20:07:56,200 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-30 20:07:56,978 - INFO - 找到 50 个视频
+2025-06-30 20:07:56,979 - INFO - 获取视频: 5 BEST Stocks to BUY in July 2025
+2025-06-30 20:07:56,980 - INFO - 过滤后取 1 个最新视频
+2025-06-30 20:07:57,007 - INFO - 视频 https://www.youtube.com/watch?v=YImsDJ8hR2A 已存在，跳过视频信息存储
+2025-06-30 20:07:57,007 - INFO - 视频已存储到数据库: 5 BEST Stocks to BUY in July 2025
+2025-06-30 20:07:57,008 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-06-30 20:07:57,033 - INFO - 视频 5 BEST Stocks to BUY in July 2025 已分析过，跳过
+2025-06-30 20:07:57,033 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-06-30 20:07:58,038 - INFO - 处理频道: @AverageJoeInvestor (5/5)
+2025-06-30 20:07:58,041 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-06-30 20:07:58,041 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-06-30 20:07:58,576 - INFO - 找到 50 个视频
+2025-06-30 20:07:58,576 - INFO - 获取视频: I Sold 10 Delta Covered Calls on QQQ for 651 Days?!
+2025-06-30 20:07:58,576 - INFO - 获取视频: Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST)
+2025-06-30 20:07:58,577 - INFO - 过滤后取 2 个最新视频
+2025-06-30 20:07:58,593 - INFO - 视频 https://www.youtube.com/watch?v=I-_JhGrCjGE 已存在，跳过视频信息存储
+2025-06-30 20:07:58,594 - INFO - 视频已存储到数据库: I Sold 10 Delta Covered Calls on QQQ for 651 Days?!
+2025-06-30 20:07:58,603 - INFO - 视频 https://www.youtube.com/watch?v=vjWX5-S81dE 已存在，跳过视频信息存储
+2025-06-30 20:07:58,603 - INFO - 视频已存储到数据库: Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST)
+2025-06-30 20:07:58,604 - INFO - 频道 @AverageJoeInvestor 找到 2 个视频
+2025-06-30 20:07:58,633 - INFO - 视频 I Sold 10 Delta Covered Calls on QQQ for 651 Days?! 已分析过，跳过
+2025-06-30 20:07:58,651 - INFO - 视频 Does Selling Daily 20 Delta Covered Calls BEAT QQQ?! (FULL BACK-TEST) 已分析过，跳过
+2025-06-30 20:07:58,651 - INFO - 频道 @AverageJoeInvestor 成功分析 2/2 个视频
+2025-06-30 20:07:59,656 - INFO - 管道运行完成！成功处理 5/5 个频道
+2025-06-30 20:07:59,657 - INFO - YouTube视频分析完成
+2025-06-30 20:07:59,657 - INFO - 跳过主分析和结果报告生成
+2025-06-30 20:07:59,657 - INFO - 每日自动分析流程完成！
+2025-06-30 20:08:48,965 - INFO - 开始每日自动分析流程
+2025-06-30 20:08:48,967 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-30 20:08:48,968 - INFO - 数据库表初始化完成
+2025-06-30 20:08:48,969 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-30 20:08:48,971 - INFO - YouTube服务初始化成功
+2025-06-30 20:08:48,971 - INFO - Gemini客户端初始化成功
+2025-06-30 20:08:48,971 - INFO - YouTube Pipeline 初始化成功
+2025-06-30 20:08:49,037 - INFO - 开始分析时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 20:08:49,037 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/1)
+2025-06-30 20:08:49,038 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-30 20:08:49,038 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-30 20:08:50,447 - INFO - 找到 50 个视频
+2025-06-30 20:08:50,447 - INFO - 获取视频: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 20:08:50,448 - INFO - 获取视频: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 20:08:50,448 - INFO - 获取视频: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 20:08:50,448 - INFO - 获取视频: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 20:08:50,448 - INFO - 获取视频: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:08:50,448 - INFO - 获取视频: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 20:08:50,448 - INFO - 获取视频: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 20:08:50,448 - INFO - 获取视频: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 20:08:50,449 - INFO - 获取视频: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 20:08:50,449 - INFO - 获取视频: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:08:50,449 - INFO - 获取视频: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 20:08:50,449 - INFO - 获取视频: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:08:50,449 - INFO - 获取视频: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 20:08:50,449 - INFO - 获取视频: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:08:50,449 - INFO - 获取视频: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 20:08:50,449 - INFO - 获取视频: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 20:08:50,450 - INFO - 获取视频: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 20:08:50,450 - INFO - 获取视频: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 20:08:50,450 - INFO - 获取视频: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 20:08:50,450 - INFO - 获取视频: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 20:08:50,450 - INFO - 过滤后取 20 个最新视频
+2025-06-30 20:08:50,511 - INFO - 视频 https://www.youtube.com/watch?v=iEEb2HAhZQM 已存在，跳过视频信息存储
+2025-06-30 20:08:50,511 - INFO - 视频已存储到数据库: Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock
+2025-06-30 20:08:50,516 - INFO - 视频 https://www.youtube.com/watch?v=SyboJGHUpfs 已存在，跳过视频信息存储
+2025-06-30 20:08:50,517 - INFO - 视频已存储到数据库: Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock
+2025-06-30 20:08:50,522 - INFO - 视频 https://www.youtube.com/watch?v=hU0irm_Y9LI 已存在，跳过视频信息存储
+2025-06-30 20:08:50,523 - INFO - 视频已存储到数据库: What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks
+2025-06-30 20:08:50,527 - INFO - 视频 https://www.youtube.com/watch?v=iPRPx0psWuE 已存在，跳过视频信息存储
+2025-06-30 20:08:50,527 - INFO - 视频已存储到数据库: Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction
+2025-06-30 20:08:50,531 - INFO - 视频 https://www.youtube.com/watch?v=PUkTVmG8jZA 已存在，跳过视频信息存储
+2025-06-30 20:08:50,531 - INFO - 视频已存储到数据库: Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:08:50,535 - INFO - 视频 https://www.youtube.com/watch?v=a7q7_SbEw4Q 已存在，跳过视频信息存储
+2025-06-30 20:08:50,535 - INFO - 视频已存储到数据库: Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis
+2025-06-30 20:08:50,539 - INFO - 视频 https://www.youtube.com/watch?v=KlCHLgmF_sk 已存在，跳过视频信息存储
+2025-06-30 20:08:50,539 - INFO - 视频已存储到数据库: Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu
+2025-06-30 20:08:50,542 - INFO - 视频 https://www.youtube.com/watch?v=iVNAhbYxxvo 已存在，跳过视频信息存储
+2025-06-30 20:08:50,543 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis |
+2025-06-30 20:08:50,553 - INFO - 视频 https://www.youtube.com/watch?v=IeUvavGvxz0 已存在，跳过视频信息存储
+2025-06-30 20:08:50,554 - INFO - 视频已存储到数据库: Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis
+2025-06-30 20:08:50,557 - INFO - 视频 https://www.youtube.com/watch?v=ecytN9uNLR0 已存在，跳过视频信息存储
+2025-06-30 20:08:50,557 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks
+2025-06-30 20:08:50,561 - INFO - 视频 https://www.youtube.com/watch?v=XBeZD3nLSC8 已存在，跳过视频信息存储
+2025-06-30 20:08:50,561 - INFO - 视频已存储到数据库: Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis
+2025-06-30 20:08:50,564 - INFO - 视频 https://www.youtube.com/watch?v=iWki7twpOVw 已存在，跳过视频信息存储
+2025-06-30 20:08:50,565 - INFO - 视频已存储到数据库: Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy
+2025-06-30 20:08:50,569 - INFO - 视频 https://www.youtube.com/watch?v=craNdBm_1ZQ 已存在，跳过视频信息存储
+2025-06-30 20:08:50,569 - INFO - 视频已存储到数据库: What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy
+2025-06-30 20:08:50,572 - INFO - 视频 https://www.youtube.com/watch?v=0eLJQzRm8ic 已存在，跳过视频信息存储
+2025-06-30 20:08:50,572 - INFO - 视频已存储到数据库: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:08:50,575 - INFO - 视频 https://www.youtube.com/watch?v=Gb_FISYCtcM 已存在，跳过视频信息存储
+2025-06-30 20:08:50,576 - INFO - 视频已存储到数据库: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 20:08:50,579 - INFO - 视频 https://www.youtube.com/watch?v=gjup7u6iDug 已存在，跳过视频信息存储
+2025-06-30 20:08:50,580 - INFO - 视频已存储到数据库: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 20:08:50,583 - INFO - 视频 https://www.youtube.com/watch?v=FsHpejtxmN4 已存在，跳过视频信息存储
+2025-06-30 20:08:50,583 - INFO - 视频已存储到数据库: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 20:08:50,587 - INFO - 视频 https://www.youtube.com/watch?v=wMtZEFoOeg8 已存在，跳过视频信息存储
+2025-06-30 20:08:50,587 - INFO - 视频已存储到数据库: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 20:08:50,590 - INFO - 视频 https://www.youtube.com/watch?v=MTyLOPFhj7A 已存在，跳过视频信息存储
+2025-06-30 20:08:50,591 - INFO - 视频已存储到数据库: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 20:08:50,595 - INFO - 视频 https://www.youtube.com/watch?v=45iFeuNmQz8 已存在，跳过视频信息存储
+2025-06-30 20:08:50,595 - INFO - 视频已存储到数据库: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 20:08:50,595 - INFO - 频道 @parkevtatevosiancfa9544 找到 20 个视频
+2025-06-30 20:08:50,665 - INFO - 视频 Best Stocks to Buy: Hims & Hers Stock vs. UnitedHealth Stock | HIMS Stock vs. UNH Stock 已分析过，跳过
+2025-06-30 20:08:50,679 - INFO - 视频 Tesla Stock vs. Nvidia Stock: Who Wins? | #tslastock #tsla #nvda #nvdastock #teslastock #nvidiastock 已分析过，跳过
+2025-06-30 20:08:50,691 - INFO - 视频 What's Going on With Nike Stock? | NKE Stock Analysis | Growth Stocks | Dividend Stocks 已分析过，跳过
+2025-06-30 20:08:50,705 - INFO - 视频 Where Will Hims & Hers Stock Be in 2030? | HIMS Stock Analysis | HIMS Stock Prediction 已分析过，跳过
+2025-06-30 20:08:50,718 - INFO - 视频 Great News for Micron Stock Investors! | MU Stock Analysis | Semiconductor Stocks | AI Stocks 已分析过，跳过
+2025-06-30 20:08:50,731 - INFO - 视频 Best AI Stocks: Tesla Stock vs. Nvidia Stock | TSLA Stock Analysis | NVDA Stock Analysis 已分析过，跳过
+2025-06-30 20:08:50,744 - INFO - 视频 Buy Micron Stock Right Now? | #semiconductorstocks #aistocks #aistockstobuy #bestaistockstobuy #mu 已分析过，跳过
+2025-06-30 20:08:50,757 - INFO - 视频 Why Is Everyone Talking About Adobe Stock? | ADBE Stock Analysis | 已分析过，跳过
+2025-06-30 20:08:50,770 - INFO - 视频 Great News for Hims & Hers Stock Investors! | HIMS Stock Analysis 已分析过，跳过
+2025-06-30 20:08:50,783 - INFO - 视频 Why Is Everyone Talking About Micron Stock? | MU Stock Analysis | Semiconductor Stocks | AI Stocks 已分析过，跳过
+2025-06-30 20:08:50,796 - INFO - 视频 Micron Stock News in 3 Minutes! | Semiconductor Stocks | AI Stocks | MU Stock Analysis 已分析过，跳过
+2025-06-30 20:08:50,808 - INFO - 视频 Nike Stock Soars! | #nike #nkesstock #bestgrowthstocks #stockmarket #stockmarkettips #stockstobuy 已分析过，跳过
+2025-06-30 20:08:50,821 - INFO - 视频 What's Going on With Micron Stock? | MU Stock Analysis | Best AI Stocks to Buy 已分析过，跳过
+2025-06-30 20:08:50,834 - INFO - 开始分析视频: Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis
+2025-06-30 20:08:50,834 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:09:19,914 - INFO - 视频分析完成
+2025-06-30 20:09:19,916 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-30 20:09:19,959 - INFO - 成功插入 1 条分析结果
+2025-06-30 20:09:19,959 - INFO - 视频 Nike Stock Soars After Assuring Investors a Recovery is Underway | NKE Stock Analysis 分析完成，共 1 条结果
+2025-06-30 20:09:50,009 - INFO - 开始分析视频: Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news
+2025-06-30 20:09:50,009 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:10:30,806 - INFO - 视频分析完成
+2025-06-30 20:10:30,807 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-30 20:10:30,875 - INFO - 成功插入 2 条分析结果
+2025-06-30 20:10:30,875 - INFO - 视频 Hims Stock Prediction! | #himsstock #hims #bestgrowthstocks #bestgrowthstocks #stockmarket #news 分析完成，共 2 条结果
+2025-06-30 20:11:00,987 - INFO - 开始分析视频: Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips
+2025-06-30 20:11:00,988 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:11:54,636 - INFO - 视频分析完成
+2025-06-30 20:11:54,638 - INFO - 成功解析JSON，提取 5 条记录
+2025-06-30 20:11:54,780 - INFO - 成功插入 5 条分析结果
+2025-06-30 20:11:54,780 - INFO - 视频 Adobe Stock Investors Got Huge News! | #stockmarket #aistocks #bestgrowthstocks #stockmarkettips 分析完成，共 5 条结果
+2025-06-30 20:12:24,845 - INFO - 开始分析视频: Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks
+2025-06-30 20:12:24,845 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:12:56,696 - INFO - 视频分析完成
+2025-06-30 20:12:56,699 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-30 20:12:56,758 - INFO - 成功插入 1 条分析结果
+2025-06-30 20:12:56,758 - INFO - 视频 Quantumscape Stock Investors Massive News! | #stockmarket #bestgrowthstocks #stockmarkettips #stocks 分析完成，共 1 条结果
+2025-06-30 20:13:26,823 - INFO - 开始分析视频: What's Going on With Adobe Stock? | ADBE Stock Analysis
+2025-06-30 20:13:26,823 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:14:36,639 - INFO - 视频分析完成
+2025-06-30 20:14:36,642 - INFO - 成功解析JSON，提取 12 条记录
+2025-06-30 20:14:36,857 - INFO - 成功插入 12 条分析结果
+2025-06-30 20:14:36,857 - INFO - 视频 What's Going on With Adobe Stock? | ADBE Stock Analysis 分析完成，共 12 条结果
+2025-06-30 20:15:06,921 - INFO - 开始分析视频: Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock
+2025-06-30 20:15:06,921 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:16:14,052 - INFO - 视频分析完成
+2025-06-30 20:16:14,055 - INFO - 成功解析JSON，提取 5 条记录
+2025-06-30 20:16:14,200 - INFO - 成功插入 5 条分析结果
+2025-06-30 20:16:14,201 - INFO - 视频 Hims & Hers Stock Investors Need to Know This Before Buying or Selling This Growth Stock 分析完成，共 5 条结果
+2025-06-30 20:16:44,252 - INFO - 开始分析视频: Incredible News for QuantumScape Stock Investors! | QS Stock Analysis
+2025-06-30 20:16:44,252 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:18:13,562 - INFO - 视频分析完成
+2025-06-30 20:18:13,565 - INFO - 成功解析JSON，提取 26 条记录
+2025-06-30 20:18:13,964 - INFO - 成功插入 26 条分析结果
+2025-06-30 20:18:13,965 - INFO - 视频 Incredible News for QuantumScape Stock Investors! | QS Stock Analysis 分析完成，共 26 条结果
+2025-06-30 20:18:43,969 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 20/20 个视频
+2025-06-30 20:18:44,975 - INFO - 处理频道: @StockChartsTV (2/7)
+2025-06-30 20:18:44,978 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-06-30 20:18:44,979 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-06-30 20:18:46,844 - INFO - 找到 50 个视频
+2025-06-30 20:18:46,845 - INFO - 获取视频: Pullbacks & Reversals: Stocks Setting Up for Big Moves!
+2025-06-30 20:18:46,846 - INFO - 过滤后取 1 个最新视频
+2025-06-30 20:18:46,897 - INFO - 视频已存储到数据库: Pullbacks & Reversals: Stocks Setting Up for Big Moves!
+2025-06-30 20:18:46,897 - INFO - 频道 @StockChartsTV 找到 1 个视频
+2025-06-30 20:18:46,919 - INFO - 开始分析视频: Pullbacks & Reversals: Stocks Setting Up for Big Moves!
+2025-06-30 20:18:46,919 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:21:24,406 - INFO - 视频分析完成
+2025-06-30 20:21:24,409 - INFO - 成功解析JSON，提取 40 条记录
+2025-06-30 20:21:24,960 - INFO - 成功插入 40 条分析结果
+2025-06-30 20:21:24,961 - INFO - 视频 Pullbacks & Reversals: Stocks Setting Up for Big Moves! 分析完成，共 40 条结果
+2025-06-30 20:21:54,966 - INFO - 频道 @StockChartsTV 成功分析 1/1 个视频
+2025-06-30 20:21:55,972 - INFO - 处理频道: @claytrader (3/7)
+2025-06-30 20:21:55,976 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-06-30 20:21:55,976 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-06-30 20:21:57,102 - INFO - 找到 50 个视频
+2025-06-30 20:21:57,103 - INFO - 过滤后取 0 个最新视频
+2025-06-30 20:21:57,103 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-06-30 20:21:58,106 - INFO - 处理频道: @investorsbusinessdaily (4/7)
+2025-06-30 20:21:58,108 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-06-30 20:21:58,108 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-06-30 20:21:59,254 - INFO - 找到 50 个视频
+2025-06-30 20:21:59,254 - INFO - 获取视频: Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD
+2025-06-30 20:21:59,254 - INFO - 获取视频: Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks
+2025-06-30 20:21:59,255 - INFO - 获取视频: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 20:21:59,255 - INFO - 过滤后取 3 个最新视频
+2025-06-30 20:21:59,294 - INFO - 视频 https://www.youtube.com/watch?v=0rfBmaaF2bc 已存在，跳过视频信息存储
+2025-06-30 20:21:59,295 - INFO - 视频已存储到数据库: Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD
+2025-06-30 20:21:59,300 - INFO - 视频 https://www.youtube.com/watch?v=FOy6ZXxwkh4 已存在，跳过视频信息存储
+2025-06-30 20:21:59,300 - INFO - 视频已存储到数据库: Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks
+2025-06-30 20:21:59,304 - INFO - 视频 https://www.youtube.com/watch?v=nN9mDOqsi10 已存在，跳过视频信息存储
+2025-06-30 20:21:59,305 - INFO - 视频已存储到数据库: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 20:21:59,305 - INFO - 频道 @investorsbusinessdaily 找到 3 个视频
+2025-06-30 20:21:59,333 - INFO - 视频 Here’s What’s Driving The Current Market Supercycle – And How Long It Could Last | IBD 已分析过，跳过
+2025-06-30 20:21:59,348 - INFO - 视频 Cathie Wood’s 2025 Playbook: Disruption, Risk And A Massive Comeback For Speculative Growth Stocks 已分析过，跳过
+2025-06-30 20:21:59,362 - INFO - 开始分析视频: Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today
+2025-06-30 20:21:59,362 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:22:23,187 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 20:22:23,188 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 20:22:23,188 - ERROR - 处理视频 Pressing The Gas Early Paid Off Ahead Of New Highs; AMZN, AS, TOST In Focus | Stock Market Today 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1084665) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-06-30 20:22:23,189 - INFO - 频道 @investorsbusinessdaily 成功分析 2/3 个视频
+2025-06-30 20:22:24,195 - INFO - 处理频道: @StockswithJosh (5/7)
+2025-06-30 20:22:24,198 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-06-30 20:22:24,198 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-06-30 20:22:24,912 - INFO - 找到 50 个视频
+2025-06-30 20:22:24,912 - INFO - 获取视频: 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐
+2025-06-30 20:22:24,913 - INFO - 获取视频: 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆
+2025-06-30 20:22:24,913 - INFO - 获取视频: 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯
+2025-06-30 20:22:24,913 - INFO - 获取视频: 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭
+2025-06-30 20:22:24,913 - INFO - 获取视频: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 20:22:24,913 - INFO - 获取视频: 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔
+2025-06-30 20:22:24,913 - INFO - 获取视频: 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰
+2025-06-30 20:22:24,914 - INFO - 过滤后取 7 个最新视频
+2025-06-30 20:22:24,932 - INFO - 视频 https://www.youtube.com/watch?v=MHBEQ-Dl2kE 已存在，跳过视频信息存储
+2025-06-30 20:22:24,936 - INFO - 视频已存储到数据库: 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐
+2025-06-30 20:22:24,943 - INFO - 视频 https://www.youtube.com/watch?v=0cCU77_tuK0 已存在，跳过视频信息存储
+2025-06-30 20:22:24,943 - INFO - 视频已存储到数据库: 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆
+2025-06-30 20:22:24,951 - INFO - 视频 https://www.youtube.com/watch?v=vCOAEc-pQLE 已存在，跳过视频信息存储
+2025-06-30 20:22:24,952 - INFO - 视频已存储到数据库: 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯
+2025-06-30 20:22:24,960 - INFO - 视频 https://www.youtube.com/watch?v=G4qjg0OjNIE 已存在，跳过视频信息存储
+2025-06-30 20:22:24,964 - INFO - 视频已存储到数据库: 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭
+2025-06-30 20:22:24,969 - INFO - 视频 https://www.youtube.com/watch?v=JyZaSrUEVtY 已存在，跳过视频信息存储
+2025-06-30 20:22:24,970 - INFO - 视频已存储到数据库: Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅
+2025-06-30 20:22:24,975 - INFO - 视频 https://www.youtube.com/watch?v=arXqZSfr01U 已存在，跳过视频信息存储
+2025-06-30 20:22:24,976 - INFO - 视频已存储到数据库: 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔
+2025-06-30 20:22:24,980 - INFO - 视频 https://www.youtube.com/watch?v=C8tlK4D6CpE 已存在，跳过视频信息存储
+2025-06-30 20:22:24,981 - INFO - 视频已存储到数据库: 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰
+2025-06-30 20:22:24,981 - INFO - 频道 @StockswithJosh 找到 7 个视频
+2025-06-30 20:22:25,004 - INFO - 视频 💥 Before It Pops: Why I'm Eyeing TTD for a Big Run! 🧐 已分析过，跳过
+2025-06-30 20:22:25,019 - INFO - 视频 📉 Nike, Lululemon, or Enphase: Which Comeback Stock Wins? 🏆 已分析过，跳过
+2025-06-30 20:22:25,033 - INFO - 视频 🚀 Apple Could Explode in July — But Only If This Happens First! 🎯 已分析过，跳过
+2025-06-30 20:22:25,047 - INFO - 视频 👎 Trump Terminates Canada Talks — Will Markets Lose Confidence? 😭 已分析过，跳过
+2025-06-30 20:22:25,061 - INFO - 视频 Best Stock to Buy for July 2025 🚀 Here is the PLAN ✅ 已分析过，跳过
+2025-06-30 20:22:25,075 - INFO - 视频 🚀 CPNG Coupang Breakout Alert! $35 in Sight? 🤔 已分析过，跳过
+2025-06-30 20:22:25,094 - INFO - 视频 🚀 Netflix Above $1300? Here’s Why It Could Hit $1400 Soon! 💰 已分析过，跳过
+2025-06-30 20:22:25,094 - INFO - 频道 @StockswithJosh 成功分析 7/7 个视频
+2025-06-30 20:22:26,099 - INFO - 处理频道: @MarkRoussinCPA (6/7)
+2025-06-30 20:22:26,101 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-30 20:22:26,101 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-30 20:22:26,596 - INFO - 找到 50 个视频
+2025-06-30 20:22:26,596 - INFO - 获取视频: 5 BEST Stocks to BUY in July 2025
+2025-06-30 20:22:26,597 - INFO - 过滤后取 1 个最新视频
+2025-06-30 20:22:26,607 - INFO - 视频 https://www.youtube.com/watch?v=YImsDJ8hR2A 已存在，跳过视频信息存储
+2025-06-30 20:22:26,607 - INFO - 视频已存储到数据库: 5 BEST Stocks to BUY in July 2025
+2025-06-30 20:22:26,607 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-06-30 20:22:26,634 - INFO - 视频 5 BEST Stocks to BUY in July 2025 已分析过，跳过
+2025-06-30 20:22:26,634 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-06-30 20:23:10,998 - INFO - 开始每日自动分析流程
+2025-06-30 20:23:10,998 - INFO - 步骤2: 开始主分析...
+2025-06-30 20:23:11,001 - INFO - 数据库表初始化完成
+2025-06-30 20:23:11,001 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,001 - INFO - 主分析器初始化成功
+2025-06-30 20:23:11,067 - INFO - 开始主分析
+2025-06-30 20:23:11,067 - INFO - 时间范围: 2025-06-27 00:00:00 到 2025-06-30 23:59:59
+2025-06-30 20:23:11,067 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-06-30 20:23:11,105 - INFO - 获取到 153 条原始数据
+2025-06-30 20:23:11,105 - INFO - 开始并行分析 9 个股票，使用 9 个线程
+2025-06-30 20:23:11,105 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,106 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,106 - INFO - 开始分析股票 AAPL 的主数据
+2025-06-30 20:23:11,106 - INFO - 开始分析股票 AMZN 的主数据
+2025-06-30 20:23:11,106 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,106 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,106 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,106 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,106 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,107 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,108 - INFO - 开始分析股票 META 的主数据
+2025-06-30 20:23:11,108 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,108 - INFO - 开始分析股票 GOOGL 的主数据
+2025-06-30 20:23:11,108 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,108 - INFO - 开始分析股票 MSFT 的主数据
+2025-06-30 20:23:11,109 - INFO - Gemini客户端初始化成功
+2025-06-30 20:23:11,109 - INFO - 开始分析股票 NVDA 的主数据
+2025-06-30 20:23:11,109 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,109 - INFO - 开始分析股票 QQQ 的主数据
+2025-06-30 20:23:11,109 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,110 - INFO - 开始分析股票 SPY 的主数据
+2025-06-30 20:23:11,110 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,111 - INFO - 开始分析股票 TSLA 的主数据
+2025-06-30 20:23:11,111 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,112 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,113 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:11,114 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-30 20:23:19,706 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:19,707 - INFO - 股票 AMZN 主分析完成
+2025-06-30 20:23:19,848 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-06-30 20:23:19,848 - INFO - 股票 AMZN 分析完成，总分: 0.650
+2025-06-30 20:23:19,848 - INFO - 股票 AMZN 处理成功
+2025-06-30 20:23:26,869 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:26,870 - INFO - 股票 GOOGL 主分析完成
+2025-06-30 20:23:27,032 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-06-30 20:23:27,033 - INFO - 股票 GOOGL 分析完成，总分: 0.300
+2025-06-30 20:23:27,033 - INFO - 股票 GOOGL 处理成功
+2025-06-30 20:23:27,505 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:27,505 - INFO - 股票 MSFT 主分析完成
+2025-06-30 20:23:27,521 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-06-30 20:23:27,521 - INFO - 股票 MSFT 分析完成，总分: -0.425
+2025-06-30 20:23:27,522 - INFO - 股票 MSFT 处理成功
+2025-06-30 20:23:28,044 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:28,044 - INFO - 股票 META 主分析完成
+2025-06-30 20:23:28,060 - INFO - 成功插入股票 META 的主分析结果
+2025-06-30 20:23:28,060 - INFO - 股票 META 分析完成，总分: 0.370
+2025-06-30 20:23:28,061 - INFO - 股票 META 处理成功
+2025-06-30 20:23:38,646 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:38,647 - INFO - 股票 AAPL 主分析完成
+2025-06-30 20:23:38,754 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-06-30 20:23:38,754 - INFO - 股票 AAPL 分析完成，总分: 0.438
+2025-06-30 20:23:38,754 - INFO - 股票 AAPL 处理成功
+2025-06-30 20:23:47,628 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:47,629 - INFO - 股票 TSLA 主分析完成
+2025-06-30 20:23:47,738 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-06-30 20:23:47,738 - INFO - 股票 TSLA 分析完成，总分: -0.330
+2025-06-30 20:23:47,738 - INFO - 股票 TSLA 处理成功
+2025-06-30 20:23:50,498 - INFO - 主分析JSON解析成功
+2025-06-30 20:23:50,499 - INFO - 股票 NVDA 主分析完成
+2025-06-30 20:23:50,543 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-06-30 20:23:50,543 - INFO - 股票 NVDA 分析完成，总分: 0.520
+2025-06-30 20:23:50,543 - INFO - 股票 NVDA 处理成功
+2025-06-30 20:24:15,251 - INFO - 主分析JSON解析成功
+2025-06-30 20:24:15,253 - INFO - 股票 QQQ 主分析完成
+2025-06-30 20:24:15,408 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-06-30 20:24:15,408 - INFO - 股票 QQQ 分析完成，总分: 0.320
+2025-06-30 20:24:15,409 - INFO - 股票 QQQ 处理成功
+2025-06-30 20:24:54,671 - INFO - 主分析JSON解析成功
+2025-06-30 20:24:54,673 - INFO - 股票 SPY 主分析完成
+2025-06-30 20:24:54,861 - INFO - 成功插入股票 SPY 的主分析结果
+2025-06-30 20:24:54,862 - INFO - 股票 SPY 分析完成，总分: 0.220
+2025-06-30 20:24:54,862 - INFO - 股票 SPY 处理成功
+2025-06-30 20:24:54,863 - INFO - 分析完成: 9/9 个股票成功处理
+2025-06-30 20:24:54,863 - INFO - 主分析完成！成功分析 9/9 个股票
+2025-06-30 20:24:54,863 - INFO - 主分析完成
+2025-06-30 20:24:54,863 - INFO - 步骤3: 生成结果报告...
+2025-06-30 20:24:54,930 - INFO - 结果已导出到文件: results/result_2025-06-30.txt
+2025-06-30 20:24:54,930 - INFO - 结果报告生成完成
+2025-06-30 20:24:54,930 - INFO - 每日自动分析流程完成！

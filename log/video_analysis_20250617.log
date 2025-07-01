@@ -1,0 +1,377 @@
+2025-06-17 17:09:15,023 - INFO - 开始每日自动分析流程
+2025-06-17 17:09:15,023 - INFO - 步骤1: 开始YouTube视频分析...
+2025-06-17 17:09:15,028 - INFO - 数据库表初始化完成
+2025-06-17 17:09:15,029 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-17 17:09:15,032 - INFO - YouTube服务初始化成功
+2025-06-17 17:09:15,032 - INFO - Gemini客户端初始化成功
+2025-06-17 17:09:15,032 - INFO - YouTube Pipeline 初始化成功
+2025-06-17 17:09:15,033 - INFO - 开始分析时间范围: 2025-06-16 00:00:00 到 2025-06-17 23:59:59
+2025-06-17 17:09:15,033 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-06-17 17:09:15,057 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-06-17 17:09:15,057 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-06-17 17:09:15,695 - INFO - 找到 50 个视频
+2025-06-17 17:09:15,695 - INFO - 获取视频: 所以是5浪假摔？NaNa说美股(2025.06.16)
+2025-06-17 17:09:15,696 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:09:15,766 - INFO - 视频已存储到数据库: 所以是5浪假摔？NaNa说美股(2025.06.16)
+2025-06-17 17:09:15,766 - INFO - 频道 @NaNaShuoMeiGu 找到 1 个视频
+2025-06-17 17:09:15,829 - INFO - 开始分析视频: 所以是5浪假摔？NaNa说美股(2025.06.16)
+2025-06-17 17:09:15,829 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:10:35,593 - INFO - 视频分析完成
+2025-06-17 17:10:35,596 - INFO - 成功解析JSON，提取 19 条记录
+2025-06-17 17:10:35,899 - INFO - 成功插入 19 条分析结果
+2025-06-17 17:10:35,899 - INFO - 视频 所以是5浪假摔？NaNa说美股(2025.06.16) 分析完成，共 19 条结果
+2025-06-17 17:11:05,905 - INFO - 频道 @NaNaShuoMeiGu 成功分析 1/1 个视频
+2025-06-17 17:11:06,912 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-06-17 17:11:06,915 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-06-17 17:11:06,915 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-06-17 17:11:07,524 - INFO - 找到 50 个视频
+2025-06-17 17:11:07,524 - INFO - 获取视频: 美股：买入的股不涨，还没买的大涨，生气。【2025-06-16】
+2025-06-17 17:11:07,525 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:11:07,573 - INFO - 视频已存储到数据库: 美股：买入的股不涨，还没买的大涨，生气。【2025-06-16】
+2025-06-17 17:11:07,573 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-06-17 17:11:07,636 - INFO - 开始分析视频: 美股：买入的股不涨，还没买的大涨，生气。【2025-06-16】
+2025-06-17 17:11:07,636 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:12:18,287 - INFO - 视频分析完成
+2025-06-17 17:12:18,289 - INFO - 成功解析JSON，提取 17 条记录
+2025-06-17 17:12:18,589 - INFO - 成功插入 17 条分析结果
+2025-06-17 17:12:18,590 - INFO - 视频 美股：买入的股不涨，还没买的大涨，生气。【2025-06-16】 分析完成，共 17 条结果
+2025-06-17 17:12:48,594 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-06-17 17:12:49,599 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-06-17 17:12:49,602 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-06-17 17:12:49,602 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-06-17 17:12:49,938 - INFO - 找到 50 个视频
+2025-06-17 17:12:49,938 - INFO - 获取视频: 6月16日，我们新推的AMD暴力起飞了！美股机会解读：英伟达，特斯拉，ALAB，OKLO，SMR，CRCL，脑再生科技，QUBT，MP，游戏驿站，HOOD。【10分钟版】❤️➡️ #美股推荐2025
+2025-06-17 17:12:49,939 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:12:49,987 - INFO - 视频已存储到数据库: 6月16日，我们新推的AMD暴力起飞了！美股机会解读：英伟达，特斯拉，ALAB，OKLO，SMR，CRCL，脑再生科技，QUBT，MP，游戏驿站，HOOD。【10分钟版】❤️➡️ #美股推荐2025
+2025-06-17 17:12:49,987 - INFO - 频道 @David_analyze_stock 找到 1 个视频
+2025-06-17 17:12:50,020 - INFO - 开始分析视频: 6月16日，我们新推的AMD暴力起飞了！美股机会解读：英伟达，特斯拉，ALAB，OKLO，SMR，CRCL，脑再生科技，QUBT，MP，游戏驿站，HOOD。【10分钟版】❤️➡️ #美股推荐2025
+2025-06-17 17:12:50,020 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:13:58,458 - INFO - 视频分析完成
+2025-06-17 17:13:58,459 - INFO - 成功解析JSON，提取 14 条记录
+2025-06-17 17:13:58,700 - INFO - 成功插入 14 条分析结果
+2025-06-17 17:13:58,700 - INFO - 视频 6月16日，我们新推的AMD暴力起飞了！美股机会解读：英伟达，特斯拉，ALAB，OKLO，SMR，CRCL，脑再生科技，QUBT，MP，游戏驿站，HOOD。【10分钟版】❤️➡️ #美股推荐2025 分析完成，共 14 条结果
+2025-06-17 17:14:28,705 - INFO - 频道 @David_analyze_stock 成功分析 1/1 个视频
+2025-06-17 17:14:29,708 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-06-17 17:14:29,710 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-06-17 17:14:29,710 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-06-17 17:14:30,276 - INFO - 找到 50 个视频
+2025-06-17 17:14:30,277 - INFO - 获取视频: 美股 指数期货出现异常！小心意外！盘后地缘紧张局势升级！AMD、NVDA、MSFT、META、TSLA！
+2025-06-17 17:14:30,278 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:14:30,332 - INFO - 视频已存储到数据库: 美股 指数期货出现异常！小心意外！盘后地缘紧张局势升级！AMD、NVDA、MSFT、META、TSLA！
+2025-06-17 17:14:30,332 - INFO - 频道 @RhinoFinance 找到 1 个视频
+2025-06-17 17:14:30,387 - INFO - 开始分析视频: 美股 指数期货出现异常！小心意外！盘后地缘紧张局势升级！AMD、NVDA、MSFT、META、TSLA！
+2025-06-17 17:14:30,388 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:15:44,818 - INFO - 视频分析完成
+2025-06-17 17:15:44,821 - INFO - 成功解析JSON，提取 22 条记录
+2025-06-17 17:15:45,148 - INFO - 成功插入 22 条分析结果
+2025-06-17 17:15:45,148 - INFO - 视频 美股 指数期货出现异常！小心意外！盘后地缘紧张局势升级！AMD、NVDA、MSFT、META、TSLA！ 分析完成，共 22 条结果
+2025-06-17 17:16:15,153 - INFO - 频道 @RhinoFinance 成功分析 1/1 个视频
+2025-06-17 17:16:16,155 - INFO - 处理频道: @美股研究社 (5/19)
+2025-06-17 17:16:16,158 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-06-17 17:16:16,158 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-06-17 17:16:17,077 - INFO - 找到 50 个视频
+2025-06-17 17:16:17,078 - INFO - 获取视频: AMD终于突破关键阻力位，二线芯片股再次领涨大盘，当前有什么因素可以阻挡美股上涨？
+2025-06-17 17:16:17,078 - INFO - 获取视频: 周末风暴平静的太过突然，市场到了关键抉择窗口，本周仍有四件大事需要关注！
+2025-06-17 17:16:17,079 - INFO - 过滤后取 2 个最新视频
+2025-06-17 17:16:17,111 - INFO - 视频已存储到数据库: AMD终于突破关键阻力位，二线芯片股再次领涨大盘，当前有什么因素可以阻挡美股上涨？
+2025-06-17 17:16:17,116 - INFO - 视频 https://www.youtube.com/watch?v=2aM3wBv7pPw 已存在，跳过视频信息存储
+2025-06-17 17:16:17,116 - INFO - 视频已存储到数据库: 周末风暴平静的太过突然，市场到了关键抉择窗口，本周仍有四件大事需要关注！
+2025-06-17 17:16:17,116 - INFO - 频道 @美股研究社 找到 2 个视频
+2025-06-17 17:16:17,134 - INFO - 开始分析视频: AMD终于突破关键阻力位，二线芯片股再次领涨大盘，当前有什么因素可以阻挡美股上涨？
+2025-06-17 17:16:17,135 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:17:37,252 - INFO - 视频分析完成
+2025-06-17 17:17:37,254 - INFO - 成功解析JSON，提取 19 条记录
+2025-06-17 17:17:37,549 - INFO - 成功插入 19 条分析结果
+2025-06-17 17:17:37,549 - INFO - 视频 AMD终于突破关键阻力位，二线芯片股再次领涨大盘，当前有什么因素可以阻挡美股上涨？ 分析完成，共 19 条结果
+2025-06-17 17:18:07,590 - INFO - 视频 周末风暴平静的太过突然，市场到了关键抉择窗口，本周仍有四件大事需要关注！ 已分析过，跳过
+2025-06-17 17:18:07,590 - INFO - 频道 @美股研究社 成功分析 2/2 个视频
+2025-06-17 17:18:08,596 - INFO - 处理频道: @TradesMax (6/19)
+2025-06-17 17:18:08,601 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-06-17 17:18:08,601 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-06-17 17:18:09,026 - INFO - 找到 50 个视频
+2025-06-17 17:18:09,027 - INFO - 过滤后取 0 个最新视频
+2025-06-17 17:18:09,027 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-06-17 17:18:10,032 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-06-17 17:18:10,035 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-06-17 17:18:10,035 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-06-17 17:18:10,457 - INFO - 找到 50 个视频
+2025-06-17 17:18:10,458 - INFO - 获取视频: AMD雄起！还能买吗？接下来如何...
+2025-06-17 17:18:10,458 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:18:10,477 - INFO - 视频已存储到数据库: AMD雄起！还能买吗？接下来如何...
+2025-06-17 17:18:10,477 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-06-17 17:18:10,501 - INFO - 开始分析视频: AMD雄起！还能买吗？接下来如何...
+2025-06-17 17:18:10,501 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:19:37,367 - INFO - 视频分析完成
+2025-06-17 17:19:37,369 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-17 17:19:37,562 - INFO - 成功插入 9 条分析结果
+2025-06-17 17:19:37,563 - INFO - 视频 AMD雄起！还能买吗？接下来如何... 分析完成，共 9 条结果
+2025-06-17 17:20:07,573 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-06-17 17:20:08,583 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-06-17 17:20:08,589 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-06-17 17:20:08,590 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-06-17 17:20:09,047 - INFO - 找到 50 个视频
+2025-06-17 17:20:09,047 - INFO - 获取视频: 美元重挫10%！贬值潮将至？历史重演！美元资产怎么办？普通人如何应对？
+2025-06-17 17:20:09,048 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:20:09,085 - INFO - 视频 https://www.youtube.com/watch?v=ipnnrJgepsI 已存在，跳过视频信息存储
+2025-06-17 17:20:09,086 - INFO - 视频已存储到数据库: 美元重挫10%！贬值潮将至？历史重演！美元资产怎么办？普通人如何应对？
+2025-06-17 17:20:09,086 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-06-17 17:20:09,109 - INFO - 视频 美元重挫10%！贬值潮将至？历史重演！美元资产怎么办？普通人如何应对？ 已分析过，跳过
+2025-06-17 17:20:09,109 - INFO - 频道 @MeiTouJun 成功分析 1/1 个视频
+2025-06-17 17:20:10,119 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-06-17 17:20:10,124 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-06-17 17:20:10,124 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-06-17 17:20:10,583 - INFO - 找到 50 个视频
+2025-06-17 17:20:10,584 - INFO - 获取视频: 伊朗求和？美国敲打以色列，中东战况缓和？AMD翻身在即？Helios抢占英伟达市场；Meta终于要变现WhatsApp了，最被忽略的增长引擎！梦回2021，IPO狂热，达里奥的6问泡沫评估
+2025-06-17 17:20:10,584 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:20:10,603 - INFO - 视频已存储到数据库: 伊朗求和？美国敲打以色列，中东战况缓和？AMD翻身在即？Helios抢占英伟达市场；Meta终于要变现WhatsApp了，最被忽略的增长引擎！梦回2021，IPO狂热，达里奥的6问泡沫评估
+2025-06-17 17:20:10,604 - INFO - 频道 @MeiTouNews 找到 1 个视频
+2025-06-17 17:20:10,631 - INFO - 开始分析视频: 伊朗求和？美国敲打以色列，中东战况缓和？AMD翻身在即？Helios抢占英伟达市场；Meta终于要变现WhatsApp了，最被忽略的增长引擎！梦回2021，IPO狂热，达里奥的6问泡沫评估
+2025-06-17 17:20:10,631 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:20:57,857 - INFO - 视频分析完成
+2025-06-17 17:20:57,860 - INFO - 成功解析JSON，提取 9 条记录
+2025-06-17 17:20:58,062 - INFO - 成功插入 9 条分析结果
+2025-06-17 17:20:58,063 - INFO - 视频 伊朗求和？美国敲打以色列，中东战况缓和？AMD翻身在即？Helios抢占英伟达市场；Meta终于要变现WhatsApp了，最被忽略的增长引擎！梦回2021，IPO狂热，达里奥的6问泡沫评估 分析完成，共 9 条结果
+2025-06-17 17:21:28,072 - INFO - 频道 @MeiTouNews 成功分析 1/1 个视频
+2025-06-17 17:21:29,081 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-06-17 17:21:29,083 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-06-17 17:21:29,083 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-06-17 17:21:29,637 - INFO - 找到 50 个视频
+2025-06-17 17:21:29,637 - INFO - 获取视频: Renting Is Cheaper Than Buying!
+2025-06-17 17:21:29,637 - INFO - 获取视频: Logan Paul ROASTS Me
+2025-06-17 17:21:29,638 - INFO - 过滤后取 2 个最新视频
+2025-06-17 17:21:29,657 - INFO - 视频 https://www.youtube.com/watch?v=TFBlTw8N5MI 已存在，跳过视频信息存储
+2025-06-17 17:21:29,657 - INFO - 视频已存储到数据库: Renting Is Cheaper Than Buying!
+2025-06-17 17:21:29,664 - INFO - 视频 https://www.youtube.com/watch?v=72WDSbTw6p8 已存在，跳过视频信息存储
+2025-06-17 17:21:29,664 - INFO - 视频已存储到数据库: Logan Paul ROASTS Me
+2025-06-17 17:21:29,664 - INFO - 频道 @GrahamStephan 找到 2 个视频
+2025-06-17 17:21:29,687 - INFO - 视频 Renting Is Cheaper Than Buying! 已分析过，跳过
+2025-06-17 17:21:29,708 - INFO - 视频 Logan Paul ROASTS Me 已分析过，跳过
+2025-06-17 17:21:29,708 - INFO - 频道 @GrahamStephan 成功分析 2/2 个视频
+2025-06-17 17:21:30,718 - INFO - 处理频道: @bellafinance (11/19)
+2025-06-17 17:21:30,720 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-06-17 17:21:30,720 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-06-17 17:21:31,345 - INFO - 找到 50 个视频
+2025-06-17 17:21:31,345 - INFO - 获取视频: 突发利好！“停火”疑云...？  #中东 #伊朗 #以色列 #油价 #黄金
+2025-06-17 17:21:31,346 - INFO - 获取视频: 下周:  市场最大风险来了....!  #美联储 #以色列 #伊朗 #中东 #日本 #美债
+2025-06-17 17:21:31,346 - INFO - 获取视频: 深度！一个死局...！如何破...？  #洛杉矶#移民#纪念日
+2025-06-17 17:21:31,347 - INFO - 过滤后取 3 个最新视频
+2025-06-17 17:21:31,368 - INFO - 视频已存储到数据库: 突发利好！“停火”疑云...？  #中东 #伊朗 #以色列 #油价 #黄金
+2025-06-17 17:21:31,375 - INFO - 视频 https://www.youtube.com/watch?v=8lr5i-hVHE8 已存在，跳过视频信息存储
+2025-06-17 17:21:31,375 - INFO - 视频已存储到数据库: 下周:  市场最大风险来了....!  #美联储 #以色列 #伊朗 #中东 #日本 #美债
+2025-06-17 17:21:31,381 - INFO - 视频 https://www.youtube.com/watch?v=VUezEUklofw 已存在，跳过视频信息存储
+2025-06-17 17:21:31,381 - INFO - 视频已存储到数据库: 深度！一个死局...！如何破...？  #洛杉矶#移民#纪念日
+2025-06-17 17:21:31,381 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-06-17 17:21:31,403 - INFO - 开始分析视频: 突发利好！“停火”疑云...？  #中东 #伊朗 #以色列 #油价 #黄金
+2025-06-17 17:21:31,403 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:23:15,241 - INFO - 视频分析完成
+2025-06-17 17:23:15,244 - INFO - 成功解析JSON，提取 10 条记录
+2025-06-17 17:23:15,461 - INFO - 成功插入 10 条分析结果
+2025-06-17 17:23:15,461 - INFO - 视频 突发利好！“停火”疑云...？  #中东 #伊朗 #以色列 #油价 #黄金 分析完成，共 10 条结果
+2025-06-17 17:23:45,532 - INFO - 视频 下周:  市场最大风险来了....!  #美联储 #以色列 #伊朗 #中东 #日本 #美债 已分析过，跳过
+2025-06-17 17:23:45,550 - INFO - 视频 深度！一个死局...！如何破...？  #洛杉矶#移民#纪念日 已分析过，跳过
+2025-06-17 17:23:45,550 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-06-17 17:23:46,560 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-06-17 17:23:46,561 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-06-17 17:23:46,561 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-06-17 17:23:47,054 - INFO - 找到 50 个视频
+2025-06-17 17:23:47,055 - INFO - 获取视频: 2025關鍵字：「穩定幣」是什麼？為什麼全世界都在討論「這家」公司？
+2025-06-17 17:23:47,056 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:23:47,081 - INFO - 视频 https://www.youtube.com/watch?v=axBhngLLwxc 已存在，跳过视频信息存储
+2025-06-17 17:23:47,082 - INFO - 视频已存储到数据库: 2025關鍵字：「穩定幣」是什麼？為什麼全世界都在討論「這家」公司？
+2025-06-17 17:23:47,082 - INFO - 频道 @nick_valueinvesting 找到 1 个视频
+2025-06-17 17:23:47,104 - INFO - 视频 2025關鍵字：「穩定幣」是什麼？為什麼全世界都在討論「這家」公司？ 已分析过，跳过
+2025-06-17 17:23:47,105 - INFO - 频道 @nick_valueinvesting 成功分析 1/1 个视频
+2025-06-17 17:23:48,115 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-06-17 17:23:48,119 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-06-17 17:23:48,119 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-06-17 17:23:48,556 - INFO - 找到 50 个视频
+2025-06-17 17:23:48,557 - INFO - 获取视频: Huge News for Broadcom Stock Investors! | #stockmarket #aistocks #aistockstobuy #avgo #stockstobuy
+2025-06-17 17:23:48,557 - INFO - 获取视频: You Need to Know This Before Buying or Selling Broadcom Stock | AVGO Stock Analysis
+2025-06-17 17:23:48,557 - INFO - 过滤后取 2 个最新视频
+2025-06-17 17:23:48,576 - INFO - 视频已存储到数据库: Huge News for Broadcom Stock Investors! | #stockmarket #aistocks #aistockstobuy #avgo #stockstobuy
+2025-06-17 17:23:48,582 - INFO - 视频 https://www.youtube.com/watch?v=qB8S7ExlVrI 已存在，跳过视频信息存储
+2025-06-17 17:23:48,582 - INFO - 视频已存储到数据库: You Need to Know This Before Buying or Selling Broadcom Stock | AVGO Stock Analysis
+2025-06-17 17:23:48,582 - INFO - 频道 @parkevtatevosiancfa9544 找到 2 个视频
+2025-06-17 17:23:48,607 - INFO - 开始分析视频: Huge News for Broadcom Stock Investors! | #stockmarket #aistocks #aistockstobuy #avgo #stockstobuy
+2025-06-17 17:23:48,607 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:24:11,701 - INFO - 视频分析完成
+2025-06-17 17:24:11,702 - INFO - 成功解析JSON，提取 11 条记录
+2025-06-17 17:24:11,878 - INFO - 成功插入 11 条分析结果
+2025-06-17 17:24:11,879 - INFO - 视频 Huge News for Broadcom Stock Investors! | #stockmarket #aistocks #aistockstobuy #avgo #stockstobuy 分析完成，共 11 条结果
+2025-06-17 17:24:41,961 - INFO - 视频 You Need to Know This Before Buying or Selling Broadcom Stock | AVGO Stock Analysis 已分析过，跳过
+2025-06-17 17:24:41,961 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 2/2 个视频
+2025-06-17 17:24:42,971 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-06-17 17:24:42,973 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-06-17 17:24:42,973 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-06-17 17:24:44,305 - INFO - 找到 50 个视频
+2025-06-17 17:24:44,307 - INFO - 过滤后取 0 个最新视频
+2025-06-17 17:24:44,307 - WARNING - 频道 @StockChartsTV 没有找到符合条件的视频
+2025-06-17 17:24:45,317 - INFO - 处理频道: @claytrader (15/19)
+2025-06-17 17:24:45,319 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-06-17 17:24:45,319 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-06-17 17:24:46,414 - INFO - 找到 50 个视频
+2025-06-17 17:24:46,415 - INFO - 过滤后取 0 个最新视频
+2025-06-17 17:24:46,415 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-06-17 17:24:47,425 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-06-17 17:24:47,427 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-06-17 17:24:47,427 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-06-17 17:24:48,473 - INFO - 找到 50 个视频
+2025-06-17 17:24:48,474 - INFO - 获取视频: Apple’s big AI moment? Investors are still waiting.
+2025-06-17 17:24:48,474 - INFO - 获取视频: Positive Expectation Breaker For Resilient Market; TPR, EAT, IBKR In Focus | Stock Market Today
+2025-06-17 17:24:48,474 - INFO - 获取视频: What Do Billion-Dollar Funds Look For? Using A Stock-Picking Funnel To Follow The Big Money | IBD
+2025-06-17 17:24:48,475 - INFO - 过滤后取 3 个最新视频
+2025-06-17 17:24:48,505 - INFO - 视频已存储到数据库: Apple’s big AI moment? Investors are still waiting.
+2025-06-17 17:24:48,511 - INFO - 视频已存储到数据库: Positive Expectation Breaker For Resilient Market; TPR, EAT, IBKR In Focus | Stock Market Today
+2025-06-17 17:24:48,516 - INFO - 视频 https://www.youtube.com/watch?v=jEjhpWx6H_A 已存在，跳过视频信息存储
+2025-06-17 17:24:48,516 - INFO - 视频已存储到数据库: What Do Billion-Dollar Funds Look For? Using A Stock-Picking Funnel To Follow The Big Money | IBD
+2025-06-17 17:24:48,516 - INFO - 频道 @investorsbusinessdaily 找到 3 个视频
+2025-06-17 17:24:48,536 - INFO - 开始分析视频: Apple’s big AI moment? Investors are still waiting.
+2025-06-17 17:24:48,536 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:25:10,008 - INFO - 视频分析完成
+2025-06-17 17:25:10,009 - INFO - 成功解析JSON，提取 1 条记录
+2025-06-17 17:25:10,092 - INFO - 成功插入 1 条分析结果
+2025-06-17 17:25:10,092 - INFO - 视频 Apple’s big AI moment? Investors are still waiting. 分析完成，共 1 条结果
+2025-06-17 17:25:40,156 - INFO - 开始分析视频: Positive Expectation Breaker For Resilient Market; TPR, EAT, IBKR In Focus | Stock Market Today
+2025-06-17 17:25:40,157 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:27:46,448 - INFO - 视频分析完成
+2025-06-17 17:27:46,451 - INFO - 成功解析JSON，提取 25 条记录
+2025-06-17 17:27:46,827 - INFO - 成功插入 25 条分析结果
+2025-06-17 17:27:46,827 - INFO - 视频 Positive Expectation Breaker For Resilient Market; TPR, EAT, IBKR In Focus | Stock Market Today 分析完成，共 25 条结果
+2025-06-17 17:28:16,886 - INFO - 视频 What Do Billion-Dollar Funds Look For? Using A Stock-Picking Funnel To Follow The Big Money | IBD 已分析过，跳过
+2025-06-17 17:28:16,887 - INFO - 频道 @investorsbusinessdaily 成功分析 3/3 个视频
+2025-06-17 17:28:17,897 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-06-17 17:28:17,899 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-06-17 17:28:17,900 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-06-17 17:28:18,938 - INFO - 找到 50 个视频
+2025-06-17 17:28:18,939 - INFO - 获取视频: Last Chance to Buy this AI Stock 🚨 Trigger Hit 🔼
+2025-06-17 17:28:18,939 - INFO - 获取视频: 📉 Tesla Pumped… But My Investor Alarm Is Ringing! 🚨📉
+2025-06-17 17:28:18,939 - INFO - 获取视频: 🚨 Oil Spike Alert! This Iran News Could Change Everything! 📉😱
+2025-06-17 17:28:18,939 - INFO - 获取视频: 📉 The Calm Before the Crash? US-China Trade War Isn’t Over 😬🧨
+2025-06-17 17:28:18,939 - INFO - 获取视频: 🚨Warning: Compression Zone! S&P 500 Could Snap Back Fast 📉
+2025-06-17 17:28:18,939 - INFO - 获取视频: 🧠 Nailed It! Circle Hit My $105 Target...Now What’s Next? 🔍
+2025-06-17 17:28:18,940 - INFO - 获取视频: 💥 Oracle Is on Fire! Watch These Key Levels Very Closely 👀🚀
+2025-06-17 17:28:18,940 - INFO - 过滤后取 7 个最新视频
+2025-06-17 17:28:18,979 - INFO - 视频已存储到数据库: Last Chance to Buy this AI Stock 🚨 Trigger Hit 🔼
+2025-06-17 17:28:18,986 - INFO - 视频已存储到数据库: 📉 Tesla Pumped… But My Investor Alarm Is Ringing! 🚨📉
+2025-06-17 17:28:18,991 - INFO - 视频已存储到数据库: 🚨 Oil Spike Alert! This Iran News Could Change Everything! 📉😱
+2025-06-17 17:28:18,995 - INFO - 视频 https://www.youtube.com/watch?v=LnSON0naXjI 已存在，跳过视频信息存储
+2025-06-17 17:28:18,996 - INFO - 视频已存储到数据库: 📉 The Calm Before the Crash? US-China Trade War Isn’t Over 😬🧨
+2025-06-17 17:28:19,000 - INFO - 视频 https://www.youtube.com/watch?v=vepGBtroJaw 已存在，跳过视频信息存储
+2025-06-17 17:28:19,000 - INFO - 视频已存储到数据库: 🚨Warning: Compression Zone! S&P 500 Could Snap Back Fast 📉
+2025-06-17 17:28:19,003 - INFO - 视频 https://www.youtube.com/watch?v=1hwNNc6zJaA 已存在，跳过视频信息存储
+2025-06-17 17:28:19,003 - INFO - 视频已存储到数据库: 🧠 Nailed It! Circle Hit My $105 Target...Now What’s Next? 🔍
+2025-06-17 17:28:19,006 - INFO - 视频 https://www.youtube.com/watch?v=bPfLZ5YCVxE 已存在，跳过视频信息存储
+2025-06-17 17:28:19,007 - INFO - 视频已存储到数据库: 💥 Oracle Is on Fire! Watch These Key Levels Very Closely 👀🚀
+2025-06-17 17:28:19,007 - INFO - 频道 @StockswithJosh 找到 7 个视频
+2025-06-17 17:28:19,022 - INFO - 开始分析视频: Last Chance to Buy this AI Stock 🚨 Trigger Hit 🔼
+2025-06-17 17:28:19,022 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:29:24,569 - INFO - 视频分析完成
+2025-06-17 17:29:24,572 - INFO - 成功解析JSON，提取 12 条记录
+2025-06-17 17:29:24,802 - INFO - 成功插入 12 条分析结果
+2025-06-17 17:29:24,803 - INFO - 视频 Last Chance to Buy this AI Stock 🚨 Trigger Hit 🔼 分析完成，共 12 条结果
+2025-06-17 17:29:54,886 - INFO - 开始分析视频: 📉 Tesla Pumped… But My Investor Alarm Is Ringing! 🚨📉
+2025-06-17 17:29:54,887 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:30:14,543 - INFO - 视频分析完成
+2025-06-17 17:30:14,544 - INFO - 成功解析JSON，提取 3 条记录
+2025-06-17 17:30:14,639 - INFO - 成功插入 3 条分析结果
+2025-06-17 17:30:14,639 - INFO - 视频 📉 Tesla Pumped… But My Investor Alarm Is Ringing! 🚨📉 分析完成，共 3 条结果
+2025-06-17 17:30:44,699 - INFO - 开始分析视频: 🚨 Oil Spike Alert! This Iran News Could Change Everything! 📉😱
+2025-06-17 17:30:44,700 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:31:00,518 - INFO - 视频分析完成
+2025-06-17 17:31:00,519 - INFO - 成功解析JSON，提取 2 条记录
+2025-06-17 17:31:00,611 - INFO - 成功插入 2 条分析结果
+2025-06-17 17:31:00,611 - INFO - 视频 🚨 Oil Spike Alert! This Iran News Could Change Everything! 📉😱 分析完成，共 2 条结果
+2025-06-17 17:31:30,685 - INFO - 视频 📉 The Calm Before the Crash? US-China Trade War Isn’t Over 😬🧨 已分析过，跳过
+2025-06-17 17:31:30,702 - INFO - 视频 🚨Warning: Compression Zone! S&P 500 Could Snap Back Fast 📉 已分析过，跳过
+2025-06-17 17:31:30,717 - INFO - 视频 🧠 Nailed It! Circle Hit My $105 Target...Now What’s Next? 🔍 已分析过，跳过
+2025-06-17 17:31:30,730 - INFO - 视频 💥 Oracle Is on Fire! Watch These Key Levels Very Closely 👀🚀 已分析过，跳过
+2025-06-17 17:31:30,730 - INFO - 频道 @StockswithJosh 成功分析 7/7 个视频
+2025-06-17 17:31:31,740 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-06-17 17:31:31,740 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-06-17 17:31:31,741 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-06-17 17:31:32,420 - INFO - 找到 50 个视频
+2025-06-17 17:31:32,420 - INFO - 获取视频: 3 Absurdly CHEAP Stocks to BUY for a BREAKOUT
+2025-06-17 17:31:32,421 - INFO - 过滤后取 1 个最新视频
+2025-06-17 17:31:32,440 - INFO - 视频 https://www.youtube.com/watch?v=fykXc4zYhA4 已存在，跳过视频信息存储
+2025-06-17 17:31:32,441 - INFO - 视频已存储到数据库: 3 Absurdly CHEAP Stocks to BUY for a BREAKOUT
+2025-06-17 17:31:32,441 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-06-17 17:31:32,465 - INFO - 视频 3 Absurdly CHEAP Stocks to BUY for a BREAKOUT 已分析过，跳过
+2025-06-17 17:31:32,466 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-06-17 17:31:33,476 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-06-17 17:31:33,478 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-06-17 17:31:33,478 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-06-17 17:31:34,074 - INFO - 找到 50 个视频
+2025-06-17 17:31:34,075 - INFO - 过滤后取 0 个最新视频
+2025-06-17 17:31:34,075 - WARNING - 频道 @AverageJoeInvestor 没有找到符合条件的视频
+2025-06-17 17:31:35,085 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-06-17 17:31:35,085 - INFO - YouTube视频分析完成
+2025-06-17 17:31:35,086 - INFO - 步骤2: 开始主分析...
+2025-06-17 17:31:35,088 - INFO - 数据库表初始化完成
+2025-06-17 17:31:35,089 - INFO - Gemini客户端初始化成功
+2025-06-17 17:31:35,089 - INFO - 主分析器初始化成功
+2025-06-17 17:31:35,089 - INFO - 开始主分析
+2025-06-17 17:31:35,089 - INFO - 时间范围: 2025-06-16 00:00:00 到 2025-06-17 23:59:59
+2025-06-17 17:31:35,090 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-06-17 17:31:35,130 - INFO - 获取到 83 条原始数据
+2025-06-17 17:31:35,130 - INFO - 分析股票 AAPL (1/8)
+2025-06-17 17:31:35,130 - INFO - 开始分析股票 AAPL 的主数据
+2025-06-17 17:31:35,130 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:31:57,252 - INFO - 主分析JSON解析成功
+2025-06-17 17:31:57,253 - INFO - 股票 AAPL 主分析完成
+2025-06-17 17:31:57,298 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-06-17 17:31:57,298 - INFO - 股票 AAPL 分析完成，总分: -0.050
+2025-06-17 17:31:57,299 - INFO - 分析股票 GOOGL (2/8)
+2025-06-17 17:31:57,299 - INFO - 开始分析股票 GOOGL 的主数据
+2025-06-17 17:31:57,299 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:32:08,819 - INFO - 主分析JSON解析成功
+2025-06-17 17:32:08,821 - INFO - 股票 GOOGL 主分析完成
+2025-06-17 17:32:08,842 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-06-17 17:32:08,842 - INFO - 股票 GOOGL 分析完成，总分: 0.650
+2025-06-17 17:32:08,843 - INFO - 分析股票 META (3/8)
+2025-06-17 17:32:08,843 - INFO - 开始分析股票 META 的主数据
+2025-06-17 17:32:08,843 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:32:34,198 - INFO - 主分析JSON解析成功
+2025-06-17 17:32:34,201 - INFO - 股票 META 主分析完成
+2025-06-17 17:32:34,217 - INFO - 成功插入股票 META 的主分析结果
+2025-06-17 17:32:34,217 - INFO - 股票 META 分析完成，总分: 0.845
+2025-06-17 17:32:34,217 - INFO - 分析股票 MSFT (4/8)
+2025-06-17 17:32:34,217 - INFO - 开始分析股票 MSFT 的主数据
+2025-06-17 17:32:34,217 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:32:42,117 - INFO - 主分析JSON解析成功
+2025-06-17 17:32:42,117 - INFO - 股票 MSFT 主分析完成
+2025-06-17 17:32:42,126 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-06-17 17:32:42,126 - INFO - 股票 MSFT 分析完成，总分: 0.950
+2025-06-17 17:32:42,126 - INFO - 分析股票 NVDA (5/8)
+2025-06-17 17:32:42,126 - INFO - 开始分析股票 NVDA 的主数据
+2025-06-17 17:32:42,126 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:33:06,582 - INFO - 主分析JSON解析成功
+2025-06-17 17:33:06,584 - INFO - 股票 NVDA 主分析完成
+2025-06-17 17:33:06,599 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-06-17 17:33:06,599 - INFO - 股票 NVDA 分析完成，总分: 0.530
+2025-06-17 17:33:06,600 - INFO - 分析股票 QQQ (6/8)
+2025-06-17 17:33:06,600 - INFO - 开始分析股票 QQQ 的主数据
+2025-06-17 17:33:06,600 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:33:27,408 - INFO - 主分析JSON解析成功
+2025-06-17 17:33:27,408 - INFO - 股票 QQQ 主分析完成
+2025-06-17 17:33:27,419 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-06-17 17:33:27,421 - INFO - 股票 QQQ 分析完成，总分: 0.353
+2025-06-17 17:33:27,421 - INFO - 分析股票 SPY (7/8)
+2025-06-17 17:33:27,422 - INFO - 开始分析股票 SPY 的主数据
+2025-06-17 17:33:27,422 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:34:41,241 - INFO - 主分析JSON解析成功
+2025-06-17 17:34:41,243 - INFO - 股票 SPY 主分析完成
+2025-06-17 17:34:41,292 - INFO - 成功插入股票 SPY 的主分析结果
+2025-06-17 17:34:41,293 - INFO - 股票 SPY 分析完成，总分: 0.110
+2025-06-17 17:34:41,293 - INFO - 分析股票 TSLA (8/8)
+2025-06-17 17:34:41,293 - INFO - 开始分析股票 TSLA 的主数据
+2025-06-17 17:34:41,293 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-17 17:35:02,878 - INFO - 主分析JSON解析成功
+2025-06-17 17:35:02,879 - INFO - 股票 TSLA 主分析完成
+2025-06-17 17:35:02,891 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-06-17 17:35:02,891 - INFO - 股票 TSLA 分析完成，总分: -0.330
+2025-06-17 17:35:02,891 - INFO - 主分析完成！成功分析 8/8 个股票
+2025-06-17 17:35:02,891 - INFO - 主分析完成
+2025-06-17 17:35:02,892 - INFO - 步骤3: 生成结果报告...
+2025-06-17 17:35:02,905 - INFO - 结果已导出到文件: results/result_2025-06-17.txt
+2025-06-17 17:35:02,906 - INFO - 结果报告生成完成
+2025-06-17 17:35:02,906 - INFO - 每日自动分析流程完成！

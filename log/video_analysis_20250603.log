@@ -1,0 +1,667 @@
+2025-06-03 00:00:47,730 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 00:00:47,733 - INFO - YouTube服务构建成功
+2025-06-03 00:00:47,733 - INFO - 服务初始化成功
+2025-06-03 00:00:47,746 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:00:47,746 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:00:48,352 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 00:00:48,357 - INFO - 视频 大盘又服止泻药！NaNa说美股(2025.05.30) 已经分析过，跳过。
+2025-06-03 00:00:48,358 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:00:48,358 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:00:48,647 - INFO - 获取到日期范围内的视频: '这个消息要是真的，那美股面临危险。【2025-05-30】'，发布时间: 2025-05-30 19:38:22-04:00
+2025-06-03 00:00:48,652 - INFO - 开始分析视频: 这个消息要是真的，那美股面临危险。【2025-05-30】
+2025-06-03 00:00:48,652 - INFO - 视频URL: https://www.youtube.com/watch?v=9jc0NWwqk9s
+2025-06-03 00:00:48,652 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:02:55,026 - INFO - 视频分析完成
+2025-06-03 00:02:55,030 - INFO - 成功解析JSON数据，共有 22 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=9jc0NWwqk9s', 'blogger_name': '@SUNNYFINANCE', 'video_date': '2025-05-30 19:38:22', 'news_event': '标普指数今日表现：微跌0.48点，跌幅万分之一，盘中探底回升，收小阳线', 'news_event_date': '2025-05-30', 'author_opinion': '虽然微跌，但日内表现出探底回升的韧性，收了一个长下影线的小阳线。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-06-03 00:02:55,058 - INFO - 成功插入 22 条分析结果到数据库。
+2025-06-03 00:02:55,060 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:02:55,060 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:02:55,493 - INFO - 获取到日期范围内的视频: '6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票'，发布时间: 2025-06-02 11:36:48-04:00
+2025-06-03 00:02:55,493 - INFO - 获取到日期范围内的视频: '5月31日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股'，发布时间: 2025-05-30 12:44:23-04:00
+2025-06-03 00:02:55,496 - INFO - 开始分析视频: 6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票
+2025-06-03 00:02:55,496 - INFO - 视频URL: https://www.youtube.com/watch?v=WuNmHQlsdbY
+2025-06-03 00:02:55,496 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:06:15,023 - INFO - 视频分析完成
+2025-06-03 00:06:15,026 - INFO - 成功解析JSON数据，共有 29 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=WuNmHQlsdbY', 'blogger_name': '@David_analyze_stock', 'video_date': '2025-06-02 11:36:48', 'news_event': '特斯拉出现卖出信号，在1小时、2小时和3小时级别跌破蓝色梯子。', 'news_event_date': 'none', 'author_opinion': '特斯拉存在风险，回调可能性大，不建议盲目加仓。盘前会员群已提醒危险。', 'stock_symbol': 'TSLA', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 00:06:15,062 - INFO - 成功插入 29 条分析结果到数据库。
+2025-06-03 00:06:15,063 - INFO - 开始分析视频: 5月31日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股
+2025-06-03 00:06:15,063 - INFO - 视频URL: https://www.youtube.com/watch?v=eOPkkyu993M
+2025-06-03 00:06:15,063 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:09:40,560 - INFO - 视频分析完成
+2025-06-03 00:09:40,562 - INFO - 成功解析JSON数据，共有 16 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=eOPkkyu993M', 'blogger_name': '@David_analyze_stock', 'video_date': '2025-05-30 12:44:23', 'news_event': '特斯拉股价走势分析，作者提及此前加仓推荐和4小时级别蓝色梯子不破卖出原则。', 'news_event_date': '2025-05-27', 'author_opinion': '特斯拉还要涨，继续看好4小时级别蓝色梯子不卖出。没加仓的就在这里加仓。', 'stock_symbol': 'TSLA', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一周'}
+2025-06-03 00:09:40,588 - INFO - 成功插入 16 条分析结果到数据库。
+2025-06-03 00:09:40,589 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:09:40,589 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:09:41,629 - INFO - 获取到日期范围内的视频: '美股 五月收关不弱！TSLA、NVDA等权重、热门股，未来2周展望！你可以接受再跌10%吗？白宫可以！'，发布时间: 2025-05-30 21:30:42-04:00
+2025-06-03 00:09:41,632 - INFO - 开始分析视频: 美股 五月收关不弱！TSLA、NVDA等权重、热门股，未来2周展望！你可以接受再跌10%吗？白宫可以！
+2025-06-03 00:09:41,632 - INFO - 视频URL: https://www.youtube.com/watch?v=-XRAa-DSSj0
+2025-06-03 00:09:41,632 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:12:10,354 - INFO - 视频分析完成
+2025-06-03 00:12:10,357 - INFO - 成功解析JSON数据，共有 23 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=-XRAa-DSSj0', 'blogger_name': '@RhinoFinance', 'video_date': '2025-05-30 21:30:42', 'news_event': '美国前总统特朗普称中国在取消关税后，违反了与美国的协议，可能与稀土出口有关。', 'news_event_date': '2025-05-30', 'author_opinion': '此消息进一步打击了市场情绪，造成盘中快速跳水。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 00:12:10,386 - INFO - 成功插入 23 条分析结果到数据库。
+2025-06-03 00:12:10,387 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:12:10,387 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:12:10,944 - INFO - 获取到日期范围内的视频: '美股走到了关键拐点上，标普下方已有四个缺口，为何要谨慎随时到来的崩盘？'，发布时间: 2025-06-01 21:36:20-04:00
+2025-06-03 00:12:10,945 - INFO - 获取到日期范围内的视频: '标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？'，发布时间: 2025-05-30 01:22:29-04:00
+2025-06-03 00:12:10,948 - INFO - 开始分析视频: 美股走到了关键拐点上，标普下方已有四个缺口，为何要谨慎随时到来的崩盘？
+2025-06-03 00:12:10,948 - INFO - 视频URL: https://www.youtube.com/watch?v=LOOLbwGJIBo
+2025-06-03 00:12:10,949 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:14:03,592 - INFO - 视频分析完成
+2025-06-03 00:14:03,594 - INFO - 成功解析JSON数据，共有 13 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=LOOLbwGJIBo', 'blogger_name': '@美股研究社', 'video_date': '2025-06-01 21:36:20', 'news_event': '美国养老金在季度末进行股债平衡，抛售了超过200亿美元，导致市场放量。', 'news_event_date': '2025-05-30', 'author_opinion': '养老金的抛售力量很大，但散户抄底力量也很强劲，导致市场尾盘被拉升。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-06-03 00:14:03,625 - INFO - 成功插入 13 条分析结果到数据库。
+2025-06-03 00:14:03,626 - INFO - 视频 标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？ 已经分析过，跳过。
+2025-06-03 00:14:03,630 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:14:03,630 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:14:04,339 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 00:14:04,340 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:14:04,341 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:14:04,767 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 00:14:04,768 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:14:04,768 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:14:05,137 - INFO - 获取到日期范围内的视频: '29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？'，发布时间: 2025-06-01 08:01:14-04:00
+2025-06-03 00:14:05,141 - INFO - 开始分析视频: 29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？
+2025-06-03 00:14:05,141 - INFO - 视频URL: https://www.youtube.com/watch?v=iyB3oFDE6fM
+2025-06-03 00:14:05,141 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:16:58,497 - INFO - 视频分析完成
+2025-06-03 00:16:58,502 - INFO - 成功解析JSON数据，共有 11 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=iyB3oFDE6fM', 'blogger_name': '@MeiTouJun', 'video_date': '2025-06-01 08:01:14', 'news_event': '彼得林奇认为散户能够击败华尔街，并指出这并非小概率事件。', 'news_event_date': 'none', 'author_opinion': '只要散户掌握正确的方法，人人都可以击败华尔街。', 'stock_symbol': 'all', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 00:16:58,528 - INFO - 成功插入 11 条分析结果到数据库。
+2025-06-03 00:16:58,530 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:16:58,530 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:16:58,975 - INFO - 获取到日期范围内的视频: '中美要破裂吗？川普怒了，不想做好人！最赚钱的股息策略，竟然如此简单；PCE通胀偏鸽，降息有戏吗？'，发布时间: 2025-05-30 16:56:16-04:00
+2025-06-03 00:16:58,980 - INFO - 开始分析视频: 中美要破裂吗？川普怒了，不想做好人！最赚钱的股息策略，竟然如此简单；PCE通胀偏鸽，降息有戏吗？
+2025-06-03 00:16:58,980 - INFO - 视频URL: https://www.youtube.com/watch?v=Qrd1pSvsiZM
+2025-06-03 00:16:58,980 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:36:00,089 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 00:36:00,092 - INFO - YouTube服务构建成功
+2025-06-03 00:36:00,093 - INFO - 服务初始化成功
+2025-06-03 00:36:00,118 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:36:00,118 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:36:00,947 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 00:36:00,954 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 00:36:00,954 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 00:36:00,955 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:36:54,251 - INFO - 视频分析完成
+2025-06-03 00:36:54,254 - INFO - 成功解析JSON数据，共有 14 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=RPY2eqcr0Bs', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-05-30 17:51:18', 'news_event': '美联储4月核心PCE物价指数同比增加2.5%，符合预期；核心PCE物价指数环比增加0.1%，符合预期', 'news_event_date': '2025-05-30', 'author_opinion': '整体PCE符合预期或略低于预期，创下四年多来新低，且超级核心通胀指标也触及四年低点，服务成本大幅下降，数据表现良好。如果不是因为特朗普关税影响，美联储可能已经宣布6月暂停加息。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 00:36:54,271 - INFO - 成功插入 14 条分析结果到数据库。
+2025-06-03 00:54:05,593 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 00:54:05,597 - INFO - YouTube服务构建成功
+2025-06-03 00:54:05,598 - INFO - 服务初始化成功
+2025-06-03 00:54:05,613 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:54:05,613 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:54:06,293 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 00:54:06,300 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 00:54:06,300 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 00:54:06,301 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:55:39,395 - INFO - 视频分析完成
+2025-06-03 00:55:39,398 - INFO - 成功解析JSON数据，共有 27 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=RPY2eqcr0Bs', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-05-30 17:51:18', 'news_event': '美国财政部长努钦称美中贸易谈判陷入僵局', 'news_event_date': '2025-05-30', 'author_opinion': '美股盘前受贸易相关负面新闻打压，市场情绪下行，股指期货和国际油价应声跳水。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 00:55:39,416 - INFO - 成功插入 27 条分析结果到数据库。
+2025-06-03 00:56:47,210 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 00:56:47,213 - INFO - YouTube服务构建成功
+2025-06-03 00:56:47,213 - INFO - 服务初始化成功
+2025-06-03 00:56:47,229 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:56:47,229 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:56:47,721 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 00:56:47,726 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 00:56:47,726 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 00:56:47,726 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:57:45,396 - INFO - 视频分析完成
+2025-06-03 00:57:45,399 - ERROR - JSON解析错误: Expecting ',' delimiter: line 103 column 60 (char 4376)
+2025-06-03 00:57:45,399 - ERROR - 解析失败的字符串 (前500字符): '{
+    "results": [
+        {
+            "video_url": "https://www.youtube.com/watch?v=RPY2eqcr0Bs",
+            "blogger_name": "@NaNaShuoMeiGu",
+            "video_date": "2025-05-30 17:51:18",
+            "news_event": "美财长称美中贸易谈判陷入僵局",
+            "news_event_date": "2025-05-30",
+            "author_opinion": "市场情绪受打压，美股股指期货和国际油价应声跳水。",
+            "stock_symbol": "SPY",
+            "author_prediction": "看跌",
+            "impact_timeframe": "未来1～3天"
+        },
+        {
+            "video_ur...'
+2025-06-03 00:58:51,349 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 00:58:51,353 - INFO - YouTube服务构建成功
+2025-06-03 00:58:51,353 - INFO - 服务初始化成功
+2025-06-03 00:58:51,375 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 00:58:51,375 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 00:58:51,856 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 00:58:51,863 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 00:58:51,863 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 00:58:51,863 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 00:59:03,388 - ERROR - 调用 Gemini API 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-06-03 01:00:32,570 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 01:00:32,573 - INFO - YouTube服务构建成功
+2025-06-03 01:00:32,573 - INFO - 服务初始化成功
+2025-06-03 01:00:32,586 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:00:32,586 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:00:33,204 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 01:00:33,211 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 01:00:33,211 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 01:00:33,211 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:02:27,191 - INFO - 视频分析完成
+2025-06-03 01:02:27,195 - INFO - 成功解析JSON数据，共有 24 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=RPY2eqcr0Bs', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-05-30 17:51:18', 'news_event': '市场受消息面影响，近期日内走势波动剧烈。', 'news_event_date': 'none', 'author_opinion': '美股近期走势完全受消息面操控，波动性大。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一周'}
+2025-06-03 01:02:27,213 - INFO - 成功插入 24 条分析结果到数据库。
+2025-06-03 01:18:04,532 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 01:18:04,535 - INFO - YouTube服务构建成功
+2025-06-03 01:18:04,535 - INFO - 服务初始化成功
+2025-06-03 01:18:04,549 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:18:04,549 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:18:05,348 - INFO - 获取到日期范围内的视频: '大盘又服止泻药！NaNa说美股(2025.05.30)'，发布时间: 2025-05-30 17:51:18-04:00
+2025-06-03 01:18:05,354 - INFO - 开始分析视频: 大盘又服止泻药！NaNa说美股(2025.05.30)
+2025-06-03 01:18:05,354 - INFO - 视频URL: https://www.youtube.com/watch?v=RPY2eqcr0Bs
+2025-06-03 01:18:05,355 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:19:19,957 - INFO - 视频分析完成
+2025-06-03 01:19:19,959 - INFO - 成功解析JSON数据，共有 19 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=RPY2eqcr0Bs', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-05-30 17:51:18', 'news_event': '美国财政部长称中美贸易谈判陷入僵局，特朗普发推文称中国违反协议，华尔街日报报道美国考虑对中国商品征收高达15%的关税。', 'news_event_date': '2025-05-30', 'author_opinion': '市场对贸易相关负面消息迅速做出反应，股指期货和油价应声跳水。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 01:19:19,968 - INFO - 成功插入 19 条分析结果到数据库。
+2025-06-03 01:22:00,867 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 01:22:00,870 - INFO - YouTube服务构建成功
+2025-06-03 01:22:00,871 - INFO - 服务初始化成功
+2025-06-03 01:22:00,884 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:22:00,885 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:22:01,436 - INFO - 获取到日期范围内的视频: '这个消息要是真的，那美股面临危险。【2025-05-30】'，发布时间: 2025-05-30 19:38:22-04:00
+2025-06-03 01:22:01,440 - INFO - 开始分析视频: 这个消息要是真的，那美股面临危险。【2025-05-30】
+2025-06-03 01:22:01,440 - INFO - 视频URL: https://www.youtube.com/watch?v=9jc0NWwqk9s
+2025-06-03 01:22:01,440 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:23:20,354 - INFO - 视频分析完成
+2025-06-03 01:23:20,357 - INFO - 成功解析JSON数据，共有 19 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=9jc0NWwqk9s', 'blogger_name': '@SUNNYFINANCE', 'video_date': '2025-05-30 19:38:22', 'news_event': '标普指数今日微跌0.48点，跌幅万分之一，收了一个长下影线的小阳线。', 'news_event_date': '2025-05-30', 'author_opinion': '标普指数日内表现探底回升，收了一个长下影线的小阳线。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-06-03 01:23:20,379 - INFO - 成功插入 19 条分析结果到数据库。
+2025-06-03 01:24:20,395 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:24:20,396 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:24:20,878 - INFO - 获取到日期范围内的视频: '6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票'，发布时间: 2025-06-02 11:36:48-04:00
+2025-06-03 01:24:20,878 - INFO - 获取到日期范围内的视频: '5月31日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股'，发布时间: 2025-05-30 12:44:23-04:00
+2025-06-03 01:24:20,889 - INFO - 开始分析视频: 6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票
+2025-06-03 01:24:20,890 - INFO - 视频URL: https://www.youtube.com/watch?v=WuNmHQlsdbY
+2025-06-03 01:24:20,890 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:28:00,500 - INFO - 视频分析完成
+2025-06-03 01:28:00,502 - INFO - 成功解析JSON数据，共有 33 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=WuNmHQlsdbY', 'blogger_name': '@David_analyze_stock', 'video_date': '2025-06-02 11:36:48', 'news_event': '特斯拉盘前解读显示危险信号，开盘前已在会员群提醒风险。', 'news_event_date': '2025-06-02', 'author_opinion': '特斯拉1小时、2小时、3小时、4小时级别都出现卖出信号，且跌破蓝色梯子，存在回调风险，不应盲目加仓。', 'stock_symbol': 'TSLA', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 01:28:00,520 - INFO - 成功插入 33 条分析结果到数据库。
+2025-06-03 01:29:00,533 - INFO - 开始分析视频: 5月31日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #中概股
+2025-06-03 01:29:00,536 - INFO - 视频URL: https://www.youtube.com/watch?v=eOPkkyu993M
+2025-06-03 01:29:00,537 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:32:59,220 - INFO - 视频分析完成
+2025-06-03 01:32:59,223 - INFO - 成功解析JSON数据，共有 48 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=eOPkkyu993M', 'blogger_name': '@David_analyze_stock', 'video_date': '2025-05-30 12:44:23', 'news_event': '特斯拉股价上涨，作者认为还会继续上涨', 'news_event_date': 'none', 'author_opinion': '特斯拉还会继续上涨，只要不破4小时级别蓝色梯子就继续持有不卖出。', 'stock_symbol': 'TSLA', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一周'}
+2025-06-03 01:32:59,247 - INFO - 成功插入 48 条分析结果到数据库。
+2025-06-03 01:33:59,260 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:33:59,261 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:34:00,051 - INFO - 获取到日期范围内的视频: '美股 五月收关不弱！TSLA、NVDA等权重、热门股，未来2周展望！你可以接受再跌10%吗？白宫可以！'，发布时间: 2025-05-30 21:30:42-04:00
+2025-06-03 01:34:00,057 - INFO - 开始分析视频: 美股 五月收关不弱！TSLA、NVDA等权重、热门股，未来2周展望！你可以接受再跌10%吗？白宫可以！
+2025-06-03 01:34:00,057 - INFO - 视频URL: https://www.youtube.com/watch?v=-XRAa-DSSj0
+2025-06-03 01:34:00,057 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:35:54,039 - INFO - 视频分析完成
+2025-06-03 01:35:54,042 - INFO - 成功解析JSON数据，共有 24 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=-XRAa-DSSj0', 'blogger_name': '@RhinoFinance', 'video_date': '2025-05-30 21:30:42', 'news_event': '2025年5月美股市场收官，标普500指数、纳斯达克指数和罗素2000指数录得强劲涨幅。', 'news_event_date': '2025-05-30', 'author_opinion': '标普500指数录得2023年以来最佳月度涨幅，也是35年来最佳5月表现，上涨6.15%。纳斯达克指数强劲上涨9%。罗素2000指数上涨5.24%。道琼斯指数表现稍弱，上涨3.9%。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 01:35:54,063 - INFO - 成功插入 24 条分析结果到数据库。
+2025-06-03 01:36:54,087 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:36:54,089 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:36:55,219 - INFO - 获取到日期范围内的视频: '美股走到了关键拐点上，标普下方已有四个缺口，为何要谨慎随时到来的崩盘？'，发布时间: 2025-06-01 21:36:20-04:00
+2025-06-03 01:36:55,220 - INFO - 获取到日期范围内的视频: '标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？'，发布时间: 2025-05-30 01:22:29-04:00
+2025-06-03 01:36:55,228 - INFO - 开始分析视频: 美股走到了关键拐点上，标普下方已有四个缺口，为何要谨慎随时到来的崩盘？
+2025-06-03 01:36:55,228 - INFO - 视频URL: https://www.youtube.com/watch?v=LOOLbwGJIBo
+2025-06-03 01:36:55,228 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:38:38,370 - INFO - 视频分析完成
+2025-06-03 01:38:38,372 - INFO - 成功解析JSON数据，共有 11 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=LOOLbwGJIBo', 'blogger_name': '@美股研究社', 'video_date': '2025-06-01 21:36:20', 'news_event': '美国养老金在月末进行股票和债券的再平衡，导致大量抛售股票并买入债券。5月份标普500上涨约6.5%，美债下跌约3%，导致养老金抛售了200多亿美元的股票。', 'news_event_date': 'none', 'author_opinion': '养老金的股债再平衡导致了周五市场巨大的放量，机构在抛售，散户在抄底买入，导致尾盘被散户买起来。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一周'}
+2025-06-03 01:38:38,392 - INFO - 成功插入 11 条分析结果到数据库。
+2025-06-03 01:39:38,410 - INFO - 开始分析视频: 标普收出一根吊颈线，特朗普政治权威再遭冲击，美股的波动为什么即将回归了？
+2025-06-03 01:39:38,412 - INFO - 视频URL: https://www.youtube.com/watch?v=SfrNfTQd0Ak
+2025-06-03 01:39:38,412 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:41:49,658 - INFO - 视频分析完成
+2025-06-03 01:41:49,661 - INFO - 成功解析JSON数据，共有 9 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=SfrNfTQd0Ak', 'blogger_name': '@美股研究社', 'video_date': '2025-05-30 01:22:29', 'news_event': '英伟达（NVDA）公布财报后，市场盘前大涨。', 'news_event_date': '2025-05-29', 'author_opinion': '英伟达财报看起来不错，这推动了市场盘前大涨，但这一涨幅是基于不理性解读，后续涨幅回落。', 'stock_symbol': 'NVDA', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-06-03 01:41:49,677 - INFO - 成功插入 9 条分析结果到数据库。
+2025-06-03 01:42:49,701 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:42:49,704 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:42:50,497 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 01:42:50,498 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:42:50,498 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:42:51,008 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 01:42:51,009 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:42:51,009 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:42:51,417 - INFO - 获取到日期范围内的视频: '29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？'，发布时间: 2025-06-01 08:01:14-04:00
+2025-06-03 01:42:51,428 - INFO - 开始分析视频: 29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？
+2025-06-03 01:42:51,428 - INFO - 视频URL: https://www.youtube.com/watch?v=iyB3oFDE6fM
+2025-06-03 01:42:51,428 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:46:38,873 - INFO - 视频分析完成
+2025-06-03 01:46:38,875 - ERROR - JSON解析错误: Expecting ',' delimiter: line 59 column 51 (char 2452)
+2025-06-03 01:46:38,876 - ERROR - 解析失败的字符串 (前500字符): '{
+    "results": [
+        {
+            "video_url": "https://www.youtube.com/watch?v=iyB3oFDE6fM",
+            "blogger_name": "@MeiTouJun",
+            "video_date": "2025-06-01 08:01:14",
+            "news_event": "彼得林奇的小学生选股实验，大部分孩子表现击败了华尔街分析师。",
+            "news_event_date": "none",
+            "author_opinion": "这个实验证明了散户（即使是投资新手）只要掌握正确方法，就可以击败华尔街专业人士。",
+            "stock_symbol": "none",
+            "author_prediction": "看涨",
+            "impact_timeframe": "未来一个月及以上"
+        },
+      ...'
+2025-06-03 01:47:38,899 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:47:38,901 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:47:39,674 - INFO - 获取到日期范围内的视频: '中美要破裂吗？川普怒了，不想做好人！最赚钱的股息策略，竟然如此简单；PCE通胀偏鸽，降息有戏吗？'，发布时间: 2025-05-30 16:56:16-04:00
+2025-06-03 01:47:39,681 - INFO - 开始分析视频: 中美要破裂吗？川普怒了，不想做好人！最赚钱的股息策略，竟然如此简单；PCE通胀偏鸽，降息有戏吗？
+2025-06-03 01:47:39,681 - INFO - 视频URL: https://www.youtube.com/watch?v=Qrd1pSvsiZM
+2025-06-03 01:47:39,681 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:48:37,589 - INFO - 视频分析完成
+2025-06-03 01:48:37,591 - INFO - 成功解析JSON数据，共有 5 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=Qrd1pSvsiZM', 'blogger_name': '@MeiTouNews', 'video_date': '2025-05-30 16:56:16', 'news_event': '美国四月PCE数据公布：核心PCE环比微涨0.1%，同比增速降至2.1%，创2025年以来最低水平。剔除食品和能源的核心PCE同比上涨2.5%，略低于市场预期。', 'news_event_date': '2025-05-30', 'author_opinion': '通胀数据基本持平，消费端价格压力暂未因特朗普月初加征的关税而上升。温和数据强化了通胀压力短期可控的市场判断，也让未来降息更有希望。市场对9月首次降息的预期概率从53%升至55%。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 01:48:37,615 - INFO - 成功插入 5 条分析结果到数据库。
+2025-06-03 01:49:37,629 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:49:37,630 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:49:38,024 - INFO - 获取到日期范围内的视频: 'Trump Is Paying $1,000 To Become a Parent!'，发布时间: 2025-06-01 14:00:09-04:00
+2025-06-03 01:49:38,024 - INFO - 获取到日期范围内的视频: 'Touring a $25 MILLION Mansion'，发布时间: 2025-05-30 15:00:44-04:00
+2025-06-03 01:49:38,029 - INFO - 开始分析视频: Trump Is Paying $1,000 To Become a Parent!
+2025-06-03 01:49:38,029 - INFO - 视频URL: https://www.youtube.com/watch?v=CZefJBnVYck
+2025-06-03 01:49:38,029 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:49:56,949 - INFO - 视频分析完成
+2025-06-03 01:49:56,950 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=CZefJBnVYck', 'blogger_name': '@GrahamStephan', 'video_date': '2025-06-01 14:00:09', 'news_event': '特朗普政府可能推出的“儿童信托”计划（或称“婴儿债券”计划），为2025年至2028年在美国出生的符合条件的儿童提供1000美元的一次性税收抵免。', 'news_event_date': 'none', 'author_opinion': '该计划旨在通过将由美国国税局（IRS）资助的1000美元存入一个可投资的账户，利用复利效应，让这笔钱增值，用于未来的合格支出，例如高等教育、商业启动成本或首次购房。若资金未在31岁时使用，账户将自动清算。如果这1000美元以9%的平均回报率投资30年，将增长到超过13000美元。非合格支出（如Coachella音乐节）将面临10%的罚款和普通所得税。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 01:49:56,972 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 01:50:56,986 - INFO - 开始分析视频: Touring a $25 MILLION Mansion
+2025-06-03 01:50:56,987 - INFO - 视频URL: https://www.youtube.com/watch?v=nkHV7Ru7IjQ
+2025-06-03 01:50:56,987 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:51:09,551 - INFO - 视频分析完成
+2025-06-03 01:51:09,552 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=nkHV7Ru7IjQ', 'blogger_name': '@GrahamStephan', 'video_date': '2025-05-30 15:00:44', 'news_event': '视频内容主要展示一栋价值2500万美元的豪宅及其奢华设施，包括3间卧室、12间浴室、耗资50万美元的私人影院、智能马桶和汽车电梯。', 'news_event_date': 'none', 'author_opinion': '视频作者展示了豪宅的奢华程度和高昂造价，对其各项功能（如自动开盖的加热智能马桶、汽车电梯）表示赞叹。内容侧重于生活方式和高端消费，而非美国股市分析或宏观经济趋势判断。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 01:51:09,571 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 01:52:09,585 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 01:52:09,586 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 01:52:10,131 - INFO - 获取到日期范围内的视频: '本周美股大事提前看...!美股：“阻力最小的路径”...?'，发布时间: 2025-06-02 11:30:47-04:00
+2025-06-03 01:52:10,131 - INFO - 获取到日期范围内的视频: '深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（2）'，发布时间: 2025-05-31 23:15:48-04:00
+2025-06-03 01:52:10,131 - INFO - 获取到日期范围内的视频: '深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（1）'，发布时间: 2025-05-31 23:00:49-04:00
+2025-06-03 01:52:10,137 - INFO - 开始分析视频: 本周美股大事提前看...!美股：“阻力最小的路径”...?
+2025-06-03 01:52:10,137 - INFO - 视频URL: https://www.youtube.com/watch?v=pDhPIxSQwSM
+2025-06-03 01:52:10,138 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:54:10,402 - INFO - 视频分析完成
+2025-06-03 01:54:10,404 - ERROR - JSON解析错误: Expecting ',' delimiter: line 136 column 51 (char 5875)
+2025-06-03 01:54:10,405 - ERROR - 解析失败的字符串 (前500字符): '{
+    "results": [
+        {
+            "video_url": "https://www.youtube.com/watch?v=pDhPIxSQwSM",
+            "blogger_name": "@bellafinance",
+            "video_date": "2025-06-02 11:30:47",
+            "news_event": "在数周的关税缓和言论令美股走高后，华尔街再次陷入围绕特朗普贸易体制不断变化的公告之中。",
+            "news_event_date": "none",
+            "author_opinion": "华尔街陷入不确定性，因特朗普贸易政策仍在变化。",
+            "stock_symbol": "SPY",
+            "author_prediction": "中立",
+            "impact_timeframe": "未来一个月及以上"
+        },
+        ...'
+2025-06-03 01:55:10,423 - INFO - 开始分析视频: 深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（2）
+2025-06-03 01:55:10,424 - INFO - 视频URL: https://www.youtube.com/watch?v=wwcxc87nl2A
+2025-06-03 01:55:10,424 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:56:11,053 - INFO - 视频分析完成
+2025-06-03 01:56:11,057 - INFO - 成功解析JSON数据，共有 15 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=wwcxc87nl2A', 'blogger_name': '@bellafinance', 'video_date': '2025-05-31 23:15:48', 'news_event': '两次世界大战', 'news_event_date': 'none', 'author_opinion': '战争是人类创造出的最强大的财富毁灭器，但同时也是最强大的财富创造器。战争的最大获益者似乎永远都在战争之外，例如两次世界大战中，美国是最大的受益者。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': 'none'}
+2025-06-03 01:56:11,079 - INFO - 成功插入 15 条分析结果到数据库。
+2025-06-03 01:57:11,098 - INFO - 开始分析视频: 深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（1）
+2025-06-03 01:57:11,100 - INFO - 视频URL: https://www.youtube.com/watch?v=OMtoE1oAqfo
+2025-06-03 01:57:11,100 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 01:59:20,943 - INFO - 视频分析完成
+2025-06-03 01:59:20,945 - INFO - 成功解析JSON数据，共有 19 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=OMtoE1oAqfo', 'blogger_name': '@bellafinance', 'video_date': '2025-05-31 23:00:49', 'news_event': '据俄罗斯官方称，普京遭遇无人机暗杀企图，46架自杀式无人机直奔其直升机而去', 'news_event_date': '2025-05-26', 'author_opinion': '虽然普京最终逃过一劫，但俄罗斯的报复已经开始，俄罗斯认为背后有更大的操纵者。', 'stock_symbol': 'none', 'author_prediction': 'none', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 01:59:20,972 - INFO - 成功插入 19 条分析结果到数据库。
+2025-06-03 02:00:20,986 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:00:20,990 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:00:21,786 - INFO - 获取到日期范围内的视频: '我錯了！賣掉PLTR的珍貴教訓：不想賣飛好股票的一定要看完'，发布时间: 2025-06-01 07:00:13-04:00
+2025-06-03 02:00:21,791 - INFO - 开始分析视频: 我錯了！賣掉PLTR的珍貴教訓：不想賣飛好股票的一定要看完
+2025-06-03 02:00:21,791 - INFO - 视频URL: https://www.youtube.com/watch?v=3tItfI-cUsE
+2025-06-03 02:00:21,791 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:02:05,545 - INFO - 视频分析完成
+2025-06-03 02:02:05,548 - INFO - 成功解析JSON数据，共有 10 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=3tItfI-cUsE', 'blogger_name': '@nick_valueinvesting', 'video_date': '2025-06-01 07:00:13', 'news_event': '博主分享个人投资经历，此前以80美元出售Palantir (PLTR) 股票，而现在股价已涨至130美元。', 'news_event_date': 'none', 'author_opinion': '我承认在80美元卖出Palantir是个错误，因为它继续上涨了，但我当时无法理解其估值，超出我的认知和能力范围。分享这个错误是为了提供教育价值，而不是抱怨。', 'stock_symbol': 'PLTR', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:02:05,569 - INFO - 成功插入 10 条分析结果到数据库。
+2025-06-03 02:03:05,580 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:03:05,582 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:03:06,956 - INFO - 获取到日期范围内的视频: 'What's Going on With Costco Stock? | COST Stock Analysis'，发布时间: 2025-06-02 10:15:01-04:00
+2025-06-03 02:03:06,956 - INFO - 获取到日期范围内的视频: 'You Need to Know This Before Buying or Selling BigBear.ai Stock | BBAI Stock Analysis'，发布时间: 2025-06-02 09:45:05-04:00
+2025-06-03 02:03:06,956 - INFO - 获取到日期范围内的视频: 'Why Is Everyone Talking About Nvidia Stock? | NVDA Stock Analysis'，发布时间: 2025-06-02 09:15:04-04:00
+2025-06-03 02:03:06,961 - INFO - 开始分析视频: What's Going on With Costco Stock? | COST Stock Analysis
+2025-06-03 02:03:06,961 - INFO - 视频URL: https://www.youtube.com/watch?v=6ydbuIYYjHU
+2025-06-03 02:03:06,962 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:03:54,119 - INFO - 视频分析完成
+2025-06-03 02:03:54,121 - INFO - 成功解析JSON数据，共有 4 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=6ydbuIYYjHU', 'blogger_name': '@parkevtatevosiancfa9544', 'video_date': '2025-06-02 10:15:01', 'news_event': 'Costco公布了最新的季度财报，管理层举行了电话会议。', 'news_event_date': 'none', 'author_opinion': 'Costco自上次财报电话会议以来开设了9家新仓库（包括搬迁和新店），并计划在当前第四财季再开设10家，使得本财年总计新增24座净仓库，全球总仓库数量达到914个。这种每年约3%的门店增长，反映了Costco纪律且审慎的扩张策略，旨在最大化现有门店的客流量和效率，而非盲目扩张。', 'stock_symbol': 'COST', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:03:54,148 - INFO - 成功插入 4 条分析结果到数据库。
+2025-06-03 02:04:54,163 - INFO - 开始分析视频: You Need to Know This Before Buying or Selling BigBear.ai Stock | BBAI Stock Analysis
+2025-06-03 02:04:54,166 - INFO - 视频URL: https://www.youtube.com/watch?v=kx30FxlXWVI
+2025-06-03 02:04:54,166 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:06:08,170 - INFO - 视频分析完成
+2025-06-03 02:06:08,172 - INFO - 成功解析JSON数据，共有 5 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=kx30FxlXWVI', 'blogger_name': '@parkevtatevosiancfa9544', 'video_date': '2025-06-02 09:45:05', 'news_event': 'BigBear.ai在2025年第一季度净亏损6200万美元，而2024年第一季度净亏损为1.278亿美元。但2024年第一季度包含了8500万美元的商誉减值费用，该费用在2025年第一季度没有重复发生。', 'news_event_date': 'none', 'author_opinion': '虽然表面上净亏损有所减少，但剔除2024年第一季度的一次性商誉减值费用后，公司在2025年第一季度的运营亏损实际上有所恶化，表明其核心业务表现不佳。', 'stock_symbol': 'BBAI', 'author_prediction': '看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:06:08,195 - INFO - 成功插入 5 条分析结果到数据库。
+2025-06-03 02:07:08,212 - INFO - 开始分析视频: Why Is Everyone Talking About Nvidia Stock? | NVDA Stock Analysis
+2025-06-03 02:07:08,214 - INFO - 视频URL: https://www.youtube.com/watch?v=I7DR8yjCmAc
+2025-06-03 02:07:08,214 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:07:58,325 - INFO - 视频分析完成
+2025-06-03 02:07:58,328 - INFO - 成功解析JSON数据，共有 7 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=I7DR8yjCmAc', 'blogger_name': '@parkevtatevosiancfa9544', 'video_date': '2025-06-02 09:15:04', 'news_event': '英伟达（Nvidia）公布季度财报并举行了电话会议。', 'news_event_date': '2025-05-28', 'author_opinion': '作者阅读了财报电话会议的完整记录，并认为其中包含投资者需要了解的关键信息。', 'stock_symbol': 'NVDA', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:07:58,354 - INFO - 成功插入 7 条分析结果到数据库。
+2025-06-03 02:08:58,400 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:08:58,402 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:09:00,299 - INFO - 获取到日期范围内的视频: 'Hedge Market Volatility with These Dividend Aristocrats & Sector Leaders'，发布时间: 2025-05-30 20:57:27-04:00
+2025-06-03 02:09:00,299 - INFO - 获取到日期范围内的视频: 'Breakouts, Momentum & Moving Averages: 10 Must-See Stock Charts Right Now'，发布时间: 2025-05-30 19:13:08-04:00
+2025-06-03 02:09:00,300 - INFO - 获取到日期范围内的视频: 'Run Your Stock Portfolio Like a Pro Sports Team'，发布时间: 2025-05-30 15:01:00-04:00
+2025-06-03 02:09:00,311 - INFO - 开始分析视频: Hedge Market Volatility with These Dividend Aristocrats & Sector Leaders
+2025-06-03 02:09:00,311 - INFO - 视频URL: https://www.youtube.com/watch?v=iQxIM50f0no
+2025-06-03 02:09:00,311 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:11:18,309 - INFO - 视频分析完成
+2025-06-03 02:11:18,313 - INFO - 成功解析JSON数据，共有 50 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=iQxIM50f0no', 'blogger_name': '@StockChartsTV', 'video_date': '2025-05-30 20:57:27', 'news_event': '特朗普就对欧盟征收更高关税发表声明（上周五）', 'news_event_date': '2025-05-23', 'author_opinion': '市场因此经历了颠簸的走势。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来一周'}
+2025-06-03 02:11:18,340 - INFO - 成功插入 50 条分析结果到数据库。
+2025-06-03 02:12:18,363 - INFO - 开始分析视频: Breakouts, Momentum & Moving Averages: 10 Must-See Stock Charts Right Now
+2025-06-03 02:12:18,364 - INFO - 视频URL: https://www.youtube.com/watch?v=MVQt4r8_kKU
+2025-06-03 02:12:18,365 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:14:56,520 - INFO - 视频分析完成
+2025-06-03 02:14:56,522 - INFO - 成功解析JSON数据，共有 10 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=MVQt4r8_kKU', 'blogger_name': '@StockChartsTV', 'video_date': '2025-05-30 19:13:08', 'news_event': '美股市场自4月低点以来经历快速上涨后，近期出现“暂停”（时间调整），而非深度价格修正。', 'news_event_date': 'none', 'author_opinion': '市场在经历不可持续的快速上涨后进入横盘整理，短期广度指标出现红色预警（如麦克莱伦振荡器跌破零、下跌股数量增多），且市场领导力从科技、工业转向防御性板块（公用事业、必需消费品），预示市场可能面临挑战，甚至可能出现“动力失速”导致快速下跌。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:14:56,546 - INFO - 成功插入 10 条分析结果到数据库。
+2025-06-03 02:15:56,565 - INFO - 开始分析视频: Run Your Stock Portfolio Like a Pro Sports Team
+2025-06-03 02:15:56,566 - INFO - 视频URL: https://www.youtube.com/watch?v=gd7fpSHI09w
+2025-06-03 02:15:56,567 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:17:30,614 - INFO - 视频分析完成
+2025-06-03 02:17:30,616 - INFO - 成功解析JSON数据，共有 11 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=gd7fpSHI09w', 'blogger_name': '@StockChartsTV', 'video_date': '2025-05-30 15:01:00', 'news_event': '作者阐述如何像管理专业运动队一样管理自己的投资组合', 'news_event_date': 'none', 'author_opinion': '将个人投资组合视为专业运动队，作者是总经理和主教练，股票是“队员”。通过分级观察列表（watchlist）和投资组合列表（portfolio）来系统化管理，实现对已持仓和潜在投资机会的持续监控和优先级排序。', 'stock_symbol': 'none', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:17:30,644 - INFO - 成功插入 11 条分析结果到数据库。
+2025-06-03 02:18:30,657 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:18:30,659 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:18:32,268 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 02:18:32,270 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:18:32,270 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:18:33,395 - WARNING - 在日期范围 2025-05-30 00:00:00-04:00 到 2025-06-02 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 02:18:33,397 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:18:33,397 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:18:33,753 - INFO - 获取到日期范围内的视频: 'Why David Keller says risk management is more important than the right entry'，发布时间: 2025-06-02 12:52:38-04:00
+2025-06-03 02:18:33,753 - INFO - 获取到日期范围内的视频: 'Monthly Market Report With Jim Roppel & Alissa Coram: June 2025 | IBD'，发布时间: 2025-06-02 11:38:30-04:00
+2025-06-03 02:18:33,753 - INFO - 获取到日期范围内的视频: 'How Joe Fahmy Makes 80% Of His Gains In 20% Of A Year'，发布时间: 2025-06-01 07:00:12-04:00
+2025-06-03 02:18:33,757 - INFO - 开始分析视频: Why David Keller says risk management is more important than the right entry
+2025-06-03 02:18:33,758 - INFO - 视频URL: https://www.youtube.com/watch?v=nAwsP3zkC7E
+2025-06-03 02:18:33,758 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:18:46,155 - INFO - 视频分析完成
+2025-06-03 02:18:46,156 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=nAwsP3zkC7E', 'blogger_name': '@investorsbusinessdaily', 'video_date': '2025-06-02 12:52:38', 'news_event': '关于交易策略和风险管理重要性的分析，强调离场点的预设', 'news_event_date': 'none', 'author_opinion': '交易者经常过度关注入场点，而忽视了清晰定义离场点。如果风险管理不成熟，即使是成功的交易也无法弥补失败交易的巨大损失。因此，在进入交易时，应假设可能会犯错，并明确规划好退出策略，这是至关重要的。', 'stock_symbol': 'all', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:18:46,171 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 02:19:46,187 - INFO - 开始分析视频: Monthly Market Report With Jim Roppel & Alissa Coram: June 2025 | IBD
+2025-06-03 02:19:46,189 - INFO - 视频URL: https://www.youtube.com/watch?v=ejysW9rnnPQ
+2025-06-03 02:19:46,189 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:20:24,870 - INFO - 视频分析完成
+2025-06-03 02:20:24,873 - INFO - 成功解析JSON数据，共有 13 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=ejysW9rnnPQ', 'blogger_name': '@investorsbusinessdaily', 'video_date': '2025-06-02 11:38:30', 'news_event': '市场出现“跟随式上涨日”信号，确认市场处于上升趋势', 'news_event_date': '2025-05-24', 'author_opinion': '5月24日的“跟随式上涨日”是关键的看涨信号，标志着市场已进入确认的上升趋势。投资者应专注于寻找并投资领涨股，尤其是科技和成长股。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:20:24,899 - INFO - 成功插入 13 条分析结果到数据库。
+2025-06-03 02:21:24,915 - INFO - 开始分析视频: How Joe Fahmy Makes 80% Of His Gains In 20% Of A Year
+2025-06-03 02:21:24,917 - INFO - 视频URL: https://www.youtube.com/watch?v=58q6eEhYkyk
+2025-06-03 02:21:24,918 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:21:57,339 - INFO - 视频分析完成
+2025-06-03 02:21:57,341 - INFO - 成功解析JSON数据，共有 2 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=58q6eEhYkyk', 'blogger_name': '@investorsbusinessdaily', 'video_date': '2025-06-01 07:00:12', 'news_event': '罕见且非常看涨的Zweig Breadth Thrust (ZBT) 信号被触发。', 'news_event_date': '2025-04-25', 'author_opinion': 'Zweig Breadth Thrust信号表明在10个交易日内出现了机构买盘的惊人飙升。自二战以来，这种信号仅出现过19次。历史数据显示，每次该信号出现后，标准普尔500指数在12个月后都录得上涨（平均回报率为23.4%，中位数24.8%）。', 'stock_symbol': 'SPY', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:21:57,366 - INFO - 成功插入 2 条分析结果到数据库。
+2025-06-03 02:22:57,378 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:22:57,379 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:22:58,391 - INFO - 获取到日期范围内的视频: '🔥Market Loved Nvidia’s Earnings...Here’s the Breakdown! 🧠'，发布时间: 2025-06-02 13:34:44-04:00
+2025-06-03 02:22:58,391 - INFO - 获取到日期范围内的视频: '🚨BTC Conference 2025...Buy the Rumor, Sell the News 📉'，发布时间: 2025-06-01 15:33:47-04:00
+2025-06-03 02:22:58,391 - INFO - 获取到日期范围内的视频: '🚀 AI Stock Alert: BBAI Still Has Room to Run 📈'，发布时间: 2025-06-01 13:33:55-04:00
+2025-06-03 02:22:58,395 - INFO - 开始分析视频: 🔥Market Loved Nvidia’s Earnings...Here’s the Breakdown! 🧠
+2025-06-03 02:22:58,395 - INFO - 视频URL: https://www.youtube.com/watch?v=jxhjDAWPdZM
+2025-06-03 02:22:58,395 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:23:30,423 - INFO - 视频分析完成
+2025-06-03 02:23:30,425 - INFO - 成功解析JSON数据，共有 6 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=jxhjDAWPdZM', 'blogger_name': '@StockswithJosh', 'video_date': '2025-06-02 13:34:44', 'news_event': 'Nvidia公布2025财年第一季度营收超出预期', 'news_event_date': 'none', 'author_opinion': 'Nvidia报告营收260亿美元，超出预期的246亿美元，这是一个上行惊喜，市场对此表现出喜爱。', 'stock_symbol': 'NVDA', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:23:30,448 - INFO - 成功插入 6 条分析结果到数据库。
+2025-06-03 02:24:30,468 - INFO - 开始分析视频: 🚨BTC Conference 2025...Buy the Rumor, Sell the News 📉
+2025-06-03 02:24:30,470 - INFO - 视频URL: https://www.youtube.com/watch?v=ImOFDflx754
+2025-06-03 02:24:30,471 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:24:52,043 - INFO - 视频分析完成
+2025-06-03 02:24:52,044 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=ImOFDflx754', 'blogger_name': '@StockswithJosh', 'video_date': '2025-06-01 15:33:47', 'news_event': '比特币2025大会在拉斯维加斯结束，会议期间有多位关键发言人（如J.D. Vance和Michael Saylor）发表讲话。', 'news_event_date': '2025-06-01', 'author_opinion': '作者此前预测此次比特币大会将呈现“买谣言，卖事实”的模式。大会结束后，比特币价格从11.2万美元跌至10.4万美元，证实了这一预测。作者认为此次大会整体平淡无奇，演讲者缺乏新意，未能带来新的积极催化剂。', 'stock_symbol': 'none', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 02:24:52,066 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 02:25:52,082 - INFO - 开始分析视频: 🚀 AI Stock Alert: BBAI Still Has Room to Run 📈
+2025-06-03 02:25:52,083 - INFO - 视频URL: https://www.youtube.com/watch?v=sJvxRYpkR44
+2025-06-03 02:25:52,083 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:26:09,557 - INFO - 视频分析完成
+2025-06-03 02:26:09,558 - INFO - 成功解析JSON数据，共有 2 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=sJvxRYpkR44', 'blogger_name': '@StockswithJosh', 'video_date': '2025-06-01 13:33:55', 'news_event': '作者此前将BBAI列为2025年的热门AI小盘股，并给出具体的入场点位。', 'news_event_date': 'none', 'author_opinion': 'BBAI股价此前已如预期在盘前跌至$3.80的入场点位，并在市场开盘后迅速上涨约15%至$4.33，验证了其上涨潜力。作者强调若已入场，目前应处于盈利状态，且可将止损设在入场点位以保护利润。', 'stock_symbol': 'BBAI', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-06-03 02:26:09,583 - INFO - 成功插入 2 条分析结果到数据库。
+2025-06-03 02:27:09,600 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:27:09,602 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:27:10,330 - INFO - 获取到日期范围内的视频: '5 BEST Stocks to BUY in June'，发布时间: 2025-05-31 10:00:18-04:00
+2025-06-03 02:27:10,334 - INFO - 开始分析视频: 5 BEST Stocks to BUY in June
+2025-06-03 02:27:10,334 - INFO - 视频URL: https://www.youtube.com/watch?v=EwYh2SyH6OY
+2025-06-03 02:27:10,334 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:27:56,003 - INFO - 视频分析完成
+2025-06-03 02:27:56,005 - INFO - 成功解析JSON数据，共有 6 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=EwYh2SyH6OY', 'blogger_name': '@MarkRoussinCPA', 'video_date': '2025-05-31 10:00:18', 'news_event': '标普500指数在经历4月份下跌超过15%后，已正式转为年度正增长，实现了现代史上第二快的复苏。', 'news_event_date': 'none', 'author_opinion': '市场基本上回到了原点。关税和盈利增长的不确定性以及它们可能产生的影响仍然存在，这重新引发了对估值的担忧。但仍然有大量股票从估值角度看具有吸引力。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:27:56,030 - INFO - 成功插入 6 条分析结果到数据库。
+2025-06-03 02:28:56,046 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 02:28:56,049 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 02:28:56,764 - INFO - 获取到日期范围内的视频: 'I Sold 20 Delta Covered Calls on QQQ for 234 Weeks!'，发布时间: 2025-05-30 19:00:25-04:00
+2025-06-03 02:28:56,769 - INFO - 开始分析视频: I Sold 20 Delta Covered Calls on QQQ for 234 Weeks!
+2025-06-03 02:28:56,769 - INFO - 视频URL: https://www.youtube.com/watch?v=CQX92n3Hmp0
+2025-06-03 02:28:56,769 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 02:29:56,892 - INFO - 视频分析完成
+2025-06-03 02:29:56,894 - INFO - 成功解析JSON数据，共有 7 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=CQX92n3Hmp0', 'blogger_name': '@AverageJoeInvestor', 'video_date': '2025-05-30 19:00:25', 'news_event': '对纳斯达克100指数ETF (QQQ) 每周卖出备兑看涨期权策略进行回溯测试 (2020年12月至2025年5月)', 'news_event_date': '2020-12-04', 'author_opinion': '采用10 Delta（+/-5）并带展期（Roll）的每周备兑看涨期权策略，在整个回溯测试期间的总回报率为66.05%，逊于QQQ总回报的71.78%。', 'stock_symbol': 'QQQ', 'author_prediction': '看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 02:29:56,919 - INFO - 成功插入 7 条分析结果到数据库。
+2025-06-03 17:28:06,498 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 17:28:06,502 - INFO - YouTube服务构建成功
+2025-06-03 17:28:06,502 - INFO - 服务初始化成功
+2025-06-03 17:28:06,516 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 17:28:06,516 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 17:28:08,169 - INFO - 获取到日期范围内的视频: '29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？'，发布时间: 2025-06-01 08:01:14-04:00
+2025-06-03 17:28:08,178 - INFO - 开始分析视频: 29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？
+2025-06-03 17:28:08,179 - INFO - 视频URL: https://www.youtube.com/watch?v=iyB3oFDE6fM
+2025-06-03 17:28:08,179 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:28:11,256 - ERROR - 调用 Gemini API 时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash-preview-05-20:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-06-03 17:29:37,991 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 17:29:37,994 - INFO - YouTube服务构建成功
+2025-06-03 17:29:37,995 - INFO - 服务初始化成功
+2025-06-03 17:29:38,008 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 17:29:38,008 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 17:29:39,563 - INFO - 获取到日期范围内的视频: '29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？'，发布时间: 2025-06-01 08:01:14-04:00
+2025-06-03 17:29:39,572 - INFO - 开始分析视频: 29%年化收益！连续13年！最强基金经理教你如何“战胜华尔街”？
+2025-06-03 17:29:39,572 - INFO - 视频URL: https://www.youtube.com/watch?v=iyB3oFDE6fM
+2025-06-03 17:29:39,572 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:31:59,916 - INFO - 视频分析完成
+2025-06-03 17:31:59,919 - INFO - 成功解析JSON数据，共有 12 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=iyB3oFDE6fM', 'blogger_name': '@MeiTouJun', 'video_date': '2025-06-01 08:01:14', 'news_event': '彼得林奇的小学生选股实验，学生表现超越华尔街分析师', 'news_event_date': 'none', 'author_opinion': '彼得林奇通过实验证明，散户投资者只要掌握正确方法，完全可以击败华尔街专业人士。', 'stock_symbol': 'none', 'author_prediction': '超级看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:31:59,951 - INFO - 成功插入 12 条分析结果到数据库。
+2025-06-03 17:32:59,989 - INFO - 将 start_date 转换为美东时区: 2025-05-30 00:00:00-04:00
+2025-06-03 17:32:59,991 - INFO - 将 end_date 转换为美东时区: 2025-06-02 23:59:59-04:00
+2025-06-03 17:33:00,627 - INFO - 获取到日期范围内的视频: '本周美股大事提前看...!美股：“阻力最小的路径”...?'，发布时间: 2025-06-02 11:30:47-04:00
+2025-06-03 17:33:00,627 - INFO - 获取到日期范围内的视频: '深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（2）'，发布时间: 2025-05-31 23:15:48-04:00
+2025-06-03 17:33:00,628 - INFO - 获取到日期范围内的视频: '深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（1）'，发布时间: 2025-05-31 23:00:49-04:00
+2025-06-03 17:33:00,639 - INFO - 开始分析视频: 本周美股大事提前看...!美股：“阻力最小的路径”...?
+2025-06-03 17:33:00,639 - INFO - 视频URL: https://www.youtube.com/watch?v=pDhPIxSQwSM
+2025-06-03 17:33:00,640 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:35:11,603 - INFO - 视频分析完成
+2025-06-03 17:35:11,606 - INFO - 成功解析JSON数据，共有 29 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=pDhPIxSQwSM', 'blogger_name': '@bellafinance', 'video_date': '2025-06-02 11:30:47', 'news_event': '特朗普贸易体制不断变化的公告，以及关税缓和言论导致美股走高后华尔街陷入新一轮围绕其政策的公告之中。', 'news_event_date': 'none', 'author_opinion': '华尔街再次陷入了围绕特朗普贸易体制不断变化的公告之中，法院战已白热化，白宫政府加倍推进其政策计划，导致市场动荡。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:35:11,636 - INFO - 成功插入 29 条分析结果到数据库。
+2025-06-03 17:36:11,652 - INFO - 视频 深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（2） 已经分析过，跳过。
+2025-06-03 17:36:11,655 - INFO - 视频 深度！惊心动魄，又一场超级风暴！新火药桶正在被点燃...（1） 已经分析过，跳过。
+2025-06-03 17:38:17,936 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 17:38:17,941 - INFO - YouTube服务构建成功
+2025-06-03 17:38:17,942 - INFO - 服务初始化成功
+2025-06-03 17:38:17,957 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:38:17,957 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:38:38,425 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 17:38:38,427 - INFO - YouTube服务构建成功
+2025-06-03 17:38:38,428 - INFO - 服务初始化成功
+2025-06-03 17:38:38,441 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:38:38,441 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:38:38,857 - INFO - 获取到日期范围内的视频: '市场已精神错乱！NaNa说美股(2025.06.02)'，发布时间: 2025-06-02 18:11:22-04:00
+2025-06-03 17:38:38,864 - INFO - 开始分析视频: 市场已精神错乱！NaNa说美股(2025.06.02)
+2025-06-03 17:38:38,864 - INFO - 视频URL: https://www.youtube.com/watch?v=H2TxMyZzRYs
+2025-06-03 17:38:38,864 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:40:18,998 - INFO - 视频分析完成
+2025-06-03 17:40:19,002 - INFO - 成功解析JSON数据，共有 26 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=H2TxMyZzRYs', 'blogger_name': '@NaNaShuoMeiGu', 'video_date': '2025-06-02 18:11:22', 'news_event': '全球市场出现分歧，亚太股市和美股股指期货走弱', 'news_event_date': '2025-06-02', 'author_opinion': '全球市场分化，短期情绪偏负面。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来1～3天'}
+2025-06-03 17:40:19,032 - INFO - 成功插入 26 条分析结果到数据库。
+2025-06-03 17:41:19,047 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:41:19,049 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:41:19,516 - INFO - 获取到日期范围内的视频: '美股赚钱需要胆子大。【2025-06-02】'，发布时间: 2025-06-02 19:16:09-04:00
+2025-06-03 17:41:19,531 - INFO - 开始分析视频: 美股赚钱需要胆子大。【2025-06-02】
+2025-06-03 17:41:19,531 - INFO - 视频URL: https://www.youtube.com/watch?v=zrr-R8Kl9Xk
+2025-06-03 17:41:19,532 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:42:25,910 - INFO - 视频分析完成
+2025-06-03 17:42:25,913 - INFO - 成功解析JSON数据，共有 14 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=zrr-R8Kl9Xk', 'blogger_name': '@SUNNYFINANCE', 'video_date': '2025-06-02 19:16:09', 'news_event': '标普指数上涨并收带下影线的小阳线，早盘跳水后快速反弹，日线图仍在窄幅整理但突破行情似乎正在酝酿，全天交易情绪乐观。', 'news_event_date': '2025-06-02', 'author_opinion': '市场情绪乐观，标普指数仍在窄幅整理，但突破行情正在酝酿。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:42:25,947 - INFO - 成功插入 14 条分析结果到数据库。
+2025-06-03 17:43:15,061 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-06-03 17:43:15,064 - INFO - YouTube服务构建成功
+2025-06-03 17:43:15,064 - INFO - 服务初始化成功
+2025-06-03 17:43:15,078 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:43:15,079 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:43:15,700 - INFO - 获取到日期范围内的视频: '市场已精神错乱！NaNa说美股(2025.06.02)'，发布时间: 2025-06-02 18:11:22-04:00
+2025-06-03 17:43:15,707 - INFO - 视频 市场已精神错乱！NaNa说美股(2025.06.02) 已经分析过，跳过。
+2025-06-03 17:43:15,708 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:43:15,708 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:43:16,203 - INFO - 获取到日期范围内的视频: '美股赚钱需要胆子大。【2025-06-02】'，发布时间: 2025-06-02 19:16:09-04:00
+2025-06-03 17:43:16,205 - INFO - 视频 美股赚钱需要胆子大。【2025-06-02】 已经分析过，跳过。
+2025-06-03 17:43:16,206 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:43:16,206 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:43:16,561 - INFO - 获取到日期范围内的视频: '6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票'，发布时间: 2025-06-02 11:36:48-04:00
+2025-06-03 17:43:16,562 - INFO - 视频 6月2日，特斯拉、NBIS、OKLO、SMR等股票提醒了危险！美股机会解读：英伟达，APLD，MRNA，PLTR，ZS，GME，ALAB，亚马逊，META，AMD ❤️➡️ #美股推荐 #英伟达股票 已经分析过，跳过。
+2025-06-03 17:43:16,562 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:43:16,562 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:43:17,062 - INFO - 获取到日期范围内的视频: '美股 又到了只涨不跌的阶段了？META、TSLA、AMD、NVDA！SMH带给SOXX积极信号！CTA温和转向卖家！'，发布时间: 2025-06-02 20:25:37-04:00
+2025-06-03 17:43:17,068 - INFO - 开始分析视频: 美股 又到了只涨不跌的阶段了？META、TSLA、AMD、NVDA！SMH带给SOXX积极信号！CTA温和转向卖家！
+2025-06-03 17:43:17,068 - INFO - 视频URL: https://www.youtube.com/watch?v=lfuK6EJgyXg
+2025-06-03 17:43:17,068 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:44:29,197 - INFO - 视频分析完成
+2025-06-03 17:44:29,201 - INFO - 成功解析JSON数据，共有 13 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=lfuK6EJgyXg', 'blogger_name': '@RhinoFinance', 'video_date': '2025-06-02 20:25:37', 'news_event': '标普500指数接近6000点，科技和能源板块领涨，工业板块独跌。', 'news_event_date': 'none', 'author_opinion': '市场小幅上行，标普500指数接近6000点关口。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-06-03 17:44:29,232 - INFO - 成功插入 13 条分析结果到数据库。
+2025-06-03 17:44:29,233 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:44:29,233 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:44:30,229 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:44:30,230 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:44:30,230 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:44:30,676 - INFO - 获取到日期范围内的视频: '股市坏的一天不代表坏的一生！'，发布时间: 2025-06-02 20:36:49-04:00
+2025-06-03 17:44:30,680 - INFO - 开始分析视频: 股市坏的一天不代表坏的一生！
+2025-06-03 17:44:30,680 - INFO - 视频URL: https://www.youtube.com/watch?v=97WtAHS_8Eo
+2025-06-03 17:44:30,680 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:44:46,868 - INFO - 视频分析完成
+2025-06-03 17:44:46,872 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=97WtAHS_8Eo', 'blogger_name': '@TradesMax', 'video_date': '2025-06-02 20:36:49', 'news_event': '视频通过视觉比喻传达了“坏的一天”（短期市场下跌）不代表“坏的一生”（长期趋势）的哲学信息', 'news_event_date': 'none', 'author_opinion': '视频暗示，虽然市场可能会经历短期的波动或下跌，但这不应被视为长期趋势的决定性因素。从长远来看，市场仍具有积极向上的潜力。', 'stock_symbol': 'SPY', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:44:46,883 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 17:44:46,884 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:44:46,884 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:44:47,320 - INFO - 获取到日期范围内的视频: '6月回调，勇敢买入！'，发布时间: 2025-06-02 19:15:16-04:00
+2025-06-03 17:44:47,324 - INFO - 开始分析视频: 6月回调，勇敢买入！
+2025-06-03 17:44:47,324 - INFO - 视频URL: https://www.youtube.com/watch?v=5n-T2KjafKo
+2025-06-03 17:44:47,324 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:46:12,541 - INFO - 视频分析完成
+2025-06-03 17:46:12,545 - INFO - 成功解析JSON数据，共有 12 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=5n-T2KjafKo', 'blogger_name': '@老李玩钱', 'video_date': '2025-06-02 19:15:16', 'news_event': '作者预测美股市场在6月份大概率会出现一波回撤。', 'news_event_date': 'none', 'author_opinion': '美股市场近期表现像“猴市”，上不去也下不来，许多投资者感到迷茫。作者认为6月份美股大概率会回撤。', 'stock_symbol': 'SPY', 'author_prediction': '看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:46:12,576 - INFO - 成功插入 12 条分析结果到数据库。
+2025-06-03 17:46:12,577 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:46:12,577 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:46:12,947 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:46:12,949 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:46:12,949 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:46:13,428 - INFO - 获取到日期范围内的视频: '川习通话？对中国愤怒的原因：拖延稀土出口；钢铝关税加到50%！沃勒强调年内还有降息机会；ISM萎缩，S&P扩张，制造业的矛盾竟凸显美国内需强劲'，发布时间: 2025-06-02 20:33:35-04:00
+2025-06-03 17:46:13,430 - INFO - 开始分析视频: 川习通话？对中国愤怒的原因：拖延稀土出口；钢铝关税加到50%！沃勒强调年内还有降息机会；ISM萎缩，S&P扩张，制造业的矛盾竟凸显美国内需强劲
+2025-06-03 17:46:13,430 - INFO - 视频URL: https://www.youtube.com/watch?v=2Jn7hOHYkPw
+2025-06-03 17:46:13,430 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:47:23,056 - INFO - 视频分析完成
+2025-06-03 17:47:23,058 - INFO - 成功解析JSON数据，共有 10 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=2Jn7hOHYkPw', 'blogger_name': '@MeiTouNews', 'video_date': '2025-06-02 20:33:35', 'news_event': '特朗普宣布对钢铁和铝征收50%的进口关税（从原有的25%上调）', 'news_event_date': '2025-05-30', 'author_opinion': '特朗普此举旨在表明其强硬立场，保护美国就业。虽然投资者认为这对美国本土钢企是大利好，但国际社会普遍谴责，质疑其真实意图。', 'stock_symbol': 'CLF', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-06-03 17:47:23,090 - INFO - 成功插入 10 条分析结果到数据库。
+2025-06-03 17:47:23,092 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:47:23,092 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:47:23,564 - INFO - 获取到日期范围内的视频: 'Guy Makes $300,000 From VENDING MACHINES!'，发布时间: 2025-06-02 19:30:08-04:00
+2025-06-03 17:47:23,568 - INFO - 开始分析视频: Guy Makes $300,000 From VENDING MACHINES!
+2025-06-03 17:47:23,568 - INFO - 视频URL: https://www.youtube.com/watch?v=U1Ggj75BDKA
+2025-06-03 17:47:23,568 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:47:36,102 - INFO - 视频分析完成
+2025-06-03 17:47:36,103 - INFO - 成功解析JSON数据，共有 1 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=U1Ggj75BDKA', 'blogger_name': '@GrahamStephan', 'video_date': '2025-06-02 19:30:08', 'news_event': '个人通过自动售货机业务一年收入超过30万美元，单台机器月收入可达1000美元至1300美元', 'news_event_date': 'none', 'author_opinion': 'Graham Stephan认为自动售货机业务类似于租赁房产，能够带来相同的收入，且无需处理租客问题。他相信这些收入是净利润，并认为这是一个不错的被动收入来源，尽管需要定期补货和维修。', 'stock_symbol': 'none', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:47:36,111 - INFO - 成功插入 1 条分析结果到数据库。
+2025-06-03 17:47:36,112 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:47:36,112 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:47:36,601 - INFO - 获取到日期范围内的视频: '核大战：蓄势待发...?!'，发布时间: 2025-06-03 03:39:01-04:00
+2025-06-03 17:47:36,601 - INFO - 获取到日期范围内的视频: '本周美股大事提前看...!美股：“阻力最小的路径”...?'，发布时间: 2025-06-02 11:30:47-04:00
+2025-06-03 17:47:36,605 - INFO - 开始分析视频: 核大战：蓄势待发...?!
+2025-06-03 17:47:36,605 - INFO - 视频URL: https://www.youtube.com/watch?v=OjhHL5MSVPI
+2025-06-03 17:47:36,605 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:48:59,915 - INFO - 视频分析完成
+2025-06-03 17:48:59,918 - INFO - 成功解析JSON数据，共有 17 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=OjhHL5MSVPI', 'blogger_name': '@bellafinance', 'video_date': '2025-06-03 03:39:01', 'news_event': '乌克兰无人机对俄罗斯战略轰炸机机场和核潜艇基地发起大规模袭击', 'news_event_date': '2025-06-01', 'author_opinion': '此次袭击可能是21世纪以来最具破坏性且最成功的敌后破坏行动，造成俄罗斯多达41架轰炸机被摧毁，损失数十亿美元，并对俄罗斯核武运载能力造成严重削弱。', 'stock_symbol': 'none', 'author_prediction': '超级看跌', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:48:59,954 - INFO - 成功插入 17 条分析结果到数据库。
+2025-06-03 17:48:59,955 - INFO - 视频 本周美股大事提前看...!美股：“阻力最小的路径”...? 已经分析过，跳过。
+2025-06-03 17:48:59,956 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:48:59,957 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:00,371 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:49:00,371 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:49:00,371 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:01,269 - INFO - 获取到日期范围内的视频: 'Nvidia Stock Update in 3 Minutes! | NVDA Stock Analysis | #nvda #nvdastockanalysis #nvdastock'，发布时间: 2025-06-02 17:03:15-04:00
+2025-06-03 17:49:01,269 - INFO - 获取到日期范围内的视频: 'What's Going on With Costco Stock? | COST Stock Analysis'，发布时间: 2025-06-02 10:15:01-04:00
+2025-06-03 17:49:01,270 - INFO - 获取到日期范围内的视频: 'You Need to Know This Before Buying or Selling BigBear.ai Stock | BBAI Stock Analysis'，发布时间: 2025-06-02 09:45:05-04:00
+2025-06-03 17:49:01,272 - INFO - 开始分析视频: Nvidia Stock Update in 3 Minutes! | NVDA Stock Analysis | #nvda #nvdastockanalysis #nvdastock
+2025-06-03 17:49:01,272 - INFO - 视频URL: https://www.youtube.com/watch?v=U3lxxf_6nps
+2025-06-03 17:49:01,272 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:49:26,330 - INFO - 视频分析完成
+2025-06-03 17:49:26,332 - INFO - 成功解析JSON数据，共有 2 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=U3lxxf_6nps', 'blogger_name': '@parkevtatevosiancfa9544', 'video_date': '2025-06-02 17:03:15', 'news_event': 'NVIDIA因H20芯片出口限制承担了45亿至50亿美元的费用，导致第一季度报告的毛利率看起来较低。', 'news_event_date': 'none', 'author_opinion': '作者最初对NVIDIA的毛利率感到震惊，后来意识到这是因为一笔因出口限制导致的一次性费用。NVIDIA管理层表示，排除这笔费用后，非GAAP毛利率本应达到71.3%，略高于最初的展望，并预计未来毛利率将显著反弹。', 'stock_symbol': 'NVDA', 'author_prediction': '看涨', 'impact_timeframe': '未来一个月及以上'}
+2025-06-03 17:49:26,343 - INFO - 成功插入 2 条分析结果到数据库。
+2025-06-03 17:49:26,346 - INFO - 视频 What's Going on With Costco Stock? | COST Stock Analysis 已经分析过，跳过。
+2025-06-03 17:49:26,347 - INFO - 视频 You Need to Know This Before Buying or Selling BigBear.ai Stock | BBAI Stock Analysis 已经分析过，跳过。
+2025-06-03 17:49:26,348 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:49:26,348 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:27,756 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:49:27,757 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:49:27,757 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:30,757 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:49:30,759 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:49:30,759 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:32,084 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:49:32,085 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:49:32,086 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:49:33,901 - INFO - 获取到日期范围内的视频: 'Rare Market Moment Means This Is How To Handle Elite Leading Stocks: Monthly Market Report | IBD'，发布时间: 2025-06-02 18:09:46-04:00
+2025-06-03 17:49:33,901 - INFO - 获取到日期范围内的视频: 'Early Weakness Turns To Strength; Wheaton Precious, Meta, NRG Energy In Focus | Stock Market Today'，发布时间: 2025-06-02 16:36:21-04:00
+2025-06-03 17:49:33,902 - INFO - 获取到日期范围内的视频: 'Why David Keller says risk management is more important than the right entry'，发布时间: 2025-06-02 12:52:38-04:00
+2025-06-03 17:49:33,904 - INFO - 视频 Rare Market Moment Means This Is How To Handle Elite Leading Stocks: Monthly Market Report | IBD 已经分析过，跳过。
+2025-06-03 17:49:33,905 - INFO - 开始分析视频: Early Weakness Turns To Strength; Wheaton Precious, Meta, NRG Energy In Focus | Stock Market Today
+2025-06-03 17:49:33,906 - INFO - 视频URL: https://www.youtube.com/watch?v=9uTNUXLgF8c
+2025-06-03 17:49:33,906 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:51:36,600 - INFO - 视频分析完成
+2025-06-03 17:51:36,602 - INFO - 成功解析JSON数据，共有 17 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=9uTNUXLgF8c', 'blogger_name': '@investorsbusinessdaily', 'video_date': '2025-06-02 16:36:21', 'news_event': '美股今日开盘表现疲软，随后走强', 'news_event_date': '2025-06-02', 'author_opinion': '美股今日开盘疲软，随后走强，纳斯达克指数领涨，基本收于盘中高点。', 'stock_symbol': 'QQQ', 'author_prediction': '看涨', 'impact_timeframe': '未来1～3天'}
+2025-06-03 17:51:36,637 - INFO - 成功插入 17 条分析结果到数据库。
+2025-06-03 17:51:36,638 - INFO - 视频 Why David Keller says risk management is more important than the right entry 已经分析过，跳过。
+2025-06-03 17:51:36,639 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:51:36,639 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:51:37,215 - INFO - 获取到日期范围内的视频: 'AI Stock to OWN in 2025 🔥 #nvda #pltr #crwd'，发布时间: 2025-06-02 18:37:50-04:00
+2025-06-03 17:51:37,215 - INFO - 获取到日期范围内的视频: '🔥Market Loved Nvidia’s Earnings...Here’s the Breakdown! 🧠'，发布时间: 2025-06-02 13:34:44-04:00
+2025-06-03 17:51:37,218 - INFO - 开始分析视频: AI Stock to OWN in 2025 🔥 #nvda #pltr #crwd
+2025-06-03 17:51:37,218 - INFO - 视频URL: https://www.youtube.com/watch?v=JI5188koMjI
+2025-06-03 17:51:37,218 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:52:53,381 - INFO - 视频分析完成
+2025-06-03 17:52:53,384 - INFO - 成功解析JSON数据，共有 11 条结果，第一个结果: {'video_url': 'https://www.youtube.com/watch?v=JI5188koMjI', 'blogger_name': '@StockswithJosh', 'video_date': '2025-06-02 18:37:50', 'news_event': '美联储主席杰罗姆·鲍威尔发表讲话', 'news_event_date': '2025-06-02', 'author_opinion': '鲍威尔的讲话更像是仪式性的，目前不会对市场利率产生直接影响。', 'stock_symbol': 'SPY', 'author_prediction': '中立', 'impact_timeframe': '未来1～3天'}
+2025-06-03 17:52:53,417 - INFO - 成功插入 11 条分析结果到数据库。
+2025-06-03 17:52:53,418 - INFO - 视频 🔥Market Loved Nvidia’s Earnings...Here’s the Breakdown! 🧠 已经分析过，跳过。
+2025-06-03 17:52:53,418 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:52:53,418 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:52:53,916 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:52:53,918 - INFO - 将 start_date 转换为美东时区: 2025-06-02 00:00:00-04:00
+2025-06-03 17:52:53,918 - INFO - 将 end_date 转换为美东时区: 2025-06-03 23:59:59-04:00
+2025-06-03 17:52:54,531 - WARNING - 在日期范围 2025-06-02 00:00:00-04:00 到 2025-06-03 23:59:59-04:00 内未找到非直播的上传视频
+2025-06-03 17:56:14,239 - INFO - 开始分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-06-03 17:56:14,241 - INFO - 时间范围: 2025-06-02 到 2025-06-03
+2025-06-03 17:56:14,241 - INFO - 分析日期: 2025-06-03
+2025-06-03 17:56:14,241 - INFO - Gemini 客户端初始化成功
+2025-06-03 17:56:14,241 - INFO - 获取股票 ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA'] 在 2025-06-02 到 2025-06-03 期间的数据
+2025-06-03 17:56:14,251 - INFO - 获取到 111 条原始数据
+2025-06-03 17:56:14,251 - INFO - 分析股票 AAPL (1/7)
+2025-06-03 17:56:14,251 - INFO - 开始分析股票 AAPL 的数据
+2025-06-03 17:56:14,251 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:56:29,846 - INFO - JSON解析成功
+2025-06-03 17:56:29,849 - INFO - 股票 AAPL 分析完成
+2025-06-03 17:56:29,877 - INFO - 股票 AAPL 分析结果已保存，总分: 0.250
+2025-06-03 17:56:29,877 - INFO - 分析股票 AMZN (2/7)
+2025-06-03 17:56:29,878 - INFO - 开始分析股票 AMZN 的数据
+2025-06-03 17:56:29,878 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:56:39,812 - INFO - JSON解析成功
+2025-06-03 17:56:39,813 - INFO - 股票 AMZN 分析完成
+2025-06-03 17:56:39,823 - INFO - 股票 AMZN 分析结果已保存，总分: 0.000
+2025-06-03 17:56:39,823 - INFO - 分析股票 META (3/7)
+2025-06-03 17:56:39,824 - INFO - 开始分析股票 META 的数据
+2025-06-03 17:56:39,824 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:57:01,686 - INFO - JSON解析成功
+2025-06-03 17:57:01,687 - INFO - 股票 META 分析完成
+2025-06-03 17:57:01,697 - INFO - 股票 META 分析结果已保存，总分: 0.370
+2025-06-03 17:57:01,698 - INFO - 分析股票 NVDA (4/7)
+2025-06-03 17:57:01,698 - INFO - 开始分析股票 NVDA 的数据
+2025-06-03 17:57:01,698 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:57:54,119 - INFO - JSON解析成功
+2025-06-03 17:57:54,121 - INFO - 股票 NVDA 分析完成
+2025-06-03 17:57:54,154 - INFO - 股票 NVDA 分析结果已保存，总分: 0.470
+2025-06-03 17:57:54,154 - INFO - 分析股票 QQQ (5/7)
+2025-06-03 17:57:54,154 - INFO - 开始分析股票 QQQ 的数据
+2025-06-03 17:57:54,154 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:58:24,678 - INFO - JSON解析成功
+2025-06-03 17:58:24,680 - INFO - 股票 QQQ 分析完成
+2025-06-03 17:58:24,693 - INFO - 股票 QQQ 分析结果已保存，总分: 0.110
+2025-06-03 17:58:24,693 - INFO - 分析股票 SPY (6/7)
+2025-06-03 17:58:24,695 - INFO - 开始分析股票 SPY 的数据
+2025-06-03 17:58:24,695 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 17:59:47,908 - INFO - JSON解析成功
+2025-06-03 17:59:47,909 - INFO - 股票 SPY 分析完成
+2025-06-03 17:59:47,948 - INFO - 股票 SPY 分析结果已保存，总分: 0.090
+2025-06-03 17:59:47,949 - INFO - 分析股票 TSLA (7/7)
+2025-06-03 17:59:47,949 - INFO - 开始分析股票 TSLA 的数据
+2025-06-03 17:59:47,949 - INFO - AFC is enabled with max remote calls: 10.
+2025-06-03 18:00:25,406 - INFO - JSON解析成功
+2025-06-03 18:00:25,409 - INFO - 股票 TSLA 分析完成
+2025-06-03 18:00:25,442 - INFO - 股票 TSLA 分析结果已保存，总分: -0.180
+2025-06-03 18:00:25,442 - INFO - 分析完成！成功分析 7/7 个股票
+2025-06-03 18:00:25,443 - INFO - 主分析完成！
