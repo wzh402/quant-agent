@@ -1,0 +1,1358 @@
+2025-07-07 00:03:48,319 - INFO - 开始每日自动分析流程
+2025-07-07 00:03:48,319 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-07 00:03:48,323 - INFO - 数据库表初始化完成
+2025-07-07 00:03:48,324 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-07 00:03:48,326 - INFO - YouTube服务初始化成功
+2025-07-07 00:03:48,327 - INFO - Gemini客户端初始化成功
+2025-07-07 00:03:48,327 - INFO - YouTube Pipeline 初始化成功
+2025-07-07 00:03:48,395 - INFO - 开始分析时间范围: 2025-07-03 00:00:00 到 2025-07-06 23:59:59
+2025-07-07 00:03:48,395 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-07 00:03:48,396 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-07 00:03:48,396 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-07 00:03:51,395 - INFO - 找到 50 个视频
+2025-07-07 00:03:51,395 - INFO - 获取视频: 先休息，8月再战！NaNa说美股(2025.07.03)
+2025-07-07 00:03:51,396 - INFO - 过滤后取 1 个最新视频
+2025-07-07 00:03:51,455 - INFO - 视频已存储到数据库: 先休息，8月再战！NaNa说美股(2025.07.03)
+2025-07-07 00:03:51,455 - INFO - 频道 @NaNaShuoMeiGu 找到 1 个视频
+2025-07-07 00:03:51,530 - INFO - 开始分析视频: 先休息，8月再战！NaNa说美股(2025.07.03)
+2025-07-07 00:03:51,530 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:05:13,609 - INFO - 视频分析完成
+2025-07-07 00:05:13,614 - INFO - 成功解析JSON，提取 19 条记录
+2025-07-07 00:05:13,943 - INFO - 成功插入 19 条分析结果
+2025-07-07 00:05:13,943 - INFO - 视频 先休息，8月再战！NaNa说美股(2025.07.03) 分析完成，共 19 条结果
+2025-07-07 00:05:43,948 - INFO - 频道 @NaNaShuoMeiGu 成功分析 1/1 个视频
+2025-07-07 00:05:44,950 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-07 00:05:44,954 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-07 00:05:44,954 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-07 00:05:45,466 - INFO - 找到 50 个视频
+2025-07-07 00:05:45,467 - INFO - 获取视频: 美股：三只还没怎么涨的股。【2025-07-03】
+2025-07-07 00:05:45,468 - INFO - 过滤后取 1 个最新视频
+2025-07-07 00:05:45,533 - INFO - 视频已存储到数据库: 美股：三只还没怎么涨的股。【2025-07-03】
+2025-07-07 00:05:45,534 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-07-07 00:05:45,614 - INFO - 开始分析视频: 美股：三只还没怎么涨的股。【2025-07-03】
+2025-07-07 00:05:45,614 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:06:52,462 - INFO - 视频分析完成
+2025-07-07 00:06:52,464 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=2oKOHrGgrqg",
+        "blogger_name": "@SUNNYFINANCE",
+        "video_date": "2025-07-03 17:57:20",
+        "news_event": "美股迎来美国独立日及提前休市，
+2025-07-07 00:06:52,464 - WARNING - 视频 美股：三只还没怎么涨的股。【2025-07-03】 JSON解析失败，第 1 次尝试，准备重新分析
+2025-07-07 00:06:52,464 - INFO - 开始分析视频: 美股：三只还没怎么涨的股。【2025-07-03】
+2025-07-07 00:06:52,464 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:07:59,682 - INFO - 视频分析完成
+2025-07-07 00:07:59,685 - INFO - 成功解析JSON，提取 26 条记录
+2025-07-07 00:08:00,107 - INFO - 成功插入 26 条分析结果
+2025-07-07 00:08:00,107 - INFO - 视频 美股：三只还没怎么涨的股。【2025-07-03】 分析完成，共 26 条结果
+2025-07-07 00:08:30,113 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-07-07 00:08:31,120 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-07 00:08:31,123 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-07 00:08:31,123 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-07 00:08:31,630 - INFO - 找到 50 个视频
+2025-07-07 00:08:31,631 - INFO - 过滤后取 0 个最新视频
+2025-07-07 00:08:31,631 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-07-07 00:08:32,636 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-07 00:08:32,638 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-07 00:08:32,638 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-07 00:08:33,050 - INFO - 找到 50 个视频
+2025-07-07 00:08:33,051 - INFO - 过滤后取 0 个最新视频
+2025-07-07 00:08:33,052 - WARNING - 频道 @RhinoFinance 没有找到符合条件的视频
+2025-07-07 00:08:34,057 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-07 00:08:34,058 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-07 00:08:34,058 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-07 00:08:35,006 - INFO - 找到 50 个视频
+2025-07-07 00:08:35,007 - INFO - 获取视频: 独立日前美股再创历史新高，NVDA距离4万亿美元仅一步之遥，为何当前应该警惕去年7月大轮动？
+2025-07-07 00:08:35,008 - INFO - 过滤后取 1 个最新视频
+2025-07-07 00:08:35,065 - INFO - 视频已存储到数据库: 独立日前美股再创历史新高，NVDA距离4万亿美元仅一步之遥，为何当前应该警惕去年7月大轮动？
+2025-07-07 00:08:35,065 - INFO - 频道 @美股研究社 找到 1 个视频
+2025-07-07 00:08:35,090 - INFO - 开始分析视频: 独立日前美股再创历史新高，NVDA距离4万亿美元仅一步之遥，为何当前应该警惕去年7月大轮动？
+2025-07-07 00:08:35,090 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:11:29,271 - INFO - 视频分析完成
+2025-07-07 00:11:29,274 - INFO - 成功解析JSON，提取 30 条记录
+2025-07-07 00:11:29,730 - INFO - 成功插入 30 条分析结果
+2025-07-07 00:11:29,730 - INFO - 视频 独立日前美股再创历史新高，NVDA距离4万亿美元仅一步之遥，为何当前应该警惕去年7月大轮动？ 分析完成，共 30 条结果
+2025-07-07 00:11:59,739 - INFO - 频道 @美股研究社 成功分析 1/1 个视频
+2025-07-07 00:12:00,748 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-07 00:12:00,751 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-07 00:12:00,751 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-07 00:12:01,221 - INFO - 找到 50 个视频
+2025-07-07 00:12:01,222 - INFO - 过滤后取 0 个最新视频
+2025-07-07 00:12:01,223 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-07-07 00:12:02,233 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-07 00:12:02,235 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-07 00:12:02,235 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-07 00:12:02,687 - INFO - 找到 50 个视频
+2025-07-07 00:12:02,688 - INFO - 过滤后取 0 个最新视频
+2025-07-07 00:12:02,688 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-07-07 00:12:03,699 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-07 00:12:03,700 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-07 00:12:03,700 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-07 00:12:04,140 - INFO - 找到 50 个视频
+2025-07-07 00:12:04,141 - INFO - 过滤后取 0 个最新视频
+2025-07-07 00:12:04,141 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-07-07 00:12:05,148 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-07-07 00:12:05,150 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-07-07 00:12:05,150 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-07-07 00:12:05,746 - INFO - 找到 50 个视频
+2025-07-07 00:12:05,746 - INFO - 获取视频: 非农就业展示美国韧性；川普大美丽法案通过；CoreWeave部署英伟达最新芯片，OpenAI打脸Robinhood
+2025-07-07 00:12:05,747 - INFO - 过滤后取 1 个最新视频
+2025-07-07 00:12:05,802 - INFO - 视频已存储到数据库: 非农就业展示美国韧性；川普大美丽法案通过；CoreWeave部署英伟达最新芯片，OpenAI打脸Robinhood
+2025-07-07 00:12:05,802 - INFO - 频道 @MeiTouNews 找到 1 个视频
+2025-07-07 00:12:05,826 - INFO - 开始分析视频: 非农就业展示美国韧性；川普大美丽法案通过；CoreWeave部署英伟达最新芯片，OpenAI打脸Robinhood
+2025-07-07 00:12:05,827 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:12:05,913 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-07-07 00:12:05,913 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-07-07 00:13:05,921 - INFO - 开始分析视频: 非农就业展示美国韧性；川普大美丽法案通过；CoreWeave部署英伟达最新芯片，OpenAI打脸Robinhood
+2025-07-07 00:13:05,922 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:14:50,237 - INFO - 视频分析完成
+2025-07-07 00:14:50,241 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-07 00:14:50,537 - INFO - 成功插入 20 条分析结果
+2025-07-07 00:14:50,537 - INFO - 视频 非农就业展示美国韧性；川普大美丽法案通过；CoreWeave部署英伟达最新芯片，OpenAI打脸Robinhood 分析完成，共 20 条结果
+2025-07-07 00:15:20,546 - INFO - 频道 @MeiTouNews 成功分析 1/1 个视频
+2025-07-07 00:15:21,554 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-07-07 00:15:21,556 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-07-07 00:15:21,557 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-07-07 00:15:22,251 - INFO - 找到 50 个视频
+2025-07-07 00:15:22,252 - INFO - 获取视频: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 00:15:22,252 - INFO - 获取视频: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 00:15:22,252 - INFO - 获取视频: Why MrBeast's Brother FAILED
+2025-07-07 00:15:22,252 - INFO - 获取视频: It Started: The 'Great Melt-Up' Of 2025 (Dollar Collapsing, Stocks Skyrocketing)
+2025-07-07 00:15:22,252 - INFO - 获取视频: How My Assistant Turned $10,000 into MILLIONS
+2025-07-07 00:15:22,253 - INFO - 过滤后取 5 个最新视频
+2025-07-07 00:15:22,292 - INFO - 视频已存储到数据库: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 00:15:22,299 - INFO - 视频已存储到数据库: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 00:15:22,305 - INFO - 视频已存储到数据库: Why MrBeast's Brother FAILED
+2025-07-07 00:15:22,310 - INFO - 视频已存储到数据库: It Started: The 'Great Melt-Up' Of 2025 (Dollar Collapsing, Stocks Skyrocketing)
+2025-07-07 00:15:22,315 - INFO - 视频已存储到数据库: How My Assistant Turned $10,000 into MILLIONS
+2025-07-07 00:15:22,315 - INFO - 频道 @GrahamStephan 找到 5 个视频
+2025-07-07 00:15:22,338 - INFO - 开始分析视频: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 00:15:22,338 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:15:35,053 - INFO - 视频分析完成
+2025-07-07 00:15:35,054 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-07 00:15:35,054 - WARNING - 解析结果为空列表
+2025-07-07 00:15:35,054 - WARNING - 视频 Vanessa Hudgens $7 MILLION Dream Home 没有有效的分析结果
+2025-07-07 00:15:35,054 - WARNING - 视频 Vanessa Hudgens $7 MILLION Dream Home 没有有效的分析结果
+2025-07-07 00:15:35,090 - INFO - 开始分析视频: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 00:15:35,090 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:17:09,419 - INFO - 视频分析完成
+2025-07-07 00:17:09,422 - INFO - 成功解析JSON，提取 17 条记录
+2025-07-07 00:17:09,672 - INFO - 成功插入 17 条分析结果
+2025-07-07 00:17:09,672 - INFO - 视频 BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside! 分析完成，共 17 条结果
+2025-07-07 00:17:39,715 - INFO - 开始分析视频: Why MrBeast's Brother FAILED
+2025-07-07 00:17:39,716 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:18:09,635 - INFO - 视频分析完成
+2025-07-07 00:18:09,637 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-07 00:18:09,681 - INFO - 成功插入 1 条分析结果
+2025-07-07 00:18:09,681 - INFO - 视频 Why MrBeast's Brother FAILED 分析完成，共 1 条结果
+2025-07-07 00:18:39,716 - INFO - 开始分析视频: It Started: The 'Great Melt-Up' Of 2025 (Dollar Collapsing, Stocks Skyrocketing)
+2025-07-07 00:18:39,716 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:20:07,122 - INFO - 视频分析完成
+2025-07-07 00:20:07,125 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-07 00:20:07,412 - INFO - 成功插入 20 条分析结果
+2025-07-07 00:20:07,412 - INFO - 视频 It Started: The 'Great Melt-Up' Of 2025 (Dollar Collapsing, Stocks Skyrocketing) 分析完成，共 20 条结果
+2025-07-07 00:20:37,457 - INFO - 开始分析视频: How My Assistant Turned $10,000 into MILLIONS
+2025-07-07 00:20:37,457 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:20:49,066 - INFO - 视频分析完成
+2025-07-07 00:20:49,068 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-07 00:20:49,068 - WARNING - 解析结果为空列表
+2025-07-07 00:20:49,068 - WARNING - 视频 How My Assistant Turned $10,000 into MILLIONS 没有有效的分析结果
+2025-07-07 00:20:49,068 - WARNING - 视频 How My Assistant Turned $10,000 into MILLIONS 没有有效的分析结果
+2025-07-07 00:20:49,068 - INFO - 频道 @GrahamStephan 成功分析 3/5 个视频
+2025-07-07 00:20:50,077 - INFO - 处理频道: @bellafinance (11/19)
+2025-07-07 00:20:50,078 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-07-07 00:20:50,078 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-07-07 00:20:51,127 - INFO - 找到 50 个视频
+2025-07-07 00:20:51,127 - INFO - 获取视频: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 00:20:51,127 - INFO - 获取视频: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 00:20:51,127 - INFO - 获取视频: 鲍威尔：麻烦来了，面临欺诈指控？举贤不避亲， 不拘一格荐人才...？ #川普 #特朗普 #Powell
+2025-07-07 00:20:51,128 - INFO - 过滤后取 3 个最新视频
+2025-07-07 00:20:51,148 - INFO - 视频已存储到数据库: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 00:20:51,199 - INFO - 视频已存储到数据库: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 00:20:51,211 - INFO - 视频已存储到数据库: 鲍威尔：麻烦来了，面临欺诈指控？举贤不避亲， 不拘一格荐人才...？ #川普 #特朗普 #Powell
+2025-07-07 00:20:51,211 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-07-07 00:20:51,235 - INFO - 开始分析视频: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 00:20:51,235 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:23:02,628 - INFO - 视频分析完成
+2025-07-07 00:23:02,632 - INFO - 成功解析JSON，提取 17 条记录
+2025-07-07 00:23:02,882 - INFO - 成功插入 17 条分析结果
+2025-07-07 00:23:02,882 - INFO - 视频 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克 分析完成，共 17 条结果
+2025-07-07 00:23:32,928 - INFO - 开始分析视频: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 00:23:32,929 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:25:23,291 - INFO - 视频分析完成
+2025-07-07 00:25:23,296 - INFO - 成功解析JSON，提取 18 条记录
+2025-07-07 00:25:23,562 - INFO - 成功插入 18 条分析结果
+2025-07-07 00:25:23,562 - INFO - 视频 世界级的诡异转折！9月的北京，会不会上演一出三国演义？ 分析完成，共 18 条结果
+2025-07-07 00:25:53,606 - INFO - 开始分析视频: 鲍威尔：麻烦来了，面临欺诈指控？举贤不避亲， 不拘一格荐人才...？ #川普 #特朗普 #Powell
+2025-07-07 00:25:53,606 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:27:48,155 - INFO - 视频分析完成
+2025-07-07 00:27:48,157 - INFO - 成功解析JSON，提取 25 条记录
+2025-07-07 00:27:48,515 - INFO - 成功插入 25 条分析结果
+2025-07-07 00:27:48,515 - INFO - 视频 鲍威尔：麻烦来了，面临欺诈指控？举贤不避亲， 不拘一格荐人才...？ #川普 #特朗普 #Powell 分析完成，共 25 条结果
+2025-07-07 00:28:18,524 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-07-07 00:28:19,531 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-07-07 00:28:19,534 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-07-07 00:28:19,534 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-07-07 00:28:20,353 - INFO - 找到 50 个视频
+2025-07-07 00:28:20,354 - INFO - 获取视频: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 00:28:20,354 - INFO - 获取视频: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 00:28:20,355 - INFO - 过滤后取 2 个最新视频
+2025-07-07 00:28:20,375 - INFO - 视频已存储到数据库: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 00:28:20,384 - INFO - 视频已存储到数据库: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 00:28:20,385 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-07-07 00:28:20,415 - INFO - 开始分析视频: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 00:28:20,416 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:29:35,678 - INFO - 视频分析完成
+2025-07-07 00:29:35,681 - INFO - 成功解析JSON，提取 17 条记录
+2025-07-07 00:29:35,933 - INFO - 成功插入 17 条分析结果
+2025-07-07 00:29:35,933 - INFO - 视频 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？ 分析完成，共 17 条结果
+2025-07-07 00:30:05,976 - INFO - 开始分析视频: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 00:30:05,977 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:33:41,771 - INFO - 视频分析完成
+2025-07-07 00:33:41,774 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-07 00:33:41,887 - INFO - 成功插入 5 条分析结果
+2025-07-07 00:33:41,887 - INFO - 视频 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？ 分析完成，共 5 条结果
+2025-07-07 00:34:11,896 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-07-07 00:34:12,906 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-07-07 00:34:12,909 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-07-07 00:34:12,909 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-07-07 00:34:13,654 - INFO - 找到 50 个视频
+2025-07-07 00:34:13,655 - INFO - 获取视频: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 00:34:13,655 - INFO - 获取视频: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 00:34:13,655 - INFO - 获取视频: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 00:34:13,655 - INFO - 获取视频: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 00:34:13,655 - INFO - 获取视频: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 00:34:13,655 - INFO - 获取视频: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 00:34:13,655 - INFO - 获取视频: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 00:34:13,656 - INFO - 获取视频: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 00:34:13,656 - INFO - 获取视频: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 00:34:13,656 - INFO - 获取视频: Massive News for Stock Market Investors!
+2025-07-07 00:34:13,656 - INFO - 获取视频: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 00:34:13,656 - INFO - 获取视频: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 00:34:13,656 - INFO - 获取视频: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 00:34:13,657 - INFO - 获取视频: This Growth Stock is Soaring to the Moon! | #bestgrowthstocks #news #stockmarket #trading #crypto
+2025-07-07 00:34:13,657 - INFO - 获取视频: Palantir Stock vs. BigBear.ai Stock vs. C3.ai Stock: Who Wins? | #pltr #pltrstock #bbai #bbaistock
+2025-07-07 00:34:13,657 - INFO - 获取视频: Should You Buy This Dividend Stock? | #dividendinvesting #dividendstocks #dividendos #stockmarket
+2025-07-07 00:34:13,657 - INFO - 获取视频: Should Stock Market Investors Buy Lucid Stock? | #lcidstockprediction #lcidstock #lcid #stockmarket
+2025-07-07 00:34:13,657 - INFO - 获取视频: Tesla Stock Investors get MASSIVE NEWS! | #tslastock #teslastock #tslastockanalysis #tsla #tesla #ai
+2025-07-07 00:34:13,657 - INFO - 获取视频: President Donald Trump Announces Great News for Stock Market Investors! | Investing | Stocks
+2025-07-07 00:34:13,657 - INFO - 获取视频: Huge News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Stock News
+2025-07-07 00:34:13,657 - INFO - 获取视频: Massive News for Microsoft Stock Investors! | MSFT Stock Analysis
+2025-07-07 00:34:13,658 - INFO - 过滤后取 21 个最新视频
+2025-07-07 00:34:13,680 - INFO - 视频已存储到数据库: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 00:34:13,688 - INFO - 视频已存储到数据库: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 00:34:13,696 - INFO - 视频已存储到数据库: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 00:34:13,702 - INFO - 视频已存储到数据库: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 00:34:13,708 - INFO - 视频已存储到数据库: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 00:34:13,714 - INFO - 视频已存储到数据库: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 00:34:13,719 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 00:34:13,724 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 00:34:13,728 - INFO - 视频已存储到数据库: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 00:34:13,733 - INFO - 视频已存储到数据库: Massive News for Stock Market Investors!
+2025-07-07 00:34:13,737 - INFO - 视频已存储到数据库: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 00:34:13,741 - INFO - 视频已存储到数据库: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 00:34:13,745 - INFO - 视频已存储到数据库: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 00:34:13,749 - INFO - 视频已存储到数据库: This Growth Stock is Soaring to the Moon! | #bestgrowthstocks #news #stockmarket #trading #crypto
+2025-07-07 00:34:13,753 - INFO - 视频已存储到数据库: Palantir Stock vs. BigBear.ai Stock vs. C3.ai Stock: Who Wins? | #pltr #pltrstock #bbai #bbaistock
+2025-07-07 00:34:13,757 - INFO - 视频已存储到数据库: Should You Buy This Dividend Stock? | #dividendinvesting #dividendstocks #dividendos #stockmarket
+2025-07-07 00:34:13,761 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Lucid Stock? | #lcidstockprediction #lcidstock #lcid #stockmarket
+2025-07-07 00:34:13,765 - INFO - 视频已存储到数据库: Tesla Stock Investors get MASSIVE NEWS! | #tslastock #teslastock #tslastockanalysis #tsla #tesla #ai
+2025-07-07 00:34:13,769 - INFO - 视频已存储到数据库: President Donald Trump Announces Great News for Stock Market Investors! | Investing | Stocks
+2025-07-07 00:34:13,773 - INFO - 视频已存储到数据库: Huge News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Stock News
+2025-07-07 00:34:13,777 - INFO - 视频已存储到数据库: Massive News for Microsoft Stock Investors! | MSFT Stock Analysis
+2025-07-07 00:34:13,777 - INFO - 频道 @parkevtatevosiancfa9544 找到 21 个视频
+2025-07-07 00:34:13,797 - INFO - 开始分析视频: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 00:34:13,797 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:34:47,313 - INFO - 视频分析完成
+2025-07-07 00:34:47,314 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 00:34:47,430 - INFO - 成功插入 2 条分析结果
+2025-07-07 00:34:47,430 - INFO - 视频 Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction 分析完成，共 2 条结果
+2025-07-07 00:35:17,500 - INFO - 开始分析视频: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 00:35:17,500 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:35:40,038 - INFO - 视频分析完成
+2025-07-07 00:35:40,040 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 00:35:40,116 - INFO - 成功插入 2 条分析结果
+2025-07-07 00:35:40,116 - INFO - 视频 Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news 分析完成，共 2 条结果
+2025-07-07 00:36:10,184 - INFO - 开始分析视频: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 00:36:10,184 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:36:28,575 - INFO - 视频分析完成
+2025-07-07 00:36:28,577 - INFO - 成功解析JSON，提取 4 条记录
+2025-07-07 00:36:28,667 - INFO - 成功插入 4 条分析结果
+2025-07-07 00:36:28,667 - INFO - 视频 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing 分析完成，共 4 条结果
+2025-07-07 00:36:58,714 - INFO - 开始分析视频: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 00:36:58,714 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:37:28,684 - INFO - 视频分析完成
+2025-07-07 00:37:28,685 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-07 00:37:28,800 - INFO - 成功插入 5 条分析结果
+2025-07-07 00:37:28,800 - INFO - 视频 Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest 分析完成，共 5 条结果
+2025-07-07 00:37:58,871 - INFO - 开始分析视频: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 00:37:58,871 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:38:24,183 - INFO - 视频分析完成
+2025-07-07 00:38:24,184 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-07 00:38:24,323 - INFO - 成功插入 7 条分析结果
+2025-07-07 00:38:24,324 - INFO - 视频 Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks 分析完成，共 7 条结果
+2025-07-07 00:38:54,391 - INFO - 开始分析视频: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 00:38:54,392 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:39:14,849 - INFO - 视频分析完成
+2025-07-07 00:39:14,851 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-07 00:39:14,977 - INFO - 成功插入 6 条分析结果
+2025-07-07 00:39:14,977 - INFO - 视频 Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai 分析完成，共 6 条结果
+2025-07-07 00:39:45,046 - INFO - 开始分析视频: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 00:39:45,046 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:39:45,283 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)')))
+2025-07-07 00:39:45,284 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)'))), 60.0秒后重试
+2025-07-07 00:40:45,283 - INFO - 开始分析视频: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 00:40:45,284 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:41:05,899 - INFO - 视频分析完成
+2025-07-07 00:41:05,900 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 00:41:05,978 - INFO - 成功插入 2 条分析结果
+2025-07-07 00:41:05,978 - INFO - 视频 Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing 分析完成，共 2 条结果
+2025-07-07 00:41:36,049 - INFO - 开始分析视频: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 00:41:36,049 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:42:59,739 - INFO - 视频分析完成
+2025-07-07 00:42:59,741 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-07 00:43:00,039 - INFO - 成功插入 20 条分析结果
+2025-07-07 00:43:00,039 - INFO - 视频 Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks 分析完成，共 20 条结果
+2025-07-07 00:43:30,110 - INFO - 开始分析视频: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 00:43:30,110 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:44:37,224 - INFO - 视频分析完成
+2025-07-07 00:44:37,226 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-07 00:44:37,366 - INFO - 成功插入 7 条分析结果
+2025-07-07 00:44:37,366 - INFO - 视频 Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News 分析完成，共 7 条结果
+2025-07-07 00:45:07,435 - INFO - 开始分析视频: Massive News for Stock Market Investors!
+2025-07-07 00:45:07,435 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:46:53,203 - INFO - 视频分析完成
+2025-07-07 00:46:53,204 - INFO - 成功解析JSON，提取 12 条记录
+2025-07-07 00:46:53,407 - INFO - 成功插入 12 条分析结果
+2025-07-07 00:46:53,407 - INFO - 视频 Massive News for Stock Market Investors! 分析完成，共 12 条结果
+2025-07-07 00:47:23,448 - INFO - 开始分析视频: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 00:47:23,449 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:48:33,153 - INFO - 视频分析完成
+2025-07-07 00:48:33,154 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-07 00:48:33,321 - INFO - 成功插入 8 条分析结果
+2025-07-07 00:48:33,321 - INFO - 视频 Huge News for Rivian Stock Investors! | RIVN Stock Analysis 分析完成，共 8 条结果
+2025-07-07 00:49:03,365 - INFO - 开始分析视频: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 00:49:03,365 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:50:00,805 - INFO - 视频分析完成
+2025-07-07 00:50:00,805 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-07 00:50:00,932 - INFO - 成功插入 7 条分析结果
+2025-07-07 00:50:00,932 - INFO - 视频 What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks 分析完成，共 7 条结果
+2025-07-07 00:50:31,000 - INFO - 开始分析视频: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 00:50:31,000 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:51:49,966 - INFO - 视频分析完成
+2025-07-07 00:51:49,969 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-07 00:51:50,109 - INFO - 成功插入 7 条分析结果
+2025-07-07 00:51:50,109 - INFO - 视频 Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis 分析完成，共 7 条结果
+2025-07-07 00:52:20,178 - INFO - 开始分析视频: This Growth Stock is Soaring to the Moon! | #bestgrowthstocks #news #stockmarket #trading #crypto
+2025-07-07 00:52:20,178 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:53:24,375 - INFO - 视频分析完成
+2025-07-07 00:53:24,377 - INFO - 成功解析JSON，提取 4 条记录
+2025-07-07 00:53:24,480 - INFO - 成功插入 4 条分析结果
+2025-07-07 00:53:24,480 - INFO - 视频 This Growth Stock is Soaring to the Moon! | #bestgrowthstocks #news #stockmarket #trading #crypto 分析完成，共 4 条结果
+2025-07-07 00:53:54,551 - INFO - 开始分析视频: Palantir Stock vs. BigBear.ai Stock vs. C3.ai Stock: Who Wins? | #pltr #pltrstock #bbai #bbaistock
+2025-07-07 00:53:54,551 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:54:27,351 - INFO - 视频分析完成
+2025-07-07 00:54:27,353 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-07 00:54:27,492 - INFO - 成功插入 7 条分析结果
+2025-07-07 00:54:27,492 - INFO - 视频 Palantir Stock vs. BigBear.ai Stock vs. C3.ai Stock: Who Wins? | #pltr #pltrstock #bbai #bbaistock 分析完成，共 7 条结果
+2025-07-07 00:54:57,561 - INFO - 开始分析视频: Should You Buy This Dividend Stock? | #dividendinvesting #dividendstocks #dividendos #stockmarket
+2025-07-07 00:54:57,562 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:55:34,217 - INFO - 视频分析完成
+2025-07-07 00:55:34,218 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-07 00:55:34,335 - INFO - 成功插入 5 条分析结果
+2025-07-07 00:55:34,335 - INFO - 视频 Should You Buy This Dividend Stock? | #dividendinvesting #dividendstocks #dividendos #stockmarket 分析完成，共 5 条结果
+2025-07-07 00:56:04,403 - INFO - 开始分析视频: Should Stock Market Investors Buy Lucid Stock? | #lcidstockprediction #lcidstock #lcid #stockmarket
+2025-07-07 00:56:04,403 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:56:40,675 - INFO - 视频分析完成
+2025-07-07 00:56:40,676 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-07 00:56:40,817 - INFO - 成功插入 8 条分析结果
+2025-07-07 00:56:40,817 - INFO - 视频 Should Stock Market Investors Buy Lucid Stock? | #lcidstockprediction #lcidstock #lcid #stockmarket 分析完成，共 8 条结果
+2025-07-07 00:57:10,885 - INFO - 开始分析视频: Tesla Stock Investors get MASSIVE NEWS! | #tslastock #teslastock #tslastockanalysis #tsla #tesla #ai
+2025-07-07 00:57:10,885 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 00:57:56,396 - INFO - 视频分析完成
+2025-07-07 00:57:56,397 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-07 00:57:56,513 - INFO - 成功插入 5 条分析结果
+2025-07-07 00:57:56,514 - INFO - 视频 Tesla Stock Investors get MASSIVE NEWS! | #tslastock #teslastock #tslastockanalysis #tsla #tesla #ai 分析完成，共 5 条结果
+2025-07-07 00:58:26,583 - INFO - 开始分析视频: President Donald Trump Announces Great News for Stock Market Investors! | Investing | Stocks
+2025-07-07 00:58:26,583 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:00:13,971 - INFO - 视频分析完成
+2025-07-07 01:00:13,974 - INFO - 成功解析JSON，提取 12 条记录
+2025-07-07 01:00:14,177 - INFO - 成功插入 12 条分析结果
+2025-07-07 01:00:14,177 - INFO - 视频 President Donald Trump Announces Great News for Stock Market Investors! | Investing | Stocks 分析完成，共 12 条结果
+2025-07-07 01:00:44,246 - INFO - 开始分析视频: Huge News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Stock News
+2025-07-07 01:00:44,247 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:02:10,604 - INFO - 视频分析完成
+2025-07-07 01:02:10,607 - INFO - 成功解析JSON，提取 14 条记录
+2025-07-07 01:02:10,833 - INFO - 成功插入 14 条分析结果
+2025-07-07 01:02:10,834 - INFO - 视频 Huge News for Tesla Stock Investors! | TSLA Stock Analysis | Tesla Stock News 分析完成，共 14 条结果
+2025-07-07 01:02:40,905 - INFO - 开始分析视频: Massive News for Microsoft Stock Investors! | MSFT Stock Analysis
+2025-07-07 01:02:40,905 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:03:21,156 - INFO - 视频分析完成
+2025-07-07 01:03:21,158 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=Xmeg-pDjgKo",
+        "blogger_name": "@parkevtatevosiancfa9544",
+        "video_date": "2025-07-03 13:46:47",
+        "news_event": "微软宣布
+2025-07-07 01:03:21,158 - WARNING - 视频 Massive News for Microsoft Stock Investors! | MSFT Stock Analysis JSON解析失败，第 1 次尝试，准备重新分析
+2025-07-07 01:03:21,158 - INFO - 开始分析视频: Massive News for Microsoft Stock Investors! | MSFT Stock Analysis
+2025-07-07 01:03:21,158 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:03:53,645 - INFO - 视频分析完成
+2025-07-07 01:03:53,646 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-07 01:03:53,797 - INFO - 成功插入 8 条分析结果
+2025-07-07 01:03:53,798 - INFO - 视频 Massive News for Microsoft Stock Investors! | MSFT Stock Analysis 分析完成，共 8 条结果
+2025-07-07 01:04:23,807 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 21/21 个视频
+2025-07-07 01:04:24,809 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-07-07 01:04:24,810 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-07-07 01:04:24,811 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-07 01:04:27,145 - INFO - 找到 50 个视频
+2025-07-07 01:04:27,146 - INFO - 获取视频: From Oversold to Opportunity: Small Caps on the Move
+2025-07-07 01:04:27,146 - INFO - 过滤后取 1 个最新视频
+2025-07-07 01:04:27,177 - INFO - 视频已存储到数据库: From Oversold to Opportunity: Small Caps on the Move
+2025-07-07 01:04:27,177 - INFO - 频道 @StockChartsTV 找到 1 个视频
+2025-07-07 01:04:27,199 - INFO - 开始分析视频: From Oversold to Opportunity: Small Caps on the Move
+2025-07-07 01:04:27,199 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:07:41,245 - INFO - 视频分析完成
+2025-07-07 01:07:41,249 - INFO - 成功解析JSON，提取 50 条记录
+2025-07-07 01:07:41,938 - INFO - 成功插入 50 条分析结果
+2025-07-07 01:07:41,938 - INFO - 视频 From Oversold to Opportunity: Small Caps on the Move 分析完成，共 50 条结果
+2025-07-07 01:08:11,947 - INFO - 频道 @StockChartsTV 成功分析 1/1 个视频
+2025-07-07 01:08:12,957 - INFO - 处理频道: @claytrader (15/19)
+2025-07-07 01:08:12,961 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-07-07 01:08:12,961 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-07 01:08:13,818 - INFO - 找到 50 个视频
+2025-07-07 01:08:13,819 - INFO - 过滤后取 0 个最新视频
+2025-07-07 01:08:13,819 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-07-07 01:08:14,821 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-07-07 01:08:14,824 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-07-07 01:08:14,824 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-07 01:08:15,971 - INFO - 找到 50 个视频
+2025-07-07 01:08:15,971 - INFO - 获取视频: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 01:08:15,971 - INFO - 获取视频: Nasdaq, S&P 500 Strengthen After Jobs Data: ServiceNow, URBN, LPLA In Focus | Stock Market Today
+2025-07-07 01:08:15,972 - INFO - 过滤后取 2 个最新视频
+2025-07-07 01:08:16,001 - INFO - 视频已存储到数据库: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 01:08:16,008 - INFO - 视频已存储到数据库: Nasdaq, S&P 500 Strengthen After Jobs Data: ServiceNow, URBN, LPLA In Focus | Stock Market Today
+2025-07-07 01:08:16,008 - INFO - 频道 @investorsbusinessdaily 找到 2 个视频
+2025-07-07 01:08:16,035 - INFO - 开始分析视频: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 01:08:16,035 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:09:31,969 - INFO - 视频分析完成
+2025-07-07 01:09:31,972 - INFO - 成功解析JSON，提取 12 条记录
+2025-07-07 01:09:32,165 - INFO - 成功插入 12 条分析结果
+2025-07-07 01:09:32,166 - INFO - 视频 Here’s What The IPO Wave Predicts For 2025 | IBD 分析完成，共 12 条结果
+2025-07-07 01:10:02,224 - INFO - 开始分析视频: Nasdaq, S&P 500 Strengthen After Jobs Data: ServiceNow, URBN, LPLA In Focus | Stock Market Today
+2025-07-07 01:10:02,225 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:12:05,823 - INFO - 视频分析完成
+2025-07-07 01:12:05,826 - INFO - 成功解析JSON，提取 17 条记录
+2025-07-07 01:12:06,076 - INFO - 成功插入 17 条分析结果
+2025-07-07 01:12:06,076 - INFO - 视频 Nasdaq, S&P 500 Strengthen After Jobs Data: ServiceNow, URBN, LPLA In Focus | Stock Market Today 分析完成，共 17 条结果
+2025-07-07 01:12:36,085 - INFO - 频道 @investorsbusinessdaily 成功分析 2/2 个视频
+2025-07-07 01:12:37,091 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-07-07 01:12:37,093 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-07-07 01:12:37,093 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-07 01:12:38,117 - INFO - 找到 50 个视频
+2025-07-07 01:12:38,117 - INFO - 获取视频: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 01:12:38,117 - INFO - 获取视频: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 01:12:38,117 - INFO - 获取视频: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 01:12:38,118 - INFO - 获取视频: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 01:12:38,118 - INFO - 获取视频: Stock to Buy in 2025 🚀 Next Big Underdog Stock to PUMP
+2025-07-07 01:12:38,118 - INFO - 获取视频: 📉 Bearish Divergence… But Bitcoin Holds Strong! 💪
+2025-07-07 01:12:38,119 - INFO - 过滤后取 6 个最新视频
+2025-07-07 01:12:38,135 - INFO - 视频已存储到数据库: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 01:12:38,143 - INFO - 视频已存储到数据库: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 01:12:38,151 - INFO - 视频已存储到数据库: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 01:12:38,157 - INFO - 视频已存储到数据库: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 01:12:38,163 - INFO - 视频已存储到数据库: Stock to Buy in 2025 🚀 Next Big Underdog Stock to PUMP
+2025-07-07 01:12:38,169 - INFO - 视频已存储到数据库: 📉 Bearish Divergence… But Bitcoin Holds Strong! 💪
+2025-07-07 01:12:38,169 - INFO - 频道 @StockswithJosh 找到 6 个视频
+2025-07-07 01:12:38,187 - INFO - 开始分析视频: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 01:12:38,187 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:12:53,194 - INFO - 视频分析完成
+2025-07-07 01:12:53,195 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 01:12:53,243 - INFO - 成功插入 2 条分析结果
+2025-07-07 01:12:53,243 - INFO - 视频 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉 分析完成，共 2 条结果
+2025-07-07 01:13:23,301 - INFO - 开始分析视频: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 01:13:23,302 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:13:45,146 - INFO - 视频分析完成
+2025-07-07 01:13:45,147 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 01:13:45,206 - INFO - 成功插入 2 条分析结果
+2025-07-07 01:13:45,206 - INFO - 视频 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥 分析完成，共 2 条结果
+2025-07-07 01:14:15,262 - INFO - 开始分析视频: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 01:14:15,263 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:14:31,617 - INFO - 视频分析完成
+2025-07-07 01:14:31,617 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-07 01:14:31,654 - INFO - 成功插入 1 条分析结果
+2025-07-07 01:14:31,654 - INFO - 视频 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀 分析完成，共 1 条结果
+2025-07-07 01:15:01,690 - INFO - 开始分析视频: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 01:15:01,690 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:15:29,046 - INFO - 视频分析完成
+2025-07-07 01:15:29,048 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 01:15:29,116 - INFO - 成功插入 2 条分析结果
+2025-07-07 01:15:29,116 - INFO - 视频 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️ 分析完成，共 2 条结果
+2025-07-07 01:15:59,174 - INFO - 开始分析视频: Stock to Buy in 2025 🚀 Next Big Underdog Stock to PUMP
+2025-07-07 01:15:59,174 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:17:50,192 - INFO - 视频分析完成
+2025-07-07 01:17:50,195 - INFO - 成功解析JSON，提取 14 条记录
+2025-07-07 01:17:50,411 - INFO - 成功插入 14 条分析结果
+2025-07-07 01:17:50,411 - INFO - 视频 Stock to Buy in 2025 🚀 Next Big Underdog Stock to PUMP 分析完成，共 14 条结果
+2025-07-07 01:18:20,473 - INFO - 开始分析视频: 📉 Bearish Divergence… But Bitcoin Holds Strong! 💪
+2025-07-07 01:18:20,473 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:18:46,699 - INFO - 视频分析完成
+2025-07-07 01:18:46,700 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-07 01:18:46,806 - INFO - 成功插入 5 条分析结果
+2025-07-07 01:18:46,806 - INFO - 视频 📉 Bearish Divergence… But Bitcoin Holds Strong! 💪 分析完成，共 5 条结果
+2025-07-07 01:19:16,815 - INFO - 频道 @StockswithJosh 成功分析 6/6 个视频
+2025-07-07 01:19:17,826 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-07-07 01:19:17,828 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-07-07 01:19:17,828 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-07 01:19:18,604 - INFO - 找到 50 个视频
+2025-07-07 01:19:18,605 - INFO - 获取视频: Time to DUMP SCHD?
+2025-07-07 01:19:18,606 - INFO - 过滤后取 1 个最新视频
+2025-07-07 01:19:18,628 - INFO - 视频已存储到数据库: Time to DUMP SCHD?
+2025-07-07 01:19:18,628 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-07-07 01:19:18,659 - INFO - 开始分析视频: Time to DUMP SCHD?
+2025-07-07 01:19:18,659 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 01:20:20,698 - INFO - 视频分析完成
+2025-07-07 01:20:20,702 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-07 01:20:20,822 - INFO - 成功插入 6 条分析结果
+2025-07-07 01:20:20,822 - INFO - 视频 Time to DUMP SCHD? 分析完成，共 6 条结果
+2025-07-07 01:20:50,823 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-07-07 01:20:51,827 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-07-07 01:20:51,829 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-07-07 01:20:51,829 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-07 01:20:52,281 - INFO - 找到 50 个视频
+2025-07-07 01:20:52,282 - INFO - 过滤后取 0 个最新视频
+2025-07-07 01:20:52,282 - WARNING - 频道 @AverageJoeInvestor 没有找到符合条件的视频
+2025-07-07 01:20:53,288 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-07-07 01:20:53,289 - INFO - YouTube视频分析完成
+2025-07-07 01:20:53,289 - INFO - 跳过主分析和结果报告生成
+2025-07-07 01:20:53,289 - INFO - 每日自动分析流程完成！
+2025-07-07 14:54:29,869 - INFO - 开始每日自动分析流程
+2025-07-07 14:54:29,870 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-07 14:54:29,873 - INFO - 数据库表初始化完成
+2025-07-07 14:54:29,874 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-07 14:54:29,876 - INFO - YouTube服务初始化成功
+2025-07-07 14:54:29,876 - INFO - Gemini客户端初始化成功
+2025-07-07 14:54:29,876 - INFO - YouTube Pipeline 初始化成功
+2025-07-07 14:54:29,946 - INFO - 开始分析时间范围: 2025-07-03 00:00:00 到 2025-07-07 23:59:59
+2025-07-07 14:54:29,946 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-07 14:54:29,947 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-07 14:54:29,947 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-07 14:54:30,821 - INFO - 找到 50 个视频
+2025-07-07 14:54:30,822 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:54:30,822 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-07 14:54:31,824 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-07 14:54:31,826 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-07 14:54:31,826 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-07 14:54:32,343 - INFO - 找到 50 个视频
+2025-07-07 14:54:32,343 - INFO - 获取视频: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 14:54:32,344 - INFO - 过滤后取 1 个最新视频
+2025-07-07 14:54:32,402 - INFO - 视频已存储到数据库: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 14:54:32,402 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-07-07 14:54:32,467 - INFO - 开始分析视频: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 14:54:32,468 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 14:56:07,648 - INFO - 视频分析完成
+2025-07-07 14:56:07,651 - INFO - 成功解析JSON，提取 13 条记录
+2025-07-07 14:56:07,927 - INFO - 成功插入 13 条分析结果
+2025-07-07 14:56:07,927 - INFO - 视频 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】 分析完成，共 13 条结果
+2025-07-07 14:56:37,932 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-07-07 14:56:38,940 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-07 14:56:38,942 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-07 14:56:38,942 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-07 14:56:39,404 - INFO - 找到 50 个视频
+2025-07-07 14:56:39,405 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:56:39,405 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-07-07 14:56:40,405 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-07 14:56:40,406 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-07 14:56:40,407 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-07 14:56:40,952 - INFO - 找到 50 个视频
+2025-07-07 14:56:40,953 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:56:40,953 - WARNING - 频道 @RhinoFinance 没有找到符合条件的视频
+2025-07-07 14:56:41,958 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-07 14:56:41,963 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-07 14:56:41,964 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-07 14:56:42,781 - INFO - 找到 50 个视频
+2025-07-07 14:56:42,782 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:56:42,782 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-07-07 14:56:43,786 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-07 14:56:43,787 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-07 14:56:43,788 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-07 14:56:44,211 - INFO - 找到 50 个视频
+2025-07-07 14:56:44,213 - INFO - 获取视频: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 14:56:44,213 - INFO - 过滤后取 1 个最新视频
+2025-07-07 14:56:44,259 - INFO - 视频已存储到数据库: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 14:56:44,259 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-07-07 14:56:44,281 - INFO - 开始分析视频: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 14:56:44,282 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 14:57:30,781 - INFO - 视频分析完成
+2025-07-07 14:57:30,784 - INFO - 成功解析JSON，提取 14 条记录
+2025-07-07 14:57:31,005 - INFO - 成功插入 14 条分析结果
+2025-07-07 14:57:31,006 - INFO - 视频 下周美股大事件合集 2025.7.7 #美股 分析完成，共 14 条结果
+2025-07-07 14:58:01,006 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-07-07 14:58:02,009 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-07 14:58:02,014 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-07 14:58:02,015 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-07 14:58:02,448 - INFO - 找到 50 个视频
+2025-07-07 14:58:02,448 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:58:02,449 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-07-07 14:58:03,454 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-07 14:58:03,455 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-07 14:58:03,456 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-07 14:58:03,824 - INFO - 找到 50 个视频
+2025-07-07 14:58:03,826 - INFO - 获取视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 14:58:03,827 - INFO - 过滤后取 1 个最新视频
+2025-07-07 14:58:03,863 - INFO - 视频已存储到数据库: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 14:58:03,863 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-07-07 14:58:03,885 - INFO - 开始分析视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 14:58:03,886 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 14:58:11,970 - WARNING - Gemini返回空响应
+2025-07-07 14:58:11,971 - WARNING - 视频 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集） 没有有效的分析结果
+2025-07-07 14:58:11,971 - INFO - 频道 @MeiTouJun 成功分析 0/1 个视频
+2025-07-07 14:58:12,973 - INFO - 处理频道: @MeiTouNews (8/19)
+2025-07-07 14:58:12,976 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-07-07 14:58:12,977 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-07-07 14:58:13,452 - INFO - 找到 50 个视频
+2025-07-07 14:58:13,453 - INFO - 过滤后取 0 个最新视频
+2025-07-07 14:58:13,454 - WARNING - 频道 @MeiTouNews 没有找到符合条件的视频
+2025-07-07 14:58:14,458 - INFO - 处理频道: @GrahamStephan (9/19)
+2025-07-07 14:58:14,459 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-07-07 14:58:14,459 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-07-07 14:58:14,847 - INFO - 找到 50 个视频
+2025-07-07 14:58:14,848 - INFO - 获取视频: Dhar Mann Turned $100K into $2.5M
+2025-07-07 14:58:14,848 - INFO - 获取视频: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 14:58:14,848 - INFO - 获取视频: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 14:58:14,848 - INFO - 获取视频: Why MrBeast's Brother FAILED
+2025-07-07 14:58:14,849 - INFO - 过滤后取 4 个最新视频
+2025-07-07 14:58:14,882 - INFO - 视频已存储到数据库: Dhar Mann Turned $100K into $2.5M
+2025-07-07 14:58:14,886 - INFO - 视频 https://www.youtube.com/watch?v=rH5hZoJHRrc 已存在，跳过视频信息存储
+2025-07-07 14:58:14,886 - INFO - 视频已存储到数据库: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 14:58:14,890 - INFO - 视频 https://www.youtube.com/watch?v=KQLQF0pylHY 已存在，跳过视频信息存储
+2025-07-07 14:58:14,891 - INFO - 视频已存储到数据库: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 14:58:14,895 - INFO - 视频 https://www.youtube.com/watch?v=kE-lLdDm1zM 已存在，跳过视频信息存储
+2025-07-07 14:58:14,895 - INFO - 视频已存储到数据库: Why MrBeast's Brother FAILED
+2025-07-07 14:58:14,895 - INFO - 频道 @GrahamStephan 找到 4 个视频
+2025-07-07 14:58:14,917 - INFO - 开始分析视频: Dhar Mann Turned $100K into $2.5M
+2025-07-07 14:58:14,917 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 14:58:35,528 - INFO - 视频分析完成
+2025-07-07 14:58:35,530 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-07 14:58:35,562 - INFO - 成功插入 1 条分析结果
+2025-07-07 14:58:35,562 - INFO - 视频 Dhar Mann Turned $100K into $2.5M 分析完成，共 1 条结果
+2025-07-07 14:59:05,600 - INFO - 开始分析视频: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 14:59:05,600 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 14:59:16,584 - INFO - 视频分析完成
+2025-07-07 14:59:16,585 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-07 14:59:16,619 - INFO - 成功插入 1 条分析结果
+2025-07-07 14:59:16,619 - INFO - 视频 Vanessa Hudgens $7 MILLION Dream Home 分析完成，共 1 条结果
+2025-07-07 14:59:46,658 - INFO - 视频 BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside! 已分析过，跳过
+2025-07-07 14:59:46,676 - INFO - 视频 Why MrBeast's Brother FAILED 已分析过，跳过
+2025-07-07 14:59:46,676 - INFO - 频道 @GrahamStephan 成功分析 4/4 个视频
+2025-07-07 14:59:47,681 - INFO - 处理频道: @bellafinance (10/19)
+2025-07-07 14:59:47,682 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-07-07 14:59:47,682 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-07-07 14:59:48,207 - INFO - 找到 50 个视频
+2025-07-07 14:59:48,207 - INFO - 获取视频: 下周美股展望...！一周大事提前看...
+2025-07-07 14:59:48,207 - INFO - 获取视频: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 14:59:48,207 - INFO - 获取视频: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 14:59:48,207 - INFO - 过滤后取 3 个最新视频
+2025-07-07 14:59:48,218 - INFO - 视频已存储到数据库: 下周美股展望...！一周大事提前看...
+2025-07-07 14:59:48,244 - INFO - 视频 https://www.youtube.com/watch?v=WepXOANSTqo 已存在，跳过视频信息存储
+2025-07-07 14:59:48,253 - INFO - 视频已存储到数据库: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 14:59:48,284 - INFO - 视频 https://www.youtube.com/watch?v=TJ-knbmKuAw 已存在，跳过视频信息存储
+2025-07-07 14:59:48,284 - INFO - 视频已存储到数据库: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 14:59:48,284 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-07-07 14:59:48,311 - INFO - 开始分析视频: 下周美股展望...！一周大事提前看...
+2025-07-07 14:59:48,312 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 15:01:35,832 - INFO - 视频分析完成
+2025-07-07 15:01:35,835 - INFO - 成功解析JSON，提取 17 条记录
+2025-07-07 15:01:36,108 - INFO - 成功插入 17 条分析结果
+2025-07-07 15:01:36,108 - INFO - 视频 下周美股展望...！一周大事提前看... 分析完成，共 17 条结果
+2025-07-07 15:02:06,153 - INFO - 视频 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克 已分析过，跳过
+2025-07-07 15:02:06,176 - INFO - 视频 世界级的诡异转折！9月的北京，会不会上演一出三国演义？ 已分析过，跳过
+2025-07-07 15:02:06,176 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-07-07 15:02:07,177 - INFO - 处理频道: @nick_valueinvesting (11/19)
+2025-07-07 15:02:07,177 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-07-07 15:02:07,177 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-07-07 15:02:07,660 - INFO - 找到 50 个视频
+2025-07-07 15:02:07,662 - INFO - 获取视频: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 15:02:07,663 - INFO - 获取视频: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 15:02:07,663 - INFO - 过滤后取 2 个最新视频
+2025-07-07 15:02:07,694 - INFO - 视频 https://www.youtube.com/watch?v=HVbzOE9KqMo 已存在，跳过视频信息存储
+2025-07-07 15:02:07,694 - INFO - 视频已存储到数据库: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 15:02:07,698 - INFO - 视频 https://www.youtube.com/watch?v=AQ4NPE3mHTI 已存在，跳过视频信息存储
+2025-07-07 15:02:07,698 - INFO - 视频已存储到数据库: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 15:02:07,698 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-07-07 15:02:07,714 - INFO - 视频 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？ 已分析过，跳过
+2025-07-07 15:02:07,732 - INFO - 视频 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？ 已分析过，跳过
+2025-07-07 15:02:07,732 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-07-07 15:02:08,737 - INFO - 处理频道: @parkevtatevosiancfa9544 (12/19)
+2025-07-07 15:02:08,739 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-07-07 15:02:08,740 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-07-07 15:02:09,812 - INFO - 找到 50 个视频
+2025-07-07 15:02:09,813 - INFO - 获取视频: Microsoft Stock Quick Take | MSFT Stock Analysis
+2025-07-07 15:02:09,813 - INFO - 获取视频: Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi
+2025-07-07 15:02:09,813 - INFO - 获取视频: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 15:02:09,813 - INFO - 获取视频: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 15:02:09,813 - INFO - 获取视频: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 15:02:09,813 - INFO - 获取视频: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 15:02:09,813 - INFO - 获取视频: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 15:02:09,813 - INFO - 获取视频: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 15:02:09,814 - INFO - 获取视频: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 15:02:09,814 - INFO - 获取视频: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 15:02:09,814 - INFO - 获取视频: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 15:02:09,814 - INFO - 获取视频: Massive News for Stock Market Investors!
+2025-07-07 15:02:09,814 - INFO - 获取视频: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 15:02:09,814 - INFO - 获取视频: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 15:02:09,814 - INFO - 获取视频: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 15:02:09,815 - INFO - 过滤后取 15 个最新视频
+2025-07-07 15:02:09,822 - INFO - 视频已存储到数据库: Microsoft Stock Quick Take | MSFT Stock Analysis
+2025-07-07 15:02:09,828 - INFO - 视频已存储到数据库: Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi
+2025-07-07 15:02:09,832 - INFO - 视频 https://www.youtube.com/watch?v=oxurXy9N2gk 已存在，跳过视频信息存储
+2025-07-07 15:02:09,832 - INFO - 视频已存储到数据库: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 15:02:09,835 - INFO - 视频 https://www.youtube.com/watch?v=_bxvSWP0Di4 已存在，跳过视频信息存储
+2025-07-07 15:02:09,836 - INFO - 视频已存储到数据库: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 15:02:09,839 - INFO - 视频 https://www.youtube.com/watch?v=lWDLWZiHqiM 已存在，跳过视频信息存储
+2025-07-07 15:02:09,839 - INFO - 视频已存储到数据库: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 15:02:09,842 - INFO - 视频 https://www.youtube.com/watch?v=k5DY5UJf0wc 已存在，跳过视频信息存储
+2025-07-07 15:02:09,842 - INFO - 视频已存储到数据库: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 15:02:09,846 - INFO - 视频 https://www.youtube.com/watch?v=wbmuGaMarp8 已存在，跳过视频信息存储
+2025-07-07 15:02:09,847 - INFO - 视频已存储到数据库: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 15:02:09,851 - INFO - 视频 https://www.youtube.com/watch?v=8BC2yJvHIsA 已存在，跳过视频信息存储
+2025-07-07 15:02:09,851 - INFO - 视频已存储到数据库: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 15:02:09,854 - INFO - 视频 https://www.youtube.com/watch?v=PwPW-DuJJkk 已存在，跳过视频信息存储
+2025-07-07 15:02:09,854 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 15:02:09,858 - INFO - 视频 https://www.youtube.com/watch?v=ubFr-S_mBzI 已存在，跳过视频信息存储
+2025-07-07 15:02:09,858 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 15:02:09,861 - INFO - 视频 https://www.youtube.com/watch?v=C8k6AUcHIFs 已存在，跳过视频信息存储
+2025-07-07 15:02:09,862 - INFO - 视频已存储到数据库: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 15:02:09,865 - INFO - 视频 https://www.youtube.com/watch?v=LYZaFdg38uw 已存在，跳过视频信息存储
+2025-07-07 15:02:09,865 - INFO - 视频已存储到数据库: Massive News for Stock Market Investors!
+2025-07-07 15:02:09,869 - INFO - 视频 https://www.youtube.com/watch?v=MI2KslRMa3c 已存在，跳过视频信息存储
+2025-07-07 15:02:09,869 - INFO - 视频已存储到数据库: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 15:02:09,872 - INFO - 视频 https://www.youtube.com/watch?v=r9i1SR8Adtk 已存在，跳过视频信息存储
+2025-07-07 15:02:09,873 - INFO - 视频已存储到数据库: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 15:02:09,876 - INFO - 视频 https://www.youtube.com/watch?v=gy_Bm_QfnWE 已存在，跳过视频信息存储
+2025-07-07 15:02:09,876 - INFO - 视频已存储到数据库: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 15:02:09,876 - INFO - 频道 @parkevtatevosiancfa9544 找到 15 个视频
+2025-07-07 15:02:09,891 - INFO - 开始分析视频: Microsoft Stock Quick Take | MSFT Stock Analysis
+2025-07-07 15:02:09,892 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 15:02:29,020 - INFO - 视频分析完成
+2025-07-07 15:02:29,021 - INFO - 成功解析JSON，提取 3 条记录
+2025-07-07 15:02:29,081 - INFO - 成功插入 3 条分析结果
+2025-07-07 15:02:29,082 - INFO - 视频 Microsoft Stock Quick Take | MSFT Stock Analysis 分析完成，共 3 条结果
+2025-07-07 15:02:59,125 - INFO - 开始分析视频: Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi
+2025-07-07 15:02:59,126 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 15:03:22,492 - INFO - 视频分析完成
+2025-07-07 15:03:22,494 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-07 15:03:22,542 - INFO - 成功插入 2 条分析结果
+2025-07-07 15:03:22,543 - INFO - 视频 Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi 分析完成，共 2 条结果
+2025-07-07 15:03:52,584 - INFO - 视频 Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction 已分析过，跳过
+2025-07-07 15:03:52,600 - INFO - 视频 Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news 已分析过，跳过
+2025-07-07 15:03:52,615 - INFO - 视频 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing 已分析过，跳过
+2025-07-07 15:03:52,630 - INFO - 视频 Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest 已分析过，跳过
+2025-07-07 15:03:52,644 - INFO - 视频 Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks 已分析过，跳过
+2025-07-07 15:03:52,658 - INFO - 视频 Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai 已分析过，跳过
+2025-07-07 15:03:52,671 - INFO - 视频 Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing 已分析过，跳过
+2025-07-07 15:03:52,684 - INFO - 视频 Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks 已分析过，跳过
+2025-07-07 15:03:52,696 - INFO - 视频 Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News 已分析过，跳过
+2025-07-07 15:03:52,710 - INFO - 视频 Massive News for Stock Market Investors! 已分析过，跳过
+2025-07-07 15:03:52,722 - INFO - 视频 Huge News for Rivian Stock Investors! | RIVN Stock Analysis 已分析过，跳过
+2025-07-07 15:03:52,735 - INFO - 视频 What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks 已分析过，跳过
+2025-07-07 15:03:52,748 - INFO - 视频 Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis 已分析过，跳过
+2025-07-07 15:03:52,748 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 15/15 个视频
+2025-07-07 15:03:53,758 - INFO - 处理频道: @StockChartsTV (13/19)
+2025-07-07 15:03:53,760 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-07-07 15:03:53,760 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-07 15:03:54,937 - INFO - 找到 50 个视频
+2025-07-07 15:03:54,938 - INFO - 过滤后取 0 个最新视频
+2025-07-07 15:03:54,938 - WARNING - 频道 @StockChartsTV 没有找到符合条件的视频
+2025-07-07 15:03:55,949 - INFO - 处理频道: @claytrader (14/19)
+2025-07-07 15:03:55,950 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-07-07 15:03:55,950 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-07 15:03:56,758 - INFO - 找到 50 个视频
+2025-07-07 15:03:56,759 - INFO - 过滤后取 0 个最新视频
+2025-07-07 15:03:56,759 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-07-07 15:03:57,768 - INFO - 处理频道: @investorsbusinessdaily (15/19)
+2025-07-07 15:03:57,770 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-07-07 15:03:57,770 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-07 15:03:58,692 - INFO - 找到 50 个视频
+2025-07-07 15:03:58,692 - INFO - 获取视频: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 15:03:58,692 - INFO - 过滤后取 1 个最新视频
+2025-07-07 15:03:58,706 - INFO - 视频 https://www.youtube.com/watch?v=6JhWtme3CHI 已存在，跳过视频信息存储
+2025-07-07 15:03:58,706 - INFO - 视频已存储到数据库: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 15:03:58,706 - INFO - 频道 @investorsbusinessdaily 找到 1 个视频
+2025-07-07 15:03:58,728 - INFO - 视频 Here’s What The IPO Wave Predicts For 2025 | IBD 已分析过，跳过
+2025-07-07 15:03:58,728 - INFO - 频道 @investorsbusinessdaily 成功分析 1/1 个视频
+2025-07-07 15:03:59,731 - INFO - 处理频道: @StockswithJosh (16/19)
+2025-07-07 15:03:59,732 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-07-07 15:03:59,732 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-07 15:04:00,537 - INFO - 找到 50 个视频
+2025-07-07 15:04:00,537 - INFO - 获取视频: 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣
+2025-07-07 15:04:00,537 - INFO - 获取视频: 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥
+2025-07-07 15:04:00,538 - INFO - 获取视频: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 15:04:00,538 - INFO - 获取视频: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 15:04:00,538 - INFO - 获取视频: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 15:04:00,538 - INFO - 获取视频: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 15:04:00,538 - INFO - 过滤后取 6 个最新视频
+2025-07-07 15:04:00,547 - INFO - 视频已存储到数据库: 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣
+2025-07-07 15:04:00,552 - INFO - 视频已存储到数据库: 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥
+2025-07-07 15:04:00,557 - INFO - 视频 https://www.youtube.com/watch?v=Xh_obOrNbdk 已存在，跳过视频信息存储
+2025-07-07 15:04:00,557 - INFO - 视频已存储到数据库: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 15:04:00,561 - INFO - 视频 https://www.youtube.com/watch?v=tIFozNAvig0 已存在，跳过视频信息存储
+2025-07-07 15:04:00,561 - INFO - 视频已存储到数据库: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 15:04:00,564 - INFO - 视频 https://www.youtube.com/watch?v=vhSMg4kl4gk 已存在，跳过视频信息存储
+2025-07-07 15:04:00,564 - INFO - 视频已存储到数据库: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 15:04:00,568 - INFO - 视频 https://www.youtube.com/watch?v=q5jt7TU6hRE 已存在，跳过视频信息存储
+2025-07-07 15:04:00,569 - INFO - 视频已存储到数据库: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 15:04:00,569 - INFO - 频道 @StockswithJosh 找到 6 个视频
+2025-07-07 15:04:00,586 - INFO - 开始分析视频: 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣
+2025-07-07 15:04:00,586 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 15:04:12,587 - INFO - 视频分析完成
+2025-07-07 15:04:12,589 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-07 15:04:12,623 - INFO - 成功插入 1 条分析结果
+2025-07-07 15:04:12,624 - INFO - 视频 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣 分析完成，共 1 条结果
+2025-07-07 15:04:42,666 - INFO - 开始分析视频: 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥
+2025-07-07 15:04:42,667 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 15:05:05,451 - INFO - 视频分析完成
+2025-07-07 15:05:05,452 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-07 15:05:05,551 - INFO - 成功插入 6 条分析结果
+2025-07-07 15:05:05,552 - INFO - 视频 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥 分析完成，共 6 条结果
+2025-07-07 15:05:35,594 - INFO - 视频 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉 已分析过，跳过
+2025-07-07 15:05:35,610 - INFO - 视频 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥 已分析过，跳过
+2025-07-07 15:05:35,625 - INFO - 视频 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀 已分析过，跳过
+2025-07-07 15:05:35,639 - INFO - 视频 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️ 已分析过，跳过
+2025-07-07 15:05:35,640 - INFO - 频道 @StockswithJosh 成功分析 6/6 个视频
+2025-07-07 15:05:36,650 - INFO - 处理频道: @MarkRoussinCPA (17/19)
+2025-07-07 15:05:36,650 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-07-07 15:05:36,650 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-07 15:05:37,118 - INFO - 找到 50 个视频
+2025-07-07 15:05:37,119 - INFO - 获取视频: Time to DUMP SCHD?
+2025-07-07 15:05:37,120 - INFO - 过滤后取 1 个最新视频
+2025-07-07 15:05:37,132 - INFO - 视频 https://www.youtube.com/watch?v=IUQ9Y5Tnlog 已存在，跳过视频信息存储
+2025-07-07 15:05:37,132 - INFO - 视频已存储到数据库: Time to DUMP SCHD?
+2025-07-07 15:05:37,132 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-07-07 15:05:37,148 - INFO - 视频 Time to DUMP SCHD? 已分析过，跳过
+2025-07-07 15:05:37,148 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-07-07 15:05:38,158 - INFO - 处理频道: @AverageJoeInvestor (18/19)
+2025-07-07 15:05:38,161 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-07-07 15:05:38,161 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-07 15:05:38,726 - INFO - 找到 50 个视频
+2025-07-07 15:05:38,727 - INFO - 过滤后取 0 个最新视频
+2025-07-07 15:05:38,727 - WARNING - 频道 @AverageJoeInvestor 没有找到符合条件的视频
+2025-07-07 15:05:39,737 - INFO - 管道运行完成！成功处理 18/19 个频道
+2025-07-07 15:05:39,738 - INFO - YouTube视频分析完成
+2025-07-07 15:05:39,738 - INFO - 跳过主分析和结果报告生成
+2025-07-07 15:05:39,738 - INFO - 每日自动分析流程完成！
+2025-07-07 17:10:17,593 - INFO - 开始每日自动分析流程
+2025-07-07 17:10:17,595 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-07 17:10:17,598 - INFO - 数据库表初始化完成
+2025-07-07 17:10:17,599 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-07 17:10:17,600 - INFO - YouTube服务初始化成功
+2025-07-07 17:10:17,601 - INFO - Gemini客户端初始化成功
+2025-07-07 17:10:17,601 - INFO - YouTube Pipeline 初始化成功
+2025-07-07 17:10:17,664 - INFO - 开始分析时间范围: 2025-07-03 00:00:00 到 2025-07-07 23:59:59
+2025-07-07 17:10:17,664 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-07 17:10:17,664 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-07 17:10:17,664 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-07 17:10:18,486 - INFO - 找到 50 个视频
+2025-07-07 17:10:18,487 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:10:18,488 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-07 17:10:19,493 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-07 17:10:19,493 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-07 17:10:19,493 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-07 17:10:19,973 - INFO - 找到 50 个视频
+2025-07-07 17:10:19,974 - INFO - 获取视频: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:10:19,974 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:10:20,037 - INFO - 视频 https://www.youtube.com/watch?v=mRDecW-HM9I 已存在，跳过视频信息存储
+2025-07-07 17:10:20,038 - INFO - 视频已存储到数据库: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:10:20,038 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-07-07 17:10:20,101 - INFO - 视频 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】 已分析过，跳过
+2025-07-07 17:10:20,102 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-07-07 17:10:21,107 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-07 17:10:21,109 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-07 17:10:21,109 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-07 17:10:21,505 - INFO - 找到 50 个视频
+2025-07-07 17:10:21,506 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:10:21,507 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-07-07 17:10:22,509 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-07 17:10:22,510 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-07 17:10:22,510 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-07 17:10:23,311 - INFO - 找到 50 个视频
+2025-07-07 17:10:23,312 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:10:23,312 - WARNING - 频道 @RhinoFinance 没有找到符合条件的视频
+2025-07-07 17:10:24,313 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-07 17:10:24,315 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-07 17:10:24,315 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-07 17:10:25,166 - INFO - 找到 50 个视频
+2025-07-07 17:10:25,167 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:10:25,167 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-07-07 17:10:26,169 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-07 17:10:26,170 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-07 17:10:26,170 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-07 17:10:26,717 - INFO - 找到 50 个视频
+2025-07-07 17:10:26,717 - INFO - 获取视频: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:10:26,717 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:10:26,724 - INFO - 视频 https://www.youtube.com/watch?v=I1NhCXgdGr4 已存在，跳过视频信息存储
+2025-07-07 17:10:26,725 - INFO - 视频已存储到数据库: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:10:26,725 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-07-07 17:10:26,755 - INFO - 视频 下周美股大事件合集 2025.7.7 #美股 已分析过，跳过
+2025-07-07 17:10:26,755 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-07-07 17:10:27,760 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-07 17:10:27,762 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-07 17:10:27,762 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-07 17:10:28,269 - INFO - 找到 50 个视频
+2025-07-07 17:10:28,270 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:10:28,271 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-07-07 17:10:29,276 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-07 17:10:29,278 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-07 17:10:29,278 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-07 17:10:29,813 - INFO - 找到 50 个视频
+2025-07-07 17:10:29,814 - INFO - 获取视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:10:29,814 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:10:29,822 - INFO - 视频 https://www.youtube.com/watch?v=rMTQm36bRko 已存在，跳过视频信息存储
+2025-07-07 17:10:29,823 - INFO - 视频已存储到数据库: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:10:29,823 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-07-07 17:10:29,853 - INFO - 开始分析视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:10:29,853 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:10:31,211 - ERROR - 调用Gemini API时发生错误: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2025-07-07 17:10:31,212 - WARNING - 第 1 次尝试失败: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}, 60.0秒后重试
+2025-07-07 17:11:31,220 - INFO - 开始分析视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:11:31,221 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:11:32,178 - ERROR - 调用Gemini API时发生错误: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2025-07-07 17:11:32,179 - WARNING - 第 2 次尝试失败: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}, 120.0秒后重试
+2025-07-07 17:12:09,861 - INFO - 开始每日自动分析流程
+2025-07-07 17:12:09,861 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-07 17:12:09,864 - INFO - 数据库表初始化完成
+2025-07-07 17:12:09,865 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-07 17:12:09,867 - INFO - YouTube服务初始化成功
+2025-07-07 17:12:09,868 - INFO - Gemini客户端初始化成功
+2025-07-07 17:12:09,868 - INFO - YouTube Pipeline 初始化成功
+2025-07-07 17:12:09,930 - INFO - 开始分析时间范围: 2025-07-03 00:00:00 到 2025-07-07 23:59:59
+2025-07-07 17:12:09,930 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-07 17:12:09,931 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-07 17:12:09,931 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-07 17:12:10,644 - INFO - 找到 50 个视频
+2025-07-07 17:12:10,645 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:12:10,646 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-07 17:12:11,651 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-07 17:12:11,653 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-07 17:12:11,653 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-07 17:12:12,075 - INFO - 找到 50 个视频
+2025-07-07 17:12:12,075 - INFO - 获取视频: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:12:12,076 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:12:12,140 - INFO - 视频 https://www.youtube.com/watch?v=mRDecW-HM9I 已存在，跳过视频信息存储
+2025-07-07 17:12:12,140 - INFO - 视频已存储到数据库: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:12:12,140 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-07-07 17:12:12,211 - INFO - 视频 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】 已分析过，跳过
+2025-07-07 17:12:12,211 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-07-07 17:12:13,216 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-07 17:12:13,218 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-07 17:12:13,218 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-07 17:12:13,608 - INFO - 找到 50 个视频
+2025-07-07 17:12:13,609 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:12:13,609 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-07-07 17:12:14,614 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-07 17:12:14,615 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-07 17:12:14,615 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-07 17:12:14,963 - INFO - 找到 50 个视频
+2025-07-07 17:12:14,965 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:12:14,965 - WARNING - 频道 @RhinoFinance 没有找到符合条件的视频
+2025-07-07 17:12:15,966 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-07 17:12:15,969 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-07 17:12:15,969 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-07 17:12:16,377 - INFO - 找到 50 个视频
+2025-07-07 17:12:16,378 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:12:16,378 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-07-07 17:12:17,383 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-07 17:12:17,385 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-07 17:12:17,385 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-07 17:12:17,744 - INFO - 找到 50 个视频
+2025-07-07 17:12:17,744 - INFO - 获取视频: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:12:17,745 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:12:17,755 - INFO - 视频 https://www.youtube.com/watch?v=I1NhCXgdGr4 已存在，跳过视频信息存储
+2025-07-07 17:12:17,755 - INFO - 视频已存储到数据库: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:12:17,755 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-07-07 17:12:17,783 - INFO - 视频 下周美股大事件合集 2025.7.7 #美股 已分析过，跳过
+2025-07-07 17:12:17,784 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-07-07 17:12:18,789 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-07 17:12:18,791 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-07 17:12:18,791 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-07 17:12:19,176 - INFO - 找到 50 个视频
+2025-07-07 17:12:19,178 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:12:19,178 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-07-07 17:12:20,183 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-07 17:12:20,185 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-07 17:12:20,185 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-07 17:12:20,610 - INFO - 找到 50 个视频
+2025-07-07 17:12:20,610 - INFO - 获取视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:12:20,611 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:12:20,633 - INFO - 视频 https://www.youtube.com/watch?v=rMTQm36bRko 已存在，跳过视频信息存储
+2025-07-07 17:12:20,633 - INFO - 视频已存储到数据库: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:12:20,633 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-07-07 17:12:20,665 - INFO - 开始分析视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:12:20,666 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:12:21,519 - ERROR - 调用Gemini API时发生错误: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2025-07-07 17:12:21,519 - WARNING - 第 1 次尝试失败: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}, 60.0秒后重试
+2025-07-07 17:13:17,907 - INFO - 开始每日自动分析流程
+2025-07-07 17:13:17,909 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-07 17:13:17,912 - INFO - 数据库表初始化完成
+2025-07-07 17:13:17,913 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-07 17:13:17,915 - INFO - YouTube服务初始化成功
+2025-07-07 17:13:17,916 - INFO - Gemini客户端初始化成功
+2025-07-07 17:13:17,916 - INFO - YouTube Pipeline 初始化成功
+2025-07-07 17:13:18,019 - INFO - 开始分析时间范围: 2025-07-03 00:00:00 到 2025-07-07 23:59:59
+2025-07-07 17:13:18,019 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-07 17:13:18,019 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-07 17:13:18,019 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-07 17:13:18,723 - INFO - 找到 50 个视频
+2025-07-07 17:13:18,724 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:18,725 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-07 17:13:19,728 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-07 17:13:19,730 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-07 17:13:19,730 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-07 17:13:20,008 - INFO - 找到 50 个视频
+2025-07-07 17:13:20,009 - INFO - 获取视频: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:13:20,010 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:13:20,079 - INFO - 视频 https://www.youtube.com/watch?v=mRDecW-HM9I 已存在，跳过视频信息存储
+2025-07-07 17:13:20,080 - INFO - 视频已存储到数据库: 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】
+2025-07-07 17:13:20,080 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-07-07 17:13:20,146 - INFO - 视频 美股：马斯克成立美国党，特斯拉要血亏了吗？【2025-07-06】 已分析过，跳过
+2025-07-07 17:13:20,146 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-07-07 17:13:21,151 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-07 17:13:21,152 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-07 17:13:21,152 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-07 17:13:21,503 - INFO - 找到 50 个视频
+2025-07-07 17:13:21,504 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:21,504 - WARNING - 频道 @David_analyze_stock 没有找到符合条件的视频
+2025-07-07 17:13:22,509 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-07 17:13:22,510 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-07 17:13:22,510 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-07 17:13:22,866 - INFO - 找到 50 个视频
+2025-07-07 17:13:22,867 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:22,867 - WARNING - 频道 @RhinoFinance 没有找到符合条件的视频
+2025-07-07 17:13:23,868 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-07 17:13:23,870 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-07 17:13:23,870 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-07 17:13:24,164 - INFO - 找到 50 个视频
+2025-07-07 17:13:24,165 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:24,165 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-07-07 17:13:25,170 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-07 17:13:25,172 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-07 17:13:25,173 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-07 17:13:25,527 - INFO - 找到 50 个视频
+2025-07-07 17:13:25,527 - INFO - 获取视频: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:13:25,528 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:13:25,536 - INFO - 视频 https://www.youtube.com/watch?v=I1NhCXgdGr4 已存在，跳过视频信息存储
+2025-07-07 17:13:25,537 - INFO - 视频已存储到数据库: 下周美股大事件合集 2025.7.7 #美股
+2025-07-07 17:13:25,537 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-07-07 17:13:25,560 - INFO - 视频 下周美股大事件合集 2025.7.7 #美股 已分析过，跳过
+2025-07-07 17:13:25,560 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-07-07 17:13:26,565 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-07 17:13:26,567 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-07 17:13:26,567 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-07 17:13:26,966 - INFO - 找到 50 个视频
+2025-07-07 17:13:26,967 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:26,967 - WARNING - 频道 @老李玩钱 没有找到符合条件的视频
+2025-07-07 17:13:27,972 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-07 17:13:27,975 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-07 17:13:27,975 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-07 17:13:28,276 - INFO - 找到 50 个视频
+2025-07-07 17:13:28,277 - INFO - 获取视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:13:28,278 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:13:28,287 - INFO - 视频 https://www.youtube.com/watch?v=rMTQm36bRko 已存在，跳过视频信息存储
+2025-07-07 17:13:28,287 - INFO - 视频已存储到数据库: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:13:28,288 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-07-07 17:13:28,317 - INFO - 开始分析视频: 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集）
+2025-07-07 17:13:28,317 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:13:39,424 - WARNING - Gemini返回空响应
+2025-07-07 17:13:39,424 - WARNING - 视频 万亿风口将至！机器人爆发前夜，你必须了解哪些机会？（上集） 没有有效的分析结果
+2025-07-07 17:13:39,424 - INFO - 频道 @MeiTouJun 成功分析 0/1 个视频
+2025-07-07 17:13:40,427 - INFO - 处理频道: @MeiTouNews (8/19)
+2025-07-07 17:13:40,430 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-07-07 17:13:40,430 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-07-07 17:13:40,904 - INFO - 找到 50 个视频
+2025-07-07 17:13:40,905 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:40,905 - WARNING - 频道 @MeiTouNews 没有找到符合条件的视频
+2025-07-07 17:13:41,910 - INFO - 处理频道: @GrahamStephan (9/19)
+2025-07-07 17:13:41,912 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-07-07 17:13:41,912 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-07-07 17:13:42,324 - INFO - 找到 50 个视频
+2025-07-07 17:13:42,325 - INFO - 获取视频: Dhar Mann Turned $100K into $2.5M
+2025-07-07 17:13:42,325 - INFO - 获取视频: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 17:13:42,325 - INFO - 获取视频: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 17:13:42,325 - INFO - 获取视频: Why MrBeast's Brother FAILED
+2025-07-07 17:13:42,326 - INFO - 过滤后取 4 个最新视频
+2025-07-07 17:13:42,335 - INFO - 视频 https://www.youtube.com/watch?v=m4thsVmiFQM 已存在，跳过视频信息存储
+2025-07-07 17:13:42,336 - INFO - 视频已存储到数据库: Dhar Mann Turned $100K into $2.5M
+2025-07-07 17:13:42,344 - INFO - 视频 https://www.youtube.com/watch?v=rH5hZoJHRrc 已存在，跳过视频信息存储
+2025-07-07 17:13:42,344 - INFO - 视频已存储到数据库: Vanessa Hudgens $7 MILLION Dream Home
+2025-07-07 17:13:42,351 - INFO - 视频 https://www.youtube.com/watch?v=KQLQF0pylHY 已存在，跳过视频信息存储
+2025-07-07 17:13:42,351 - INFO - 视频已存储到数据库: BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside!
+2025-07-07 17:13:42,358 - INFO - 视频 https://www.youtube.com/watch?v=kE-lLdDm1zM 已存在，跳过视频信息存储
+2025-07-07 17:13:42,358 - INFO - 视频已存储到数据库: Why MrBeast's Brother FAILED
+2025-07-07 17:13:42,358 - INFO - 频道 @GrahamStephan 找到 4 个视频
+2025-07-07 17:13:42,380 - INFO - 视频 Dhar Mann Turned $100K into $2.5M 已分析过，跳过
+2025-07-07 17:13:42,397 - INFO - 视频 Vanessa Hudgens $7 MILLION Dream Home 已分析过，跳过
+2025-07-07 17:13:42,413 - INFO - 视频 BREAKING: Trump JUST Signed The LARGEST Tax Cut In American History - What’s Inside! 已分析过，跳过
+2025-07-07 17:13:42,426 - INFO - 视频 Why MrBeast's Brother FAILED 已分析过，跳过
+2025-07-07 17:13:42,426 - INFO - 频道 @GrahamStephan 成功分析 4/4 个视频
+2025-07-07 17:13:43,432 - INFO - 处理频道: @bellafinance (10/19)
+2025-07-07 17:13:43,434 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-07-07 17:13:43,434 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-07-07 17:13:44,031 - INFO - 找到 50 个视频
+2025-07-07 17:13:44,032 - INFO - 获取视频: 下周美股展望...！一周大事提前看...
+2025-07-07 17:13:44,032 - INFO - 获取视频: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 17:13:44,032 - INFO - 获取视频: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 17:13:44,033 - INFO - 过滤后取 3 个最新视频
+2025-07-07 17:13:44,042 - INFO - 视频 https://www.youtube.com/watch?v=DO_kdmJrSEw 已存在，跳过视频信息存储
+2025-07-07 17:13:44,043 - INFO - 视频已存储到数据库: 下周美股展望...！一周大事提前看...
+2025-07-07 17:13:44,053 - INFO - 视频 https://www.youtube.com/watch?v=WepXOANSTqo 已存在，跳过视频信息存储
+2025-07-07 17:13:44,053 - INFO - 视频已存储到数据库: 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克
+2025-07-07 17:13:44,060 - INFO - 视频 https://www.youtube.com/watch?v=TJ-knbmKuAw 已存在，跳过视频信息存储
+2025-07-07 17:13:44,061 - INFO - 视频已存储到数据库: 世界级的诡异转折！9月的北京，会不会上演一出三国演义？
+2025-07-07 17:13:44,061 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-07-07 17:13:44,084 - INFO - 视频 下周美股展望...！一周大事提前看... 已分析过，跳过
+2025-07-07 17:13:44,102 - INFO - 视频 周末大事件！【尘埃落定! 大水来了...】 如何应对...？！ #大美丽 #大漂亮 #川普 #特朗普 #马斯克 已分析过，跳过
+2025-07-07 17:13:44,117 - INFO - 视频 世界级的诡异转折！9月的北京，会不会上演一出三国演义？ 已分析过，跳过
+2025-07-07 17:13:44,117 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-07-07 17:13:45,123 - INFO - 处理频道: @nick_valueinvesting (11/19)
+2025-07-07 17:13:45,125 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-07-07 17:13:45,125 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-07-07 17:13:45,671 - INFO - 找到 50 个视频
+2025-07-07 17:13:45,672 - INFO - 获取视频: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 17:13:45,672 - INFO - 获取视频: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 17:13:45,672 - INFO - 过滤后取 2 个最新视频
+2025-07-07 17:13:45,681 - INFO - 视频 https://www.youtube.com/watch?v=HVbzOE9KqMo 已存在，跳过视频信息存储
+2025-07-07 17:13:45,682 - INFO - 视频已存储到数据库: 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？
+2025-07-07 17:13:45,689 - INFO - 视频 https://www.youtube.com/watch?v=AQ4NPE3mHTI 已存在，跳过视频信息存储
+2025-07-07 17:13:45,689 - INFO - 视频已存储到数据库: 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？
+2025-07-07 17:13:45,689 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-07-07 17:13:45,716 - INFO - 视频 三倍潛力股介紹：遠超同業平均的評價和成長！現在買入「這家」公司？ 已分析过，跳过
+2025-07-07 17:13:45,735 - INFO - 视频 川普解放日2.0即將到來：投資人準備現金 | 我不小心賣了AMD？！| 美國健保業全體崩潰：買進？ 已分析过，跳过
+2025-07-07 17:13:45,735 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-07-07 17:13:46,741 - INFO - 处理频道: @parkevtatevosiancfa9544 (12/19)
+2025-07-07 17:13:46,743 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-07-07 17:13:46,743 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-07-07 17:13:47,821 - INFO - 找到 50 个视频
+2025-07-07 17:13:47,822 - INFO - 获取视频: Microsoft Stock Quick Take | MSFT Stock Analysis
+2025-07-07 17:13:47,822 - INFO - 获取视频: Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi
+2025-07-07 17:13:47,822 - INFO - 获取视频: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 17:13:47,822 - INFO - 获取视频: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 17:13:47,822 - INFO - 获取视频: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 17:13:47,823 - INFO - 获取视频: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 17:13:47,823 - INFO - 获取视频: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 17:13:47,823 - INFO - 获取视频: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 17:13:47,823 - INFO - 获取视频: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 17:13:47,823 - INFO - 获取视频: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 17:13:47,823 - INFO - 获取视频: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 17:13:47,823 - INFO - 获取视频: Massive News for Stock Market Investors!
+2025-07-07 17:13:47,823 - INFO - 获取视频: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 17:13:47,824 - INFO - 获取视频: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 17:13:47,824 - INFO - 获取视频: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 17:13:47,824 - INFO - 过滤后取 15 个最新视频
+2025-07-07 17:13:47,844 - INFO - 视频 https://www.youtube.com/watch?v=5kzPJCnFflA 已存在，跳过视频信息存储
+2025-07-07 17:13:47,844 - INFO - 视频已存储到数据库: Microsoft Stock Quick Take | MSFT Stock Analysis
+2025-07-07 17:13:47,852 - INFO - 视频 https://www.youtube.com/watch?v=-6uWrFiEcrE 已存在，跳过视频信息存储
+2025-07-07 17:13:47,853 - INFO - 视频已存储到数据库: Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi
+2025-07-07 17:13:47,859 - INFO - 视频 https://www.youtube.com/watch?v=oxurXy9N2gk 已存在，跳过视频信息存储
+2025-07-07 17:13:47,859 - INFO - 视频已存储到数据库: Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction
+2025-07-07 17:13:47,865 - INFO - 视频 https://www.youtube.com/watch?v=_bxvSWP0Di4 已存在，跳过视频信息存储
+2025-07-07 17:13:47,865 - INFO - 视频已存储到数据库: Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news
+2025-07-07 17:13:47,871 - INFO - 视频 https://www.youtube.com/watch?v=lWDLWZiHqiM 已存在，跳过视频信息存储
+2025-07-07 17:13:47,872 - INFO - 视频已存储到数据库: 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing
+2025-07-07 17:13:47,876 - INFO - 视频 https://www.youtube.com/watch?v=k5DY5UJf0wc 已存在，跳过视频信息存储
+2025-07-07 17:13:47,877 - INFO - 视频已存储到数据库: Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest
+2025-07-07 17:13:47,881 - INFO - 视频 https://www.youtube.com/watch?v=wbmuGaMarp8 已存在，跳过视频信息存储
+2025-07-07 17:13:47,881 - INFO - 视频已存储到数据库: Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks
+2025-07-07 17:13:47,885 - INFO - 视频 https://www.youtube.com/watch?v=8BC2yJvHIsA 已存在，跳过视频信息存储
+2025-07-07 17:13:47,886 - INFO - 视频已存储到数据库: Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai
+2025-07-07 17:13:47,890 - INFO - 视频 https://www.youtube.com/watch?v=PwPW-DuJJkk 已存在，跳过视频信息存储
+2025-07-07 17:13:47,890 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing
+2025-07-07 17:13:47,894 - INFO - 视频 https://www.youtube.com/watch?v=ubFr-S_mBzI 已存在，跳过视频信息存储
+2025-07-07 17:13:47,894 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks
+2025-07-07 17:13:47,898 - INFO - 视频 https://www.youtube.com/watch?v=C8k6AUcHIFs 已存在，跳过视频信息存储
+2025-07-07 17:13:47,898 - INFO - 视频已存储到数据库: Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News
+2025-07-07 17:13:47,901 - INFO - 视频 https://www.youtube.com/watch?v=LYZaFdg38uw 已存在，跳过视频信息存储
+2025-07-07 17:13:47,901 - INFO - 视频已存储到数据库: Massive News for Stock Market Investors!
+2025-07-07 17:13:47,905 - INFO - 视频 https://www.youtube.com/watch?v=MI2KslRMa3c 已存在，跳过视频信息存储
+2025-07-07 17:13:47,905 - INFO - 视频已存储到数据库: Huge News for Rivian Stock Investors! | RIVN Stock Analysis
+2025-07-07 17:13:47,908 - INFO - 视频 https://www.youtube.com/watch?v=r9i1SR8Adtk 已存在，跳过视频信息存储
+2025-07-07 17:13:47,909 - INFO - 视频已存储到数据库: What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks
+2025-07-07 17:13:47,912 - INFO - 视频 https://www.youtube.com/watch?v=gy_Bm_QfnWE 已存在，跳过视频信息存储
+2025-07-07 17:13:47,912 - INFO - 视频已存储到数据库: Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis
+2025-07-07 17:13:47,912 - INFO - 频道 @parkevtatevosiancfa9544 找到 15 个视频
+2025-07-07 17:13:47,933 - INFO - 视频 Microsoft Stock Quick Take | MSFT Stock Analysis 已分析过，跳过
+2025-07-07 17:13:47,946 - INFO - 视频 Incredible News for SOFI Stock Investors! | #sofistockprediction #sofistock #sofistockanalysis #sofi 已分析过，跳过
+2025-07-07 17:13:47,959 - INFO - 视频 Great News for SoFi Stock Investors! | SOFI Stock Analysis | SOFI STock Prediction 已分析过，跳过
+2025-07-07 17:13:47,972 - INFO - 视频 Trump Tax Cuts are Massive News for Stock Market Investors! | #stockmarket #stocks #investing #news 已分析过，跳过
+2025-07-07 17:13:47,985 - INFO - 视频 1 of the Best AI Stocks to Buy! | #aistocks #aistockstobuy #stockmarket #news #trading #investing 已分析过，跳过
+2025-07-07 17:13:47,998 - INFO - 视频 Trump Announces Great News for Stock Market Investors #trump #stockmarket #stocks #investing #invest 已分析过，跳过
+2025-07-07 17:13:48,011 - INFO - 视频 Rivian Stock Analysis: #trading #stockmarket #news #investing #investment #invest #stocks #evstocks 已分析过，跳过
+2025-07-07 17:13:48,024 - INFO - 视频 Archer Aviation Stock Investors Huge News! | #evtol #stockmarket #trading #news #stockmarkettips #ai 已分析过，跳过
+2025-07-07 17:13:48,037 - INFO - 视频 Should Stock Market Investors Buy Costco Stock? | #trading #stockmarket #news #stocks #investing 已分析过，跳过
+2025-07-07 17:13:48,050 - INFO - 视频 Why Is Everyone Talking About Oracle Stock? | ORCL Stock Analysis | Best Stocks to Buy Now AI Stocks 已分析过，跳过
+2025-07-07 17:13:48,063 - INFO - 视频 Archer Aviation Stock Financial Analysis as it Prepares to Take Off (Literally) | ACHR Stock News 已分析过，跳过
+2025-07-07 17:13:48,076 - INFO - 视频 Massive News for Stock Market Investors! 已分析过，跳过
+2025-07-07 17:13:48,090 - INFO - 视频 Huge News for Rivian Stock Investors! | RIVN Stock Analysis 已分析过，跳过
+2025-07-07 17:13:48,103 - INFO - 视频 What's Going on With Oracle Stock? | ORCL Stock Analysis | Best AI Stocks to Buy | Best Stocks 已分析过，跳过
+2025-07-07 17:13:48,116 - INFO - 视频 Huge News for Archer Aviation Stock Investors! | ACHR Stock Analysis 已分析过，跳过
+2025-07-07 17:13:48,117 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 15/15 个视频
+2025-07-07 17:13:49,122 - INFO - 处理频道: @StockChartsTV (13/19)
+2025-07-07 17:13:49,124 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-07-07 17:13:49,124 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-07 17:13:50,511 - INFO - 找到 50 个视频
+2025-07-07 17:13:50,512 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:50,512 - WARNING - 频道 @StockChartsTV 没有找到符合条件的视频
+2025-07-07 17:13:51,515 - INFO - 处理频道: @claytrader (14/19)
+2025-07-07 17:13:51,517 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-07-07 17:13:51,517 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-07 17:13:52,325 - INFO - 找到 50 个视频
+2025-07-07 17:13:52,326 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:52,327 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-07-07 17:13:53,332 - INFO - 处理频道: @investorsbusinessdaily (15/19)
+2025-07-07 17:13:53,334 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-07-07 17:13:53,334 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-07 17:13:54,365 - INFO - 找到 50 个视频
+2025-07-07 17:13:54,366 - INFO - 获取视频: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 17:13:54,367 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:13:54,375 - INFO - 视频 https://www.youtube.com/watch?v=6JhWtme3CHI 已存在，跳过视频信息存储
+2025-07-07 17:13:54,376 - INFO - 视频已存储到数据库: Here’s What The IPO Wave Predicts For 2025 | IBD
+2025-07-07 17:13:54,376 - INFO - 频道 @investorsbusinessdaily 找到 1 个视频
+2025-07-07 17:13:54,405 - INFO - 视频 Here’s What The IPO Wave Predicts For 2025 | IBD 已分析过，跳过
+2025-07-07 17:13:54,405 - INFO - 频道 @investorsbusinessdaily 成功分析 1/1 个视频
+2025-07-07 17:13:55,410 - INFO - 处理频道: @StockswithJosh (16/19)
+2025-07-07 17:13:55,412 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-07-07 17:13:55,412 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-07 17:13:55,959 - INFO - 找到 50 个视频
+2025-07-07 17:13:55,960 - INFO - 获取视频: 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣
+2025-07-07 17:13:55,960 - INFO - 获取视频: 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥
+2025-07-07 17:13:55,960 - INFO - 获取视频: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 17:13:55,960 - INFO - 获取视频: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 17:13:55,960 - INFO - 获取视频: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 17:13:55,960 - INFO - 获取视频: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 17:13:55,961 - INFO - 过滤后取 6 个最新视频
+2025-07-07 17:13:55,971 - INFO - 视频 https://www.youtube.com/watch?v=ORs7l8xJgUw 已存在，跳过视频信息存储
+2025-07-07 17:13:55,971 - INFO - 视频已存储到数据库: 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣
+2025-07-07 17:13:55,979 - INFO - 视频 https://www.youtube.com/watch?v=nuG4F_SfHDA 已存在，跳过视频信息存储
+2025-07-07 17:13:55,979 - INFO - 视频已存储到数据库: 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥
+2025-07-07 17:13:55,986 - INFO - 视频 https://www.youtube.com/watch?v=Xh_obOrNbdk 已存在，跳过视频信息存储
+2025-07-07 17:13:55,986 - INFO - 视频已存储到数据库: 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉
+2025-07-07 17:13:55,992 - INFO - 视频 https://www.youtube.com/watch?v=tIFozNAvig0 已存在，跳过视频信息存储
+2025-07-07 17:13:55,993 - INFO - 视频已存储到数据库: 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥
+2025-07-07 17:13:55,998 - INFO - 视频 https://www.youtube.com/watch?v=vhSMg4kl4gk 已存在，跳过视频信息存储
+2025-07-07 17:13:55,998 - INFO - 视频已存储到数据库: 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀
+2025-07-07 17:13:56,003 - INFO - 视频 https://www.youtube.com/watch?v=q5jt7TU6hRE 已存在，跳过视频信息存储
+2025-07-07 17:13:56,004 - INFO - 视频已存储到数据库: 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️
+2025-07-07 17:13:56,004 - INFO - 频道 @StockswithJosh 找到 6 个视频
+2025-07-07 17:13:56,024 - INFO - 视频 🚨 Starboard Just Took Over TRIP…Something Big Is Coming! 💣 已分析过，跳过
+2025-07-07 17:13:56,040 - INFO - 视频 📉 Tripadvisor Got Wrecked... But Is a Comeback Brewing? 🔥 已分析过，跳过
+2025-07-07 17:13:56,054 - INFO - 视频 🍎 Apple Breakout? But Lululemon Breakdown Coming? 📉 已分析过，跳过
+2025-07-07 17:13:56,068 - INFO - 视频 📈 Nphase & Nike: Is the Underdog Rally Just Getting Started? 🔥 已分析过，跳过
+2025-07-07 17:13:56,081 - INFO - 视频 📉 Buy Zone Spotted: Is Trip Ready to Break Out? 🚀 已分析过，跳过
+2025-07-07 17:13:56,095 - INFO - 视频 📈 S&P 500 Eyes 630…Or a $30 Drop Incoming? ⚠️ 已分析过，跳过
+2025-07-07 17:13:56,095 - INFO - 频道 @StockswithJosh 成功分析 6/6 个视频
+2025-07-07 17:13:57,100 - INFO - 处理频道: @MarkRoussinCPA (17/19)
+2025-07-07 17:13:57,102 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-07-07 17:13:57,102 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-07 17:13:57,583 - INFO - 找到 50 个视频
+2025-07-07 17:13:57,583 - INFO - 获取视频: Time to DUMP SCHD?
+2025-07-07 17:13:57,584 - INFO - 过滤后取 1 个最新视频
+2025-07-07 17:13:57,594 - INFO - 视频 https://www.youtube.com/watch?v=IUQ9Y5Tnlog 已存在，跳过视频信息存储
+2025-07-07 17:13:57,594 - INFO - 视频已存储到数据库: Time to DUMP SCHD?
+2025-07-07 17:13:57,594 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-07-07 17:13:57,623 - INFO - 视频 Time to DUMP SCHD? 已分析过，跳过
+2025-07-07 17:13:57,623 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-07-07 17:13:58,629 - INFO - 处理频道: @AverageJoeInvestor (18/19)
+2025-07-07 17:13:58,631 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-07-07 17:13:58,631 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-07 17:13:59,264 - INFO - 找到 50 个视频
+2025-07-07 17:13:59,265 - INFO - 过滤后取 0 个最新视频
+2025-07-07 17:13:59,265 - WARNING - 频道 @AverageJoeInvestor 没有找到符合条件的视频
+2025-07-07 17:14:00,270 - INFO - 管道运行完成！成功处理 18/19 个频道
+2025-07-07 17:14:00,271 - INFO - YouTube视频分析完成
+2025-07-07 17:14:00,271 - INFO - 步骤2: 开始主分析...
+2025-07-07 17:14:00,273 - INFO - 数据库表初始化完成
+2025-07-07 17:14:00,273 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,273 - INFO - 主分析器初始化成功
+2025-07-07 17:14:00,374 - INFO - 开始主分析
+2025-07-07 17:14:00,375 - INFO - 时间范围: 2025-07-03 00:00:00 到 2025-07-07 23:59:59
+2025-07-07 17:14:00,375 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-07 17:14:00,395 - INFO - 获取到 221 条原始数据
+2025-07-07 17:14:00,395 - INFO - 开始并行分析 9 个股票，使用 9 个线程
+2025-07-07 17:14:00,396 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,396 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-07 17:14:00,396 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,396 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,397 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-07 17:14:00,397 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,397 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,397 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,397 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,398 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-07 17:14:00,398 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,398 - INFO - 开始分析股票 META 的主数据
+2025-07-07 17:14:00,398 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,398 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,399 - INFO - 开始分析股票 MSFT 的主数据
+2025-07-07 17:14:00,399 - INFO - Gemini客户端初始化成功
+2025-07-07 17:14:00,399 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,399 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-07 17:14:00,399 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,399 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-07 17:14:00,400 - INFO - 开始分析股票 SPY 的主数据
+2025-07-07 17:14:00,400 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,400 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-07 17:14:00,401 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,401 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,401 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:00,402 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-07 17:14:10,039 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:10,041 - INFO - 股票 META 主分析完成
+2025-07-07 17:14:10,193 - INFO - 成功插入股票 META 的主分析结果
+2025-07-07 17:14:10,193 - INFO - 股票 META 分析完成，总分: 0.250
+2025-07-07 17:14:10,194 - INFO - 股票 META 处理成功
+2025-07-07 17:14:24,681 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:24,682 - INFO - 股票 AMZN 主分析完成
+2025-07-07 17:14:24,825 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-07-07 17:14:24,826 - INFO - 股票 AMZN 分析完成，总分: 0.480
+2025-07-07 17:14:24,826 - INFO - 股票 AMZN 处理成功
+2025-07-07 17:14:26,426 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:26,427 - INFO - 股票 MSFT 主分析完成
+2025-07-07 17:14:26,444 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-07-07 17:14:26,445 - INFO - 股票 MSFT 分析完成，总分: 0.425
+2025-07-07 17:14:26,445 - INFO - 股票 MSFT 处理成功
+2025-07-07 17:14:29,905 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:29,906 - INFO - 股票 AAPL 主分析完成
+2025-07-07 17:14:29,928 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-07-07 17:14:29,928 - INFO - 股票 AAPL 分析完成，总分: 0.340
+2025-07-07 17:14:29,928 - INFO - 股票 AAPL 处理成功
+2025-07-07 17:14:33,279 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:33,281 - INFO - 股票 NVDA 主分析完成
+2025-07-07 17:14:33,389 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-07-07 17:14:33,390 - INFO - 股票 NVDA 分析完成，总分: 0.400
+2025-07-07 17:14:33,390 - INFO - 股票 NVDA 处理成功
+2025-07-07 17:14:45,346 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:45,346 - INFO - 股票 GOOGL 主分析完成
+2025-07-07 17:14:45,360 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-07-07 17:14:45,361 - INFO - 股票 GOOGL 分析完成，总分: 0.150
+2025-07-07 17:14:45,361 - INFO - 股票 GOOGL 处理成功
+2025-07-07 17:14:59,742 - INFO - 主分析JSON解析成功
+2025-07-07 17:14:59,744 - INFO - 股票 QQQ 主分析完成
+2025-07-07 17:14:59,841 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-07-07 17:14:59,841 - INFO - 股票 QQQ 分析完成，总分: 0.270
+2025-07-07 17:14:59,841 - INFO - 股票 QQQ 处理成功
+2025-07-07 17:15:00,188 - INFO - 主分析JSON解析成功
+2025-07-07 17:15:00,188 - INFO - 股票 TSLA 主分析完成
+2025-07-07 17:15:00,226 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-07-07 17:15:00,226 - INFO - 股票 TSLA 分析完成，总分: 0.080
+2025-07-07 17:15:00,226 - INFO - 股票 TSLA 处理成功
+2025-07-07 17:15:52,347 - INFO - 主分析JSON解析成功
+2025-07-07 17:15:52,348 - INFO - 股票 SPY 主分析完成
+2025-07-07 17:15:52,466 - INFO - 成功插入股票 SPY 的主分析结果
+2025-07-07 17:15:52,467 - INFO - 股票 SPY 分析完成，总分: 0.140
+2025-07-07 17:15:52,468 - INFO - 股票 SPY 处理成功
+2025-07-07 17:15:52,470 - INFO - 分析完成: 9/9 个股票成功处理
+2025-07-07 17:15:52,471 - INFO - 主分析完成！成功分析 9/9 个股票
+2025-07-07 17:15:52,471 - INFO - 主分析完成
+2025-07-07 17:15:52,471 - INFO - 步骤3: 生成结果报告...
+2025-07-07 17:15:52,538 - INFO - 结果已导出到文件: results/result_2025-07-07.txt
+2025-07-07 17:15:52,538 - INFO - 结果报告生成完成
+2025-07-07 17:15:52,538 - INFO - 每日自动分析流程完成！
