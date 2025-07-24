@@ -88,6 +88,12 @@ class Config:
         load_dotenv()
         return os.environ.get("GOOGLE_API_KEY")
 
+    @property
+    def feishu_webhook_url(self) -> Optional[str]:
+        """获取飞书机器人Webhook URL"""
+        load_dotenv()
+        return os.environ.get("FEISHU_WEBHOOK_URL")
+
     def get_date_range(self, mode: str = "daily") -> Tuple[datetime, datetime]:
         """
         获取日期范围

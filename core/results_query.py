@@ -97,9 +97,9 @@ class ResultsQuery:
 
         if show_details:
             output_lines.append("")
-            output_lines.append("=" * 80)
+            output_lines.append("=" * 60)
             output_lines.append("Master Analysis 结果详情")
-            output_lines.append("=" * 80)
+            output_lines.append("=" * 60)
 
             for result in results:
                 output_lines.extend(self._generate_detailed_result(result))

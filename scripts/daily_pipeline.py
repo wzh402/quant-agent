@@ -5,6 +5,8 @@
 import sys
 import os
 import argparse
+from typing import List, Dict, Any
+from datetime import timedelta, datetime
 
 # 添加项目根目录到Python路径
 sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -13,76 +15,172 @@ from config.config import Config
 from core.youtube_pipeline import YouTubePipeline
 from core.master_analyzer import MasterAnalyzer
 from core.results_query import ResultsQuery
+from core.database import DatabaseManager
+from services.feishu_notifier import FeishuService
 from utils.logger_config import setup_logger
+from utils.date_utils import DateUtils
 
 logger = setup_logger(__name__)
 
 
-def main():
-    """每日自动运行主流程"""
+def parse_arguments():
+    """解析命令行参数"""
     parser = argparse.ArgumentParser(description="每日分析流程脚本")
+    parser.add_argument(
+        "--skip-youtube", action="store_true", help="跳过YouTube视频分析步骤"
+    )
     parser.add_argument(
         "--skip-master", action="store_true", help="跳过主分析和结果报告生成"
     )
+    parser.add_argument(
+        "--feishu", action="store_true", help="发送分析结果卡片到飞书群"
+    )
+    return parser.parse_args()
 
-    args = parser.parse_args()
 
-    logger.info("开始每日自动分析流程")
-
-    try:
-        # 创建配置
-        config = Config()
-
-        # 验证配置
-        if not config.validate():
-            logger.error("配置验证失败")
-            return False
-
-        # 步骤1：运行YouTube Pipeline（获取视频并分析）
+def execute_pipeline_steps(config: Config, args) -> bool:
+    """执行分析流程的各个步骤"""
+    # 步骤1：运行YouTube Pipeline（如果未跳过）
+    if not args.skip_youtube:
         logger.info("步骤1: 开始YouTube视频分析...")
         pipeline = YouTubePipeline(config)
         if not pipeline.run(mode="daily"):
             logger.error("YouTube Pipeline运行失败")
             return False
-
         logger.info("YouTube视频分析完成")
+    else:
+        logger.info("跳过YouTube视频分析步骤")
 
-        # 步骤2：运行Master Analyzer（如果未跳过）
-        if not args.skip_master:
-            logger.info("步骤2: 开始主分析...")
-            analyzer = MasterAnalyzer(config)
-            if not analyzer.run_daily_analysis():
-                logger.error("主分析运行失败")
-                return False
-            logger.info("主分析完成")
+    # 步骤2：运行Master Analyzer（如果未跳过）
+    if not args.skip_master:
+        logger.info("步骤2: 开始主分析...")
+        analyzer = MasterAnalyzer(config)
+        if not analyzer.run_daily_analysis():
+            logger.error("主分析运行失败")
+            return False
+        logger.info("主分析完成")
 
-            # 步骤3：生成结果报告
-            logger.info("步骤3: 生成结果报告...")
-            query = ResultsQuery()
-            if not query.run(show_details=True, export_file=True):
-                logger.warning("结果报告生成失败")
-            else:
-                logger.info("结果报告生成完成")
+        # 步骤3：生成结果报告
+        logger.info("步骤3: 生成结果报告...")
+        query = ResultsQuery()
+        if not query.run(show_details=True, export_file=True):
+            logger.warning("结果报告生成失败")
         else:
-            logger.info("跳过主分析和结果报告生成")
+            logger.info("结果报告生成完成")
+    else:
+        logger.info("跳过主分析和结果报告生成")
 
-        logger.info("每日自动分析流程完成！")
-        print("\n" + "=" * 80)
-        print("🎉 每日分析流程执行完成！")
+    # 步骤4：发送飞书通知（如果启用）
+    if args.feishu:
+        logger.info("步骤4: 发送飞书通知...")
+        if _send_feishu_notification(config, args):
+            logger.info("飞书通知发送完成")
+        else:
+            logger.warning("飞书通知发送失败")
+
+    return True
+
+
+def print_execution_summary(args) -> None:
+    """打印执行摘要"""
+    print("\n" + "=" * 80)
+    print("🎉 每日分析流程执行完成！")
+
+    if not args.skip_youtube:
         print("✅ 视频获取和分析 - 完成")
+    else:
+        print("⏭️ 视频获取和分析 - 已跳过")
 
-        if not args.skip_master:
-            print("✅ 主分析聚合 - 完成")
-            print("✅ 结果报告生成 - 完成")
-            print("📁 结果文件已保存到 results/ 目录")
+    if not args.skip_master:
+        print("✅ 主分析聚合 - 完成")
+        print("✅ 结果报告生成 - 完成")
+        print("📁 结果文件已保存到 results/ 目录")
 
-        print("=" * 80)
+        if args.feishu:
+            print("✅ 飞书通知（卡片模式） - 完成")
+    else:
+        print("⏭️ 主分析聚合 - 已跳过")
+        print("⏭️ 结果报告生成 - 已跳过")
 
+        if args.feishu:
+            print("✅ 飞书通知（卡片模式） - 完成")
+
+    print("=" * 80)
+
+
+def main():
+    """每日自动运行主流程"""
+    args = parse_arguments()
+    logger.info("开始每日自动分析流程")
+
+    try:
+        # 创建并验证配置
+        config = Config()
+        if not config.validate():
+            logger.error("配置验证失败")
+            return False
+
+        # 执行分析流程
+        if not execute_pipeline_steps(config, args):
+            return False
+
+        # 打印执行摘要
+        logger.info("每日自动分析流程完成！")
+        print_execution_summary(args)
         return True
 
     except Exception as e:
         logger.error(f"每日分析流程执行失败: {e}")
         print(f"\n❌ 每日分析流程执行失败: {e}")
+        return False
+
+
+def _get_today_analysis_results() -> List[Dict[str, Any]]:
+    """获取今日的分析结果
+
+    Returns:
+        List[Dict[str, Any]]: 今日的分析结果列表
+    """
+    db_manager = DatabaseManager()
+    current_date = DateUtils.format_date(DateUtils.get_current_eastern_time())
+    return db_manager.get_master_results(daily_date=current_date)
+
+
+def _send_feishu_notification(config: Config, args) -> bool:
+    """
+    发送飞书通知
+
+    Args:
+        config: 配置对象
+        args: 命令行参数对象
+
+    Returns:
+        bool: 发送是否成功
+    """
+    try:
+        # 获取今日分析结果
+        results = _get_today_analysis_results()
+        if not results:
+            logger.warning("没有今日分析结果，无法发送飞书通知")
+            return False
+
+        # 检查配置
+        webhook_url = config.feishu_webhook_url
+        if not webhook_url:
+            logger.error("未配置飞书Webhook URL")
+            return False
+
+        # 创建飞书服务并发送卡片
+        feishu_service = FeishuService(webhook_url)
+        success = feishu_service.send_analysis_card(results)
+
+        if success:
+            logger.info("已发送分析报告卡片到飞书")
+
+        return success
+
+    except Exception as e:
+        logger.error(f"发送飞书通知时发生错误: {e}")
         return False
 
 
