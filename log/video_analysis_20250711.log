@@ -1,0 +1,533 @@
+2025-07-11 16:56:33,023 - INFO - 开始每日自动分析流程
+2025-07-11 16:56:33,024 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-11 16:56:33,028 - INFO - 数据库表初始化完成
+2025-07-11 16:56:33,030 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-11 16:56:33,032 - INFO - YouTube服务初始化成功
+2025-07-11 16:56:33,032 - INFO - Gemini客户端初始化成功
+2025-07-11 16:56:33,032 - INFO - YouTube Pipeline 初始化成功
+2025-07-11 16:56:33,106 - INFO - 开始分析时间范围: 2025-07-10 00:00:00 到 2025-07-11 23:59:59
+2025-07-11 16:56:33,106 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-11 16:56:33,108 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-11 16:56:33,108 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-11 16:56:38,190 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 16:56:38,190 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 16:56:48,192 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-11 16:56:53,210 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 16:56:53,211 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:22:30,685 - INFO - 开始每日自动分析流程
+2025-07-11 17:22:30,686 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-11 17:22:30,689 - INFO - 数据库表初始化完成
+2025-07-11 17:22:30,690 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-11 17:22:30,692 - INFO - YouTube服务初始化成功
+2025-07-11 17:22:30,693 - INFO - Gemini客户端初始化成功
+2025-07-11 17:22:30,693 - INFO - YouTube Pipeline 初始化成功
+2025-07-11 17:22:30,759 - INFO - 开始分析时间范围: 2025-07-10 00:00:00 到 2025-07-11 23:59:59
+2025-07-11 17:22:30,759 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-11 17:22:30,760 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-11 17:22:30,760 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-11 17:22:31,717 - INFO - 找到 50 个视频
+2025-07-11 17:22:31,718 - INFO - 过滤后取 0 个最新视频
+2025-07-11 17:22:31,718 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-11 17:22:32,721 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-11 17:22:32,722 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-11 17:22:32,722 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-11 17:22:33,288 - INFO - 找到 50 个视频
+2025-07-11 17:22:33,288 - INFO - 获取视频: 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】
+2025-07-11 17:22:33,288 - INFO - 获取视频: 美股：大而美丽法案对哪些板块利好？【2025-07-08】
+2025-07-11 17:22:33,288 - INFO - 过滤后取 2 个最新视频
+2025-07-11 17:22:33,291 - INFO - 视频 https://www.youtube.com/watch?v=PQwA1Ue2Kw0 已存在，跳过视频信息存储
+2025-07-11 17:22:33,291 - INFO - 视频已存储到数据库: 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】
+2025-07-11 17:22:33,295 - INFO - 视频 https://www.youtube.com/watch?v=ovkDm9H1veM 已存在，跳过视频信息存储
+2025-07-11 17:22:33,295 - INFO - 视频已存储到数据库: 美股：大而美丽法案对哪些板块利好？【2025-07-08】
+2025-07-11 17:22:33,295 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-07-11 17:22:33,317 - INFO - 视频 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】 已分析过，跳过
+2025-07-11 17:22:33,332 - INFO - 视频 美股：大而美丽法案对哪些板块利好？【2025-07-08】 已分析过，跳过
+2025-07-11 17:22:33,332 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-07-11 17:22:34,338 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-11 17:22:34,339 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-11 17:22:34,339 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-11 17:22:34,873 - INFO - 找到 50 个视频
+2025-07-11 17:22:34,874 - INFO - 获取视频: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:22:34,874 - INFO - 获取视频: 美股大计划：我们说的英伟达要突破新高，已经兑现了！ #美股推荐2025 #英伟达股票 #特斯拉股票 #苹果股票 #美股解读 #美股大盘  #美股期权教学 #美股 #特斯拉股票
+2025-07-11 17:22:34,874 - INFO - 获取视频: 美股机会解读，SOUN，SOFI，MRNA暴力起飞！！英伟达，贝壳，AMD，DJT，DPST，特斯拉，SOFI，苹果等 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #中概股
+2025-07-11 17:22:34,874 - INFO - 过滤后取 3 个最新视频
+2025-07-11 17:22:34,960 - INFO - 视频已存储到数据库: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:22:34,963 - INFO - 视频 https://www.youtube.com/watch?v=jsJwgLqv3i8 已存在，跳过视频信息存储
+2025-07-11 17:22:34,964 - INFO - 视频已存储到数据库: 美股大计划：我们说的英伟达要突破新高，已经兑现了！ #美股推荐2025 #英伟达股票 #特斯拉股票 #苹果股票 #美股解读 #美股大盘  #美股期权教学 #美股 #特斯拉股票
+2025-07-11 17:22:34,967 - INFO - 视频 https://www.youtube.com/watch?v=VIJDk4pFc1o 已存在，跳过视频信息存储
+2025-07-11 17:22:34,968 - INFO - 视频已存储到数据库: 美股机会解读，SOUN，SOFI，MRNA暴力起飞！！英伟达，贝壳，AMD，DJT，DPST，特斯拉，SOFI，苹果等 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #中概股
+2025-07-11 17:22:34,968 - INFO - 频道 @David_analyze_stock 找到 3 个视频
+2025-07-11 17:22:34,987 - INFO - 开始分析视频: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:22:34,987 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:22:58,091 - ERROR - 调用Gemini API时发生错误: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}
+2025-07-11 17:22:58,092 - WARNING - 第 1 次尝试失败: 400 FAILED_PRECONDITION. {'error': {'code': 400, 'message': 'User location is not supported for the API use.', 'status': 'FAILED_PRECONDITION'}}, 60.0秒后重试
+2025-07-11 17:25:10,004 - INFO - 开始每日自动分析流程
+2025-07-11 17:25:10,005 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-11 17:25:10,008 - INFO - 数据库表初始化完成
+2025-07-11 17:25:10,009 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-11 17:25:10,011 - INFO - YouTube服务初始化成功
+2025-07-11 17:25:10,011 - INFO - Gemini客户端初始化成功
+2025-07-11 17:25:10,011 - INFO - YouTube Pipeline 初始化成功
+2025-07-11 17:25:10,077 - INFO - 开始分析时间范围: 2025-07-10 00:00:00 到 2025-07-11 23:59:59
+2025-07-11 17:25:10,077 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-11 17:25:10,077 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-11 17:25:10,077 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-11 17:25:10,820 - INFO - 找到 50 个视频
+2025-07-11 17:25:10,821 - INFO - 过滤后取 0 个最新视频
+2025-07-11 17:25:10,821 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-11 17:25:11,826 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-11 17:25:11,828 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-11 17:25:11,828 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-11 17:25:12,351 - INFO - 找到 50 个视频
+2025-07-11 17:25:12,351 - INFO - 获取视频: 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】
+2025-07-11 17:25:12,351 - INFO - 获取视频: 美股：大而美丽法案对哪些板块利好？【2025-07-08】
+2025-07-11 17:25:12,352 - INFO - 过滤后取 2 个最新视频
+2025-07-11 17:25:12,416 - INFO - 视频 https://www.youtube.com/watch?v=PQwA1Ue2Kw0 已存在，跳过视频信息存储
+2025-07-11 17:25:12,416 - INFO - 视频已存储到数据库: 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】
+2025-07-11 17:25:12,420 - INFO - 视频 https://www.youtube.com/watch?v=ovkDm9H1veM 已存在，跳过视频信息存储
+2025-07-11 17:25:12,420 - INFO - 视频已存储到数据库: 美股：大而美丽法案对哪些板块利好？【2025-07-08】
+2025-07-11 17:25:12,420 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-07-11 17:25:12,485 - INFO - 视频 美股：美联储会议纪要来袭，川普大骂，X的CEO辞职。【2025-07-09】 已分析过，跳过
+2025-07-11 17:25:12,500 - INFO - 视频 美股：大而美丽法案对哪些板块利好？【2025-07-08】 已分析过，跳过
+2025-07-11 17:25:12,500 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-07-11 17:25:13,505 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-11 17:25:13,507 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-11 17:25:13,507 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-11 17:25:14,084 - INFO - 找到 50 个视频
+2025-07-11 17:25:14,085 - INFO - 获取视频: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:25:14,085 - INFO - 获取视频: 美股大计划：我们说的英伟达要突破新高，已经兑现了！ #美股推荐2025 #英伟达股票 #特斯拉股票 #苹果股票 #美股解读 #美股大盘  #美股期权教学 #美股 #特斯拉股票
+2025-07-11 17:25:14,085 - INFO - 获取视频: 美股机会解读，SOUN，SOFI，MRNA暴力起飞！！英伟达，贝壳，AMD，DJT，DPST，特斯拉，SOFI，苹果等 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #中概股
+2025-07-11 17:25:14,086 - INFO - 过滤后取 3 个最新视频
+2025-07-11 17:25:14,095 - INFO - 视频 https://www.youtube.com/watch?v=ppLueoDDl4I 已存在，跳过视频信息存储
+2025-07-11 17:25:14,096 - INFO - 视频已存储到数据库: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:25:14,104 - INFO - 视频 https://www.youtube.com/watch?v=jsJwgLqv3i8 已存在，跳过视频信息存储
+2025-07-11 17:25:14,104 - INFO - 视频已存储到数据库: 美股大计划：我们说的英伟达要突破新高，已经兑现了！ #美股推荐2025 #英伟达股票 #特斯拉股票 #苹果股票 #美股解读 #美股大盘  #美股期权教学 #美股 #特斯拉股票
+2025-07-11 17:25:14,111 - INFO - 视频 https://www.youtube.com/watch?v=VIJDk4pFc1o 已存在，跳过视频信息存储
+2025-07-11 17:25:14,112 - INFO - 视频已存储到数据库: 美股机会解读，SOUN，SOFI，MRNA暴力起飞！！英伟达，贝壳，AMD，DJT，DPST，特斯拉，SOFI，苹果等 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #中概股
+2025-07-11 17:25:14,112 - INFO - 频道 @David_analyze_stock 找到 3 个视频
+2025-07-11 17:25:14,137 - INFO - 开始分析视频: 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-11 17:25:14,137 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:26:18,027 - INFO - 视频分析完成
+2025-07-11 17:26:18,028 - INFO - 成功解析JSON，提取 11 条记录
+2025-07-11 17:26:18,372 - INFO - 成功插入 11 条分析结果
+2025-07-11 17:26:18,372 - INFO - 视频 7月10日，美股MP，AMD，DPST，OPEN暴涨了！机会解读【完整版见评论区】：英伟达，贝壳，特斯拉，苹果，DJT，AVGO，SMCI，PLTR等 ❤️➡️ #美股推荐2025 #英伟达股票 分析完成，共 11 条结果
+2025-07-11 17:26:48,478 - INFO - 视频 美股大计划：我们说的英伟达要突破新高，已经兑现了！ #美股推荐2025 #英伟达股票 #特斯拉股票 #苹果股票 #美股解读 #美股大盘  #美股期权教学 #美股 #特斯拉股票 已分析过，跳过
+2025-07-11 17:26:48,501 - INFO - 视频 美股机会解读，SOUN，SOFI，MRNA暴力起飞！！英伟达，贝壳，AMD，DJT，DPST，特斯拉，SOFI，苹果等 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #中概股 已分析过，跳过
+2025-07-11 17:26:48,502 - INFO - 频道 @David_analyze_stock 成功分析 3/3 个视频
+2025-07-11 17:26:49,504 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-11 17:26:49,506 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-11 17:26:49,506 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-11 17:26:50,144 - INFO - 找到 50 个视频
+2025-07-11 17:26:50,145 - INFO - 获取视频: 美股 盘后突发，大盘急跌！TSLA、AMD、NVDA！DAL高端需求复苏！
+2025-07-11 17:26:50,146 - INFO - 获取视频: 美股 25年这些股票你买了吗？TSLL杠杆真拼！NVDA 4万亿，TSLA酱油！UBER、PLTR、NFLX、CVNA更新！
+2025-07-11 17:26:50,146 - INFO - 获取视频: 美股 AMZN、META、NVDA、TSLA！确认增发短期国债！ 50%关税推升铜价飙涨，FCX如何？美银、高盛上调标普目标价！
+2025-07-11 17:26:50,146 - INFO - 过滤后取 3 个最新视频
+2025-07-11 17:26:50,222 - INFO - 视频已存储到数据库: 美股 盘后突发，大盘急跌！TSLA、AMD、NVDA！DAL高端需求复苏！
+2025-07-11 17:26:50,226 - INFO - 视频 https://www.youtube.com/watch?v=rvFCB0V19qY 已存在，跳过视频信息存储
+2025-07-11 17:26:50,226 - INFO - 视频已存储到数据库: 美股 25年这些股票你买了吗？TSLL杠杆真拼！NVDA 4万亿，TSLA酱油！UBER、PLTR、NFLX、CVNA更新！
+2025-07-11 17:26:50,230 - INFO - 视频 https://www.youtube.com/watch?v=IUlabFNkB2Y 已存在，跳过视频信息存储
+2025-07-11 17:26:50,230 - INFO - 视频已存储到数据库: 美股 AMZN、META、NVDA、TSLA！确认增发短期国债！ 50%关税推升铜价飙涨，FCX如何？美银、高盛上调标普目标价！
+2025-07-11 17:26:50,230 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-07-11 17:26:50,247 - INFO - 开始分析视频: 美股 盘后突发，大盘急跌！TSLA、AMD、NVDA！DAL高端需求复苏！
+2025-07-11 17:26:50,247 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:28:20,547 - INFO - 视频分析完成
+2025-07-11 17:28:20,550 - INFO - 成功解析JSON，提取 19 条记录
+2025-07-11 17:28:20,964 - INFO - 成功插入 19 条分析结果
+2025-07-11 17:28:20,965 - INFO - 视频 美股 盘后突发，大盘急跌！TSLA、AMD、NVDA！DAL高端需求复苏！ 分析完成，共 19 条结果
+2025-07-11 17:28:51,079 - INFO - 视频 美股 25年这些股票你买了吗？TSLL杠杆真拼！NVDA 4万亿，TSLA酱油！UBER、PLTR、NFLX、CVNA更新！ 已分析过，跳过
+2025-07-11 17:28:51,093 - INFO - 视频 美股 AMZN、META、NVDA、TSLA！确认增发短期国债！ 50%关税推升铜价飙涨，FCX如何？美银、高盛上调标普目标价！ 已分析过，跳过
+2025-07-11 17:28:51,093 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-07-11 17:28:52,098 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-11 17:28:52,099 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-11 17:28:52,099 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-11 17:28:52,713 - INFO - 找到 50 个视频
+2025-07-11 17:28:52,714 - INFO - 过滤后取 0 个最新视频
+2025-07-11 17:28:52,714 - WARNING - 频道 @美股研究社 没有找到符合条件的视频
+2025-07-11 17:28:53,719 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-11 17:28:53,721 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-11 17:28:53,722 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-11 17:28:54,539 - INFO - 找到 50 个视频
+2025-07-11 17:28:54,539 - INFO - 获取视频: 【独家采访】美股投资网CEO 硅谷创业故事 打造全球首款AI智能体，全天候盯盘工具 TSLA NVDA
+2025-07-11 17:28:54,540 - INFO - 获取视频: 前所未有！散户买爆美股，三大危机信号已亮起！TSLA NVDA
+2025-07-11 17:28:54,541 - INFO - 过滤后取 2 个最新视频
+2025-07-11 17:28:54,675 - INFO - 视频已存储到数据库: 【独家采访】美股投资网CEO 硅谷创业故事 打造全球首款AI智能体，全天候盯盘工具 TSLA NVDA
+2025-07-11 17:28:54,680 - INFO - 视频 https://www.youtube.com/watch?v=8HfF24g3epI 已存在，跳过视频信息存储
+2025-07-11 17:28:54,680 - INFO - 视频已存储到数据库: 前所未有！散户买爆美股，三大危机信号已亮起！TSLA NVDA
+2025-07-11 17:28:54,680 - INFO - 频道 @TradesMax 找到 2 个视频
+2025-07-11 17:28:54,695 - INFO - 开始分析视频: 【独家采访】美股投资网CEO 硅谷创业故事 打造全球首款AI智能体，全天候盯盘工具 TSLA NVDA
+2025-07-11 17:28:54,695 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:30:05,368 - INFO - 视频分析完成
+2025-07-11 17:30:05,371 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-11 17:30:05,671 - INFO - 成功插入 8 条分析结果
+2025-07-11 17:30:05,671 - INFO - 视频 【独家采访】美股投资网CEO 硅谷创业故事 打造全球首款AI智能体，全天候盯盘工具 TSLA NVDA 分析完成，共 8 条结果
+2025-07-11 17:30:35,749 - INFO - 视频 前所未有！散户买爆美股，三大危机信号已亮起！TSLA NVDA 已分析过，跳过
+2025-07-11 17:30:35,750 - INFO - 频道 @TradesMax 成功分析 2/2 个视频
+2025-07-11 17:30:36,755 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-11 17:30:36,758 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-11 17:30:36,759 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-11 17:30:37,848 - INFO - 找到 50 个视频
+2025-07-11 17:30:37,848 - INFO - 获取视频: 2025下半年降息，必买3支股票！提前布局
+2025-07-11 17:30:37,849 - INFO - 过滤后取 1 个最新视频
+2025-07-11 17:30:37,953 - INFO - 视频已存储到数据库: 2025下半年降息，必买3支股票！提前布局
+2025-07-11 17:30:37,953 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-07-11 17:30:37,967 - INFO - 开始分析视频: 2025下半年降息，必买3支股票！提前布局
+2025-07-11 17:30:37,967 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:31:30,583 - INFO - 视频分析完成
+2025-07-11 17:31:30,586 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-11 17:31:30,745 - INFO - 成功插入 6 条分析结果
+2025-07-11 17:31:30,745 - INFO - 视频 2025下半年降息，必买3支股票！提前布局 分析完成，共 6 条结果
+2025-07-11 17:32:00,749 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-07-11 17:32:01,757 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-11 17:32:01,760 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-11 17:32:01,760 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-11 17:32:02,392 - INFO - 找到 50 个视频
+2025-07-11 17:32:02,393 - INFO - 过滤后取 0 个最新视频
+2025-07-11 17:32:02,394 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-07-11 17:32:03,397 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-07-11 17:32:03,399 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-07-11 17:32:03,400 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-07-11 17:32:04,072 - INFO - 找到 50 个视频
+2025-07-11 17:32:04,073 - INFO - 获取视频: 无视关税利空！市场是否太自满？交易变盘在即；降息大计，川普要忠诚主席；特斯拉扩张无人驾驶；OpenAI对谷歌宣战！军方入股稀土，MP暴涨50%；亚马逊Prime Day滑铁卢
+2025-07-11 17:32:04,073 - INFO - 过滤后取 1 个最新视频
+2025-07-11 17:32:04,213 - INFO - 视频已存储到数据库: 无视关税利空！市场是否太自满？交易变盘在即；降息大计，川普要忠诚主席；特斯拉扩张无人驾驶；OpenAI对谷歌宣战！军方入股稀土，MP暴涨50%；亚马逊Prime Day滑铁卢
+2025-07-11 17:32:04,213 - INFO - 频道 @MeiTouNews 找到 1 个视频
+2025-07-11 17:32:04,280 - INFO - 开始分析视频: 无视关税利空！市场是否太自满？交易变盘在即；降息大计，川普要忠诚主席；特斯拉扩张无人驾驶；OpenAI对谷歌宣战！军方入股稀土，MP暴涨50%；亚马逊Prime Day滑铁卢
+2025-07-11 17:32:04,281 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:32:52,217 - INFO - 视频分析完成
+2025-07-11 17:32:52,218 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-11 17:32:52,428 - INFO - 成功插入 8 条分析结果
+2025-07-11 17:32:52,428 - INFO - 视频 无视关税利空！市场是否太自满？交易变盘在即；降息大计，川普要忠诚主席；特斯拉扩张无人驾驶；OpenAI对谷歌宣战！军方入股稀土，MP暴涨50%；亚马逊Prime Day滑铁卢 分析完成，共 8 条结果
+2025-07-11 17:33:22,434 - INFO - 频道 @MeiTouNews 成功分析 1/1 个视频
+2025-07-11 17:33:23,439 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-07-11 17:33:23,442 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-07-11 17:33:23,443 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-07-11 17:33:23,816 - INFO - 找到 50 个视频
+2025-07-11 17:33:23,817 - INFO - 获取视频: Ranking Strangers Incomes!
+2025-07-11 17:33:23,817 - INFO - 获取视频: The Stradman's $2 Million Car Collection
+2025-07-11 17:33:23,817 - INFO - 获取视频: Why Lamborghini Is Better Than Ferrari
+2025-07-11 17:33:23,818 - INFO - 过滤后取 3 个最新视频
+2025-07-11 17:33:23,909 - INFO - 视频已存储到数据库: Ranking Strangers Incomes!
+2025-07-11 17:33:23,913 - INFO - 视频 https://www.youtube.com/watch?v=lTkoV7NakFI 已存在，跳过视频信息存储
+2025-07-11 17:33:23,913 - INFO - 视频已存储到数据库: The Stradman's $2 Million Car Collection
+2025-07-11 17:33:23,916 - INFO - 视频 https://www.youtube.com/watch?v=uyytGIw3LFs 已存在，跳过视频信息存储
+2025-07-11 17:33:23,916 - INFO - 视频已存储到数据库: Why Lamborghini Is Better Than Ferrari
+2025-07-11 17:33:23,916 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-07-11 17:33:23,977 - INFO - 开始分析视频: Ranking Strangers Incomes!
+2025-07-11 17:33:23,977 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:33:46,205 - INFO - 视频分析完成
+2025-07-11 17:33:46,207 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-11 17:33:46,207 - WARNING - 解析结果为空列表
+2025-07-11 17:33:46,207 - WARNING - 视频 Ranking Strangers Incomes! 没有有效的分析结果
+2025-07-11 17:33:46,207 - WARNING - 视频 Ranking Strangers Incomes! 没有有效的分析结果
+2025-07-11 17:33:46,312 - INFO - 开始分析视频: The Stradman's $2 Million Car Collection
+2025-07-11 17:33:46,312 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:33:58,991 - INFO - 视频分析完成
+2025-07-11 17:33:58,992 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-11 17:33:58,992 - WARNING - 解析结果为空列表
+2025-07-11 17:33:58,992 - WARNING - 视频 The Stradman's $2 Million Car Collection 没有有效的分析结果
+2025-07-11 17:33:58,992 - WARNING - 视频 The Stradman's $2 Million Car Collection 没有有效的分析结果
+2025-07-11 17:33:59,082 - INFO - 视频 Why Lamborghini Is Better Than Ferrari 已分析过，跳过
+2025-07-11 17:33:59,082 - INFO - 频道 @GrahamStephan 成功分析 1/3 个视频
+2025-07-11 17:34:00,087 - INFO - 处理频道: @bellafinance (11/19)
+2025-07-11 17:34:00,088 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-07-11 17:34:00,088 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-07-11 17:34:00,827 - INFO - 找到 50 个视频
+2025-07-11 17:34:00,828 - INFO - 获取视频: 美股： 将再涨10%...？！
+2025-07-11 17:34:00,828 - INFO - 获取视频: 美股大爆发...炒完股票，炒期货...？全球新纪录！封神之路...! （二元风险？）
+2025-07-11 17:34:00,828 - INFO - 获取视频: 今天： 懂王再出“三大招”！接下来： 美股何去何从...？ #川普 #特朗普 #关税
+2025-07-11 17:34:00,829 - INFO - 过滤后取 3 个最新视频
+2025-07-11 17:34:00,974 - INFO - 视频已存储到数据库: 美股： 将再涨10%...？！
+2025-07-11 17:34:00,978 - INFO - 视频 https://www.youtube.com/watch?v=_nbOIiI1oUk 已存在，跳过视频信息存储
+2025-07-11 17:34:00,978 - INFO - 视频已存储到数据库: 美股大爆发...炒完股票，炒期货...？全球新纪录！封神之路...! （二元风险？）
+2025-07-11 17:34:00,981 - INFO - 视频 https://www.youtube.com/watch?v=aL2RwPaBIAI 已存在，跳过视频信息存储
+2025-07-11 17:34:00,982 - INFO - 视频已存储到数据库: 今天： 懂王再出“三大招”！接下来： 美股何去何从...？ #川普 #特朗普 #关税
+2025-07-11 17:34:00,982 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-07-11 17:34:00,996 - INFO - 开始分析视频: 美股： 将再涨10%...？！
+2025-07-11 17:34:00,997 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:35:04,217 - INFO - 视频分析完成
+2025-07-11 17:35:04,220 - INFO - 成功解析JSON，提取 12 条记录
+2025-07-11 17:35:04,575 - INFO - 成功插入 12 条分析结果
+2025-07-11 17:35:04,575 - INFO - 视频 美股： 将再涨10%...？！ 分析完成，共 12 条结果
+2025-07-11 17:35:34,683 - INFO - 视频 美股大爆发...炒完股票，炒期货...？全球新纪录！封神之路...! （二元风险？） 已分析过，跳过
+2025-07-11 17:35:34,703 - INFO - 视频 今天： 懂王再出“三大招”！接下来： 美股何去何从...？ #川普 #特朗普 #关税 已分析过，跳过
+2025-07-11 17:35:34,703 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-07-11 17:35:35,706 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-07-11 17:35:35,707 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-07-11 17:35:35,707 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-07-11 17:35:36,234 - INFO - 找到 50 个视频
+2025-07-11 17:35:36,235 - INFO - 获取视频: 新股介紹：未來十年一片光明的產業！現在買入「兩家」公司？
+2025-07-11 17:35:36,235 - INFO - 获取视频: 川普關稅二度來襲：逃命要緊？| SoFi重大利多消息！ | 馬斯克創「美國黨」
+2025-07-11 17:35:36,235 - INFO - 过滤后取 2 个最新视频
+2025-07-11 17:35:36,295 - INFO - 视频已存储到数据库: 新股介紹：未來十年一片光明的產業！現在買入「兩家」公司？
+2025-07-11 17:35:36,299 - INFO - 视频 https://www.youtube.com/watch?v=fw75Xeu8kAs 已存在，跳过视频信息存储
+2025-07-11 17:35:36,299 - INFO - 视频已存储到数据库: 川普關稅二度來襲：逃命要緊？| SoFi重大利多消息！ | 馬斯克創「美國黨」
+2025-07-11 17:35:36,299 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-07-11 17:35:36,316 - INFO - 开始分析视频: 新股介紹：未來十年一片光明的產業！現在買入「兩家」公司？
+2025-07-11 17:35:36,316 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:36:55,953 - INFO - 视频分析完成
+2025-07-11 17:36:55,956 - INFO - 成功解析JSON，提取 16 条记录
+2025-07-11 17:36:56,360 - INFO - 成功插入 16 条分析结果
+2025-07-11 17:36:56,360 - INFO - 视频 新股介紹：未來十年一片光明的產業！現在買入「兩家」公司？ 分析完成，共 16 条结果
+2025-07-11 17:37:26,425 - INFO - 视频 川普關稅二度來襲：逃命要緊？| SoFi重大利多消息！ | 馬斯克創「美國黨」 已分析过，跳过
+2025-07-11 17:37:26,426 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-07-11 17:37:27,431 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-07-11 17:37:27,433 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-07-11 17:37:27,433 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-07-11 17:37:27,943 - INFO - 找到 50 个视频
+2025-07-11 17:37:27,943 - INFO - 获取视频: 1 Stock I Wouldn't Touch With a 10-Foot Pole! | #stockmarket #trading #stockmarkettips #stocks #plug
+2025-07-11 17:37:27,944 - INFO - 获取视频: Best AI Stocks to Buy? BigBear.ai Stock vs. SoundHound Stock | #bbai #bbaistock #sounstock #aistocks
+2025-07-11 17:37:27,944 - INFO - 获取视频: What's Going on With Rigetti Stock? | RGTI Stock Analysis | Quantum Computing Stocks
+2025-07-11 17:37:27,944 - INFO - 获取视频: HOOD Stock Update! | #stockmarket #bestgrowthstocks #stocks #investing #cryptocurrency #trading #ai
+2025-07-11 17:37:27,944 - INFO - 获取视频: Why Is Everyone Talking About Robinhood Stock? | HOOD Stock Analysis | Cryptocurrency | Bitcoin ETH
+2025-07-11 17:37:27,944 - INFO - 获取视频: Should You Sell Plug Power Stock After the Recent Share Price Increase? | PLUG Stock Analysis
+2025-07-11 17:37:27,944 - INFO - 获取视频: Why Is Everyone Talking About AST SpaceMobile Stock? | ASTS Stock Analysis
+2025-07-11 17:37:27,944 - INFO - 获取视频: RobinHood Stock Analysis | #stockmarket #investing #stocks #cryptocurrency #bitcoin #news #trading
+2025-07-11 17:37:27,945 - INFO - 获取视频: Tesla Stock is Crashing While Uber Stock is Soaring | #stockmarket #stocks #teslastock #tslastock
+2025-07-11 17:37:27,945 - INFO - 获取视频: Best Dividend Stock to Buy? | #stockmarket #investing #stocks #dividendinvesting #dividendstocks
+2025-07-11 17:37:27,945 - INFO - 获取视频: BigBear.ai Stock or SoundHoundAI Stock: Which is the Better AI Stock to Buy Now? | BBAI Stock | SOUN
+2025-07-11 17:37:27,945 - INFO - 获取视频: What's Going on With AST SpaceMobile Stock? | ASTS Stock Analysis
+2025-07-11 17:37:27,945 - INFO - 获取视频: Yielding 6.3%, Is Verizon a Better Dividend Stock to Buy? Or Should You Buy AT&T Stock Instead?
+2025-07-11 17:37:27,945 - INFO - 获取视频: What's Going on With Robinhood Stock? HOOD Stock Analysis
+2025-07-11 17:37:27,946 - INFO - 获取视频: Trump Massive Tariff News! | #trump #news #stockmarket #tariffs #investing #investing #crypto #stock
+2025-07-11 17:37:27,946 - INFO - 获取视频: Should Investors Buy ASML Stock B4 Earnings? | #asml #stockmarket #bestgrowthstock #aistocks #stocks
+2025-07-11 17:37:27,946 - INFO - 获取视频: Tesla Stock is Falling and Uber Stock is Soaring | TSLA Stock Analysis | UBER Stock Analysis
+2025-07-11 17:37:27,946 - INFO - 获取视频: Should You Buy ASML Stock Before July 16? | ASML Stock Analysis
+2025-07-11 17:37:27,946 - INFO - 获取视频: Oracle Stock Investors Need to See This! | #stockmarket #bestgrowthstocks #aistocks #investing #orcl
+2025-07-11 17:37:27,947 - INFO - 获取视频: Great News for Oracle Stock Investors! | ORCL Stock Analysis
+2025-07-11 17:37:27,947 - INFO - 过滤后取 20 个最新视频
+2025-07-11 17:37:28,037 - INFO - 视频已存储到数据库: 1 Stock I Wouldn't Touch With a 10-Foot Pole! | #stockmarket #trading #stockmarkettips #stocks #plug
+2025-07-11 17:37:28,042 - INFO - 视频已存储到数据库: Best AI Stocks to Buy? BigBear.ai Stock vs. SoundHound Stock | #bbai #bbaistock #sounstock #aistocks
+2025-07-11 17:37:28,046 - INFO - 视频已存储到数据库: What's Going on With Rigetti Stock? | RGTI Stock Analysis | Quantum Computing Stocks
+2025-07-11 17:37:28,049 - INFO - 视频已存储到数据库: HOOD Stock Update! | #stockmarket #bestgrowthstocks #stocks #investing #cryptocurrency #trading #ai
+2025-07-11 17:37:28,053 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Robinhood Stock? | HOOD Stock Analysis | Cryptocurrency | Bitcoin ETH
+2025-07-11 17:37:28,057 - INFO - 视频已存储到数据库: Should You Sell Plug Power Stock After the Recent Share Price Increase? | PLUG Stock Analysis
+2025-07-11 17:37:28,061 - INFO - 视频已存储到数据库: Why Is Everyone Talking About AST SpaceMobile Stock? | ASTS Stock Analysis
+2025-07-11 17:37:28,064 - INFO - 视频 https://www.youtube.com/watch?v=Aq6yP3su-uI 已存在，跳过视频信息存储
+2025-07-11 17:37:28,065 - INFO - 视频已存储到数据库: RobinHood Stock Analysis | #stockmarket #investing #stocks #cryptocurrency #bitcoin #news #trading
+2025-07-11 17:37:28,068 - INFO - 视频 https://www.youtube.com/watch?v=VjORPzbSJx4 已存在，跳过视频信息存储
+2025-07-11 17:37:28,068 - INFO - 视频已存储到数据库: Tesla Stock is Crashing While Uber Stock is Soaring | #stockmarket #stocks #teslastock #tslastock
+2025-07-11 17:37:28,071 - INFO - 视频 https://www.youtube.com/watch?v=rJ8SnRzbWlA 已存在，跳过视频信息存储
+2025-07-11 17:37:28,071 - INFO - 视频已存储到数据库: Best Dividend Stock to Buy? | #stockmarket #investing #stocks #dividendinvesting #dividendstocks
+2025-07-11 17:37:28,074 - INFO - 视频 https://www.youtube.com/watch?v=cag2aXwb_jU 已存在，跳过视频信息存储
+2025-07-11 17:37:28,074 - INFO - 视频已存储到数据库: BigBear.ai Stock or SoundHoundAI Stock: Which is the Better AI Stock to Buy Now? | BBAI Stock | SOUN
+2025-07-11 17:37:28,078 - INFO - 视频 https://www.youtube.com/watch?v=XSV3qFb1OqE 已存在，跳过视频信息存储
+2025-07-11 17:37:28,079 - INFO - 视频已存储到数据库: What's Going on With AST SpaceMobile Stock? | ASTS Stock Analysis
+2025-07-11 17:37:28,082 - INFO - 视频 https://www.youtube.com/watch?v=QMPKXocY5Ic 已存在，跳过视频信息存储
+2025-07-11 17:37:28,082 - INFO - 视频已存储到数据库: Yielding 6.3%, Is Verizon a Better Dividend Stock to Buy? Or Should You Buy AT&T Stock Instead?
+2025-07-11 17:37:28,085 - INFO - 视频 https://www.youtube.com/watch?v=txHoLovBNA0 已存在，跳过视频信息存储
+2025-07-11 17:37:28,085 - INFO - 视频已存储到数据库: What's Going on With Robinhood Stock? HOOD Stock Analysis
+2025-07-11 17:37:28,087 - INFO - 视频 https://www.youtube.com/watch?v=uVM6qNh39Eo 已存在，跳过视频信息存储
+2025-07-11 17:37:28,088 - INFO - 视频已存储到数据库: Trump Massive Tariff News! | #trump #news #stockmarket #tariffs #investing #investing #crypto #stock
+2025-07-11 17:37:28,090 - INFO - 视频 https://www.youtube.com/watch?v=E3yX7N4C-zA 已存在，跳过视频信息存储
+2025-07-11 17:37:28,091 - INFO - 视频已存储到数据库: Should Investors Buy ASML Stock B4 Earnings? | #asml #stockmarket #bestgrowthstock #aistocks #stocks
+2025-07-11 17:37:28,094 - INFO - 视频 https://www.youtube.com/watch?v=9EICyfG1OaY 已存在，跳过视频信息存储
+2025-07-11 17:37:28,094 - INFO - 视频已存储到数据库: Tesla Stock is Falling and Uber Stock is Soaring | TSLA Stock Analysis | UBER Stock Analysis
+2025-07-11 17:37:28,097 - INFO - 视频 https://www.youtube.com/watch?v=aRiTrbWKtcc 已存在，跳过视频信息存储
+2025-07-11 17:37:28,097 - INFO - 视频已存储到数据库: Should You Buy ASML Stock Before July 16? | ASML Stock Analysis
+2025-07-11 17:37:28,101 - INFO - 视频 https://www.youtube.com/watch?v=hgxRNsCcDNA 已存在，跳过视频信息存储
+2025-07-11 17:37:28,102 - INFO - 视频已存储到数据库: Oracle Stock Investors Need to See This! | #stockmarket #bestgrowthstocks #aistocks #investing #orcl
+2025-07-11 17:37:28,105 - INFO - 视频 https://www.youtube.com/watch?v=GLJWPXKwlno 已存在，跳过视频信息存储
+2025-07-11 17:37:28,105 - INFO - 视频已存储到数据库: Great News for Oracle Stock Investors! | ORCL Stock Analysis
+2025-07-11 17:37:28,105 - INFO - 频道 @parkevtatevosiancfa9544 找到 20 个视频
+2025-07-11 17:37:28,121 - INFO - 开始分析视频: 1 Stock I Wouldn't Touch With a 10-Foot Pole! | #stockmarket #trading #stockmarkettips #stocks #plug
+2025-07-11 17:37:28,121 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:37:57,536 - INFO - 视频分析完成
+2025-07-11 17:37:57,537 - INFO - 成功解析JSON，提取 4 条记录
+2025-07-11 17:37:57,653 - INFO - 成功插入 4 条分析结果
+2025-07-11 17:37:57,653 - INFO - 视频 1 Stock I Wouldn't Touch With a 10-Foot Pole! | #stockmarket #trading #stockmarkettips #stocks #plug 分析完成，共 4 条结果
+2025-07-11 17:38:27,756 - INFO - 开始分析视频: Best AI Stocks to Buy? BigBear.ai Stock vs. SoundHound Stock | #bbai #bbaistock #sounstock #aistocks
+2025-07-11 17:38:27,756 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:39:19,275 - INFO - 视频分析完成
+2025-07-11 17:39:19,278 - INFO - 成功解析JSON，提取 9 条记录
+2025-07-11 17:39:19,579 - INFO - 成功插入 9 条分析结果
+2025-07-11 17:39:19,580 - INFO - 视频 Best AI Stocks to Buy? BigBear.ai Stock vs. SoundHound Stock | #bbai #bbaistock #sounstock #aistocks 分析完成，共 9 条结果
+2025-07-11 17:39:49,687 - INFO - 开始分析视频: What's Going on With Rigetti Stock? | RGTI Stock Analysis | Quantum Computing Stocks
+2025-07-11 17:39:49,687 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:40:43,091 - INFO - 视频分析完成
+2025-07-11 17:40:43,092 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-11 17:40:43,367 - INFO - 成功插入 5 条分析结果
+2025-07-11 17:40:43,368 - INFO - 视频 What's Going on With Rigetti Stock? | RGTI Stock Analysis | Quantum Computing Stocks 分析完成，共 5 条结果
+2025-07-11 17:41:13,488 - INFO - 开始分析视频: HOOD Stock Update! | #stockmarket #bestgrowthstocks #stocks #investing #cryptocurrency #trading #ai
+2025-07-11 17:41:13,488 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:41:41,605 - INFO - 视频分析完成
+2025-07-11 17:41:41,606 - INFO - 成功解析JSON，提取 5 条记录
+2025-07-11 17:41:41,884 - INFO - 成功插入 5 条分析结果
+2025-07-11 17:41:41,884 - INFO - 视频 HOOD Stock Update! | #stockmarket #bestgrowthstocks #stocks #investing #cryptocurrency #trading #ai 分析完成，共 5 条结果
+2025-07-11 17:42:12,011 - INFO - 开始分析视频: Why Is Everyone Talking About Robinhood Stock? | HOOD Stock Analysis | Cryptocurrency | Bitcoin ETH
+2025-07-11 17:42:12,011 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:42:56,130 - INFO - 视频分析完成
+2025-07-11 17:42:56,131 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-11 17:42:56,404 - INFO - 成功插入 6 条分析结果
+2025-07-11 17:42:56,405 - INFO - 视频 Why Is Everyone Talking About Robinhood Stock? | HOOD Stock Analysis | Cryptocurrency | Bitcoin ETH 分析完成，共 6 条结果
+2025-07-11 17:43:26,521 - INFO - 开始分析视频: Should You Sell Plug Power Stock After the Recent Share Price Increase? | PLUG Stock Analysis
+2025-07-11 17:43:26,521 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:43:59,642 - INFO - 视频分析完成
+2025-07-11 17:43:59,645 - INFO - 成功解析JSON，提取 9 条记录
+2025-07-11 17:43:59,955 - INFO - 成功插入 9 条分析结果
+2025-07-11 17:43:59,955 - INFO - 视频 Should You Sell Plug Power Stock After the Recent Share Price Increase? | PLUG Stock Analysis 分析完成，共 9 条结果
+2025-07-11 17:44:30,031 - INFO - 开始分析视频: Why Is Everyone Talking About AST SpaceMobile Stock? | ASTS Stock Analysis
+2025-07-11 17:44:30,031 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:45:01,803 - INFO - 视频分析完成
+2025-07-11 17:45:01,803 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-11 17:45:01,983 - INFO - 成功插入 8 条分析结果
+2025-07-11 17:45:01,983 - INFO - 视频 Why Is Everyone Talking About AST SpaceMobile Stock? | ASTS Stock Analysis 分析完成，共 8 条结果
+2025-07-11 17:45:32,030 - INFO - 视频 RobinHood Stock Analysis | #stockmarket #investing #stocks #cryptocurrency #bitcoin #news #trading 已分析过，跳过
+2025-07-11 17:45:32,054 - INFO - 视频 Tesla Stock is Crashing While Uber Stock is Soaring | #stockmarket #stocks #teslastock #tslastock 已分析过，跳过
+2025-07-11 17:45:32,072 - INFO - 视频 Best Dividend Stock to Buy? | #stockmarket #investing #stocks #dividendinvesting #dividendstocks 已分析过，跳过
+2025-07-11 17:45:32,087 - INFO - 视频 BigBear.ai Stock or SoundHoundAI Stock: Which is the Better AI Stock to Buy Now? | BBAI Stock | SOUN 已分析过，跳过
+2025-07-11 17:45:32,101 - INFO - 视频 What's Going on With AST SpaceMobile Stock? | ASTS Stock Analysis 已分析过，跳过
+2025-07-11 17:45:32,114 - INFO - 视频 Yielding 6.3%, Is Verizon a Better Dividend Stock to Buy? Or Should You Buy AT&T Stock Instead? 已分析过，跳过
+2025-07-11 17:45:32,127 - INFO - 视频 What's Going on With Robinhood Stock? HOOD Stock Analysis 已分析过，跳过
+2025-07-11 17:45:32,140 - INFO - 视频 Trump Massive Tariff News! | #trump #news #stockmarket #tariffs #investing #investing #crypto #stock 已分析过，跳过
+2025-07-11 17:45:32,153 - INFO - 视频 Should Investors Buy ASML Stock B4 Earnings? | #asml #stockmarket #bestgrowthstock #aistocks #stocks 已分析过，跳过
+2025-07-11 17:45:32,165 - INFO - 视频 Tesla Stock is Falling and Uber Stock is Soaring | TSLA Stock Analysis | UBER Stock Analysis 已分析过，跳过
+2025-07-11 17:45:32,179 - INFO - 视频 Should You Buy ASML Stock Before July 16? | ASML Stock Analysis 已分析过，跳过
+2025-07-11 17:45:32,192 - INFO - 视频 Oracle Stock Investors Need to See This! | #stockmarket #bestgrowthstocks #aistocks #investing #orcl 已分析过，跳过
+2025-07-11 17:45:32,204 - INFO - 视频 Great News for Oracle Stock Investors! | ORCL Stock Analysis 已分析过，跳过
+2025-07-11 17:45:32,204 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 20/20 个视频
+2025-07-11 17:45:33,214 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-07-11 17:45:33,215 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-07-11 17:45:33,215 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-11 17:45:38,662 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:45:38,662 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:45:48,671 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-11 17:45:50,031 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:45:50,032 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:10,040 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-11 17:46:10,580 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:10,581 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:10,581 - ERROR - 处理频道 @StockChartsTV 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:11,582 - INFO - 处理频道: @claytrader (14/19)
+2025-07-11 17:46:11,587 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-07-11 17:46:11,587 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-11 17:46:12,455 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:12,455 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:22,465 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-11 17:46:22,826 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:22,827 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:42,835 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-11 17:46:43,478 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:43,478 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:43,479 - ERROR - 处理频道 @claytrader 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:44,480 - INFO - 处理频道: @investorsbusinessdaily (14/19)
+2025-07-11 17:46:44,484 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-07-11 17:46:44,484 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-11 17:46:44,868 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:44,869 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:54,874 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-11 17:46:55,284 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:46:55,284 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:15,286 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-11 17:47:16,043 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:16,043 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:16,043 - ERROR - 处理频道 @investorsbusinessdaily 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:17,049 - INFO - 处理频道: @StockswithJosh (14/19)
+2025-07-11 17:47:17,052 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-07-11 17:47:17,053 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-11 17:47:17,462 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:17,462 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:27,466 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-11 17:47:27,892 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:27,892 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:47,901 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-11 17:47:48,303 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:48,304 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:48,304 - ERROR - 处理频道 @StockswithJosh 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:49,314 - INFO - 处理频道: @MarkRoussinCPA (14/19)
+2025-07-11 17:47:49,317 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-07-11 17:47:49,317 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-11 17:47:49,800 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:49,801 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:47:59,811 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-11 17:48:00,516 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:00,517 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:20,517 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-11 17:48:20,961 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:20,961 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:20,961 - ERROR - 处理频道 @MarkRoussinCPA 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:21,963 - INFO - 处理频道: @AverageJoeInvestor (14/19)
+2025-07-11 17:48:21,965 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-07-11 17:48:21,965 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-11 17:48:22,482 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:22,482 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:32,491 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-11 17:48:32,901 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:32,902 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:52,904 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-11 17:48:53,464 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:53,464 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:53,464 - ERROR - 处理频道 @AverageJoeInvestor 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-07-11 17:48:54,475 - INFO - 管道运行完成！成功处理 13/19 个频道
+2025-07-11 17:48:54,475 - INFO - YouTube视频分析完成
+2025-07-11 17:48:54,475 - INFO - 步骤2: 开始主分析...
+2025-07-11 17:48:54,479 - INFO - 数据库表初始化完成
+2025-07-11 17:48:54,480 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,480 - INFO - 主分析器初始化成功
+2025-07-11 17:48:54,596 - INFO - 开始主分析
+2025-07-11 17:48:54,597 - INFO - 时间范围: 2025-07-10 00:00:00 到 2025-07-11 23:59:59
+2025-07-11 17:48:54,597 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-11 17:48:54,691 - INFO - 获取到 35 条原始数据
+2025-07-11 17:48:54,691 - INFO - 开始并行分析 7 个股票，使用 9 个线程
+2025-07-11 17:48:54,691 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,692 - INFO - Gemini客户端初始化成功
+2025-07-11 17:48:54,692 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-11 17:48:54,693 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-11 17:48:54,693 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,693 - INFO - 开始分析股票 SPY 的主数据
+2025-07-11 17:48:54,694 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-11 17:48:54,694 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,694 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,695 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:48:54,695 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-11 17:49:04,521 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:04,521 - INFO - 股票 GOOGL 主分析完成
+2025-07-11 17:49:04,720 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:04,721 - INFO - 股票 AMZN 主分析完成
+2025-07-11 17:49:04,778 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-07-11 17:49:04,779 - INFO - 股票 GOOGL 分析完成，总分: -0.650
+2025-07-11 17:49:04,779 - INFO - 股票 GOOGL 处理成功
+2025-07-11 17:49:04,793 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-07-11 17:49:04,793 - INFO - 股票 AMZN 分析完成，总分: 0.000
+2025-07-11 17:49:04,793 - INFO - 股票 AMZN 处理成功
+2025-07-11 17:49:05,701 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:05,701 - INFO - 股票 AAPL 主分析完成
+2025-07-11 17:49:05,750 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-07-11 17:49:05,750 - INFO - 股票 AAPL 分析完成，总分: 0.600
+2025-07-11 17:49:05,750 - INFO - 股票 AAPL 处理成功
+2025-07-11 17:49:10,010 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:10,011 - INFO - 股票 QQQ 主分析完成
+2025-07-11 17:49:10,138 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-07-11 17:49:10,138 - INFO - 股票 QQQ 分析完成，总分: 0.720
+2025-07-11 17:49:10,138 - INFO - 股票 QQQ 处理成功
+2025-07-11 17:49:18,134 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:18,134 - INFO - 股票 NVDA 主分析完成
+2025-07-11 17:49:18,255 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-07-11 17:49:18,255 - INFO - 股票 NVDA 分析完成，总分: 0.550
+2025-07-11 17:49:18,255 - INFO - 股票 NVDA 处理成功
+2025-07-11 17:49:24,467 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:24,467 - INFO - 股票 TSLA 主分析完成
+2025-07-11 17:49:24,540 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-07-11 17:49:24,540 - INFO - 股票 TSLA 分析完成，总分: 0.130
+2025-07-11 17:49:24,540 - INFO - 股票 TSLA 处理成功
+2025-07-11 17:49:44,849 - INFO - 主分析JSON解析成功
+2025-07-11 17:49:44,851 - INFO - 股票 SPY 主分析完成
+2025-07-11 17:49:44,996 - INFO - 成功插入股票 SPY 的主分析结果
+2025-07-11 17:49:44,996 - INFO - 股票 SPY 分析完成，总分: 0.240
+2025-07-11 17:49:44,996 - INFO - 股票 SPY 处理成功
+2025-07-11 17:49:44,996 - INFO - 分析完成: 7/7 个股票成功处理
+2025-07-11 17:49:44,996 - INFO - 主分析完成！成功分析 7/7 个股票
+2025-07-11 17:49:44,996 - INFO - 主分析完成
+2025-07-11 17:49:44,996 - INFO - 步骤3: 生成结果报告...
+2025-07-11 17:49:45,060 - INFO - 结果已导出到文件: results/result_2025-07-11.txt
+2025-07-11 17:49:45,060 - INFO - 结果报告生成完成
+2025-07-11 17:49:45,060 - INFO - 每日自动分析流程完成！
