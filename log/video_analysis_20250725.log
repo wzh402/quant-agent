@@ -1,0 +1,748 @@
+2025-07-25 17:41:58,151 - INFO - 开始每日自动分析流程
+2025-07-25 17:41:58,151 - INFO - 步骤1: 开始YouTube视频分析...
+2025-07-25 17:41:58,154 - INFO - 数据库表初始化完成
+2025-07-25 17:41:58,155 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-07-25 17:41:58,157 - INFO - YouTube服务初始化成功
+2025-07-25 17:41:58,157 - INFO - Gemini客户端初始化成功
+2025-07-25 17:41:58,158 - INFO - YouTube Pipeline 初始化成功
+2025-07-25 17:41:58,226 - INFO - 开始分析时间范围: 2025-07-24 00:00:00 到 2025-07-25 23:59:59
+2025-07-25 17:41:58,226 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-07-25 17:41:58,227 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-07-25 17:41:58,227 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-07-25 17:41:59,005 - INFO - 找到 50 个视频
+2025-07-25 17:41:59,006 - INFO - 过滤后取 0 个最新视频
+2025-07-25 17:41:59,006 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-07-25 17:42:00,009 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-07-25 17:42:00,013 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-07-25 17:42:00,013 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-07-25 17:42:00,470 - INFO - 找到 50 个视频
+2025-07-25 17:42:00,471 - INFO - 获取视频: 美股：特斯拉、谷歌财报怎么说？【2025-07-23】
+2025-07-25 17:42:00,471 - INFO - 获取视频: 美股：六大门派围攻光明顶，CRCL暴跌。【2025-07-22】
+2025-07-25 17:42:00,471 - INFO - 过滤后取 2 个最新视频
+2025-07-25 17:42:00,567 - INFO - 视频 https://www.youtube.com/watch?v=_4gJaT-oIv0 已存在，跳过视频信息存储
+2025-07-25 17:42:00,567 - INFO - 视频已存储到数据库: 美股：特斯拉、谷歌财报怎么说？【2025-07-23】
+2025-07-25 17:42:00,571 - INFO - 视频 https://www.youtube.com/watch?v=cAHPMqOzgHc 已存在，跳过视频信息存储
+2025-07-25 17:42:00,571 - INFO - 视频已存储到数据库: 美股：六大门派围攻光明顶，CRCL暴跌。【2025-07-22】
+2025-07-25 17:42:00,571 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-07-25 17:42:00,652 - INFO - 视频 美股：特斯拉、谷歌财报怎么说？【2025-07-23】 已分析过，跳过
+2025-07-25 17:42:00,665 - INFO - 视频 美股：六大门派围攻光明顶，CRCL暴跌。【2025-07-22】 已分析过，跳过
+2025-07-25 17:42:00,665 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-07-25 17:42:01,670 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-07-25 17:42:01,672 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-07-25 17:42:01,672 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-07-25 17:42:02,018 - INFO - 找到 50 个视频
+2025-07-25 17:42:02,019 - INFO - 获取视频: 7月24日，特斯拉什么时候可以买回来？美股机会解读：英伟达，OKLO，SBET，FFAI，中概股，贝壳，美团，阿里，拼多多，DJT，苹果❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #大涨
+2025-07-25 17:42:02,019 - INFO - 获取视频: 7月23日，美股机会解读：英伟达，MRNA，OKLO，HIMS，SMR，QBTS，DJT，特斯拉，DPST，MSTR，甲骨文，RGTI，UPST，贝壳【10】❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-25 17:42:02,020 - INFO - 获取视频: 7月22日，美股机会解读英伟达，AMD，DJT，特斯拉，DPST，MSTR，COINBASE，RGTI，UPST，贝壳，CRCL，SBET【10分钟版】 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-25 17:42:02,020 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:42:02,148 - INFO - 视频已存储到数据库: 7月24日，特斯拉什么时候可以买回来？美股机会解读：英伟达，OKLO，SBET，FFAI，中概股，贝壳，美团，阿里，拼多多，DJT，苹果❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #大涨
+2025-07-25 17:42:02,151 - INFO - 视频 https://www.youtube.com/watch?v=hVI8_AfeIy4 已存在，跳过视频信息存储
+2025-07-25 17:42:02,151 - INFO - 视频已存储到数据库: 7月23日，美股机会解读：英伟达，MRNA，OKLO，HIMS，SMR，QBTS，DJT，特斯拉，DPST，MSTR，甲骨文，RGTI，UPST，贝壳【10】❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-25 17:42:02,157 - INFO - 视频 https://www.youtube.com/watch?v=IiPLm__6AM0 已存在，跳过视频信息存储
+2025-07-25 17:42:02,157 - INFO - 视频已存储到数据库: 7月22日，美股机会解读英伟达，AMD，DJT，特斯拉，DPST，MSTR，COINBASE，RGTI，UPST，贝壳，CRCL，SBET【10分钟版】 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-07-25 17:42:02,157 - INFO - 频道 @David_analyze_stock 找到 3 个视频
+2025-07-25 17:42:02,177 - INFO - 开始分析视频: 7月24日，特斯拉什么时候可以买回来？美股机会解读：英伟达，OKLO，SBET，FFAI，中概股，贝壳，美团，阿里，拼多多，DJT，苹果❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #大涨
+2025-07-25 17:42:02,181 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:44:04,901 - INFO - 视频分析完成
+2025-07-25 17:44:04,903 - INFO - 成功解析JSON，提取 28 条记录
+2025-07-25 17:44:05,651 - INFO - 成功插入 28 条分析结果
+2025-07-25 17:44:05,651 - INFO - 视频 7月24日，特斯拉什么时候可以买回来？美股机会解读：英伟达，OKLO，SBET，FFAI，中概股，贝壳，美团，阿里，拼多多，DJT，苹果❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #大涨 分析完成，共 28 条结果
+2025-07-25 17:44:35,791 - INFO - 视频 7月23日，美股机会解读：英伟达，MRNA，OKLO，HIMS，SMR，QBTS，DJT，特斯拉，DPST，MSTR，甲骨文，RGTI，UPST，贝壳【10】❤️➡️ #美股推荐2025 #英伟达股票 已分析过，跳过
+2025-07-25 17:44:35,811 - INFO - 视频 7月22日，美股机会解读英伟达，AMD，DJT，特斯拉，DPST，MSTR，COINBASE，RGTI，UPST，贝壳，CRCL，SBET【10分钟版】 ❤️➡️ #美股推荐2025 #英伟达股票 已分析过，跳过
+2025-07-25 17:44:35,812 - INFO - 频道 @David_analyze_stock 成功分析 3/3 个视频
+2025-07-25 17:44:36,817 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-07-25 17:44:36,817 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-07-25 17:44:36,817 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-07-25 17:44:37,238 - INFO - 找到 50 个视频
+2025-07-25 17:44:37,239 - INFO - 获取视频: 美股 GLJ：TSLA目标价19.05美元！准备上车！BRK欲收购CSX！INTC壮士断腕不算晚！AAL业绩逆风持续，期待2026！黄灯提醒：VIX期限结构陡峭！
+2025-07-25 17:44:37,239 - INFO - 获取视频: 美股 TSLA基本面确实带不动！GOOG稳健，搜索大增！ IBM接近高估回吐，ISRG加仓计划！美国最新AI政策框架要点！
+2025-07-25 17:44:37,240 - INFO - 获取视频: 美股 Big 7蹲下，493起来！LMT：抱歉，政府合同干亏了！TXN大幅回吐仍高估！DHI建商受大刺激飙升！提议免卖房资本利税！OPEN重现2021年挤压盛况！
+2025-07-25 17:44:37,240 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:44:37,317 - INFO - 视频已存储到数据库: 美股 GLJ：TSLA目标价19.05美元！准备上车！BRK欲收购CSX！INTC壮士断腕不算晚！AAL业绩逆风持续，期待2026！黄灯提醒：VIX期限结构陡峭！
+2025-07-25 17:44:37,322 - INFO - 视频 https://www.youtube.com/watch?v=zpi8qViqTuc 已存在，跳过视频信息存储
+2025-07-25 17:44:37,322 - INFO - 视频已存储到数据库: 美股 TSLA基本面确实带不动！GOOG稳健，搜索大增！ IBM接近高估回吐，ISRG加仓计划！美国最新AI政策框架要点！
+2025-07-25 17:44:37,326 - INFO - 视频 https://www.youtube.com/watch?v=mjg-_kCaZk8 已存在，跳过视频信息存储
+2025-07-25 17:44:37,326 - INFO - 视频已存储到数据库: 美股 Big 7蹲下，493起来！LMT：抱歉，政府合同干亏了！TXN大幅回吐仍高估！DHI建商受大刺激飙升！提议免卖房资本利税！OPEN重现2021年挤压盛况！
+2025-07-25 17:44:37,326 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-07-25 17:44:37,343 - INFO - 开始分析视频: 美股 GLJ：TSLA目标价19.05美元！准备上车！BRK欲收购CSX！INTC壮士断腕不算晚！AAL业绩逆风持续，期待2026！黄灯提醒：VIX期限结构陡峭！
+2025-07-25 17:44:37,344 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:45:33,325 - INFO - 视频分析完成
+2025-07-25 17:45:33,327 - INFO - 成功解析JSON，提取 14 条记录
+2025-07-25 17:45:33,796 - INFO - 成功插入 14 条分析结果
+2025-07-25 17:45:33,796 - INFO - 视频 美股 GLJ：TSLA目标价19.05美元！准备上车！BRK欲收购CSX！INTC壮士断腕不算晚！AAL业绩逆风持续，期待2026！黄灯提醒：VIX期限结构陡峭！ 分析完成，共 14 条结果
+2025-07-25 17:46:03,929 - INFO - 视频 美股 TSLA基本面确实带不动！GOOG稳健，搜索大增！ IBM接近高估回吐，ISRG加仓计划！美国最新AI政策框架要点！ 已分析过，跳过
+2025-07-25 17:46:03,950 - INFO - 视频 美股 Big 7蹲下，493起来！LMT：抱歉，政府合同干亏了！TXN大幅回吐仍高估！DHI建商受大刺激飙升！提议免卖房资本利税！OPEN重现2021年挤压盛况！ 已分析过，跳过
+2025-07-25 17:46:03,950 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-07-25 17:46:04,954 - INFO - 处理频道: @美股研究社 (5/19)
+2025-07-25 17:46:04,955 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-07-25 17:46:04,955 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-07-25 17:46:05,550 - INFO - 找到 50 个视频
+2025-07-25 17:46:05,550 - INFO - 获取视频: 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！
+2025-07-25 17:46:05,550 - INFO - 获取视频: 特朗普AI法案成上涨导火索，价值股开始轮番上涨行情，TSLA和GOOG交出了一份怎样的答卷？
+2025-07-25 17:46:05,550 - INFO - 获取视频: 星际之门资金来源成疑，NVDA的阶段性调整开始了，TSLA和GOOG财报能否拯救大盘？
+2025-07-25 17:46:05,551 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:46:05,608 - INFO - 视频已存储到数据库: 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！
+2025-07-25 17:46:05,612 - INFO - 视频 https://www.youtube.com/watch?v=dxj_Da4Hup0 已存在，跳过视频信息存储
+2025-07-25 17:46:05,612 - INFO - 视频已存储到数据库: 特朗普AI法案成上涨导火索，价值股开始轮番上涨行情，TSLA和GOOG交出了一份怎样的答卷？
+2025-07-25 17:46:05,617 - INFO - 视频 https://www.youtube.com/watch?v=63NjBzjw8X8 已存在，跳过视频信息存储
+2025-07-25 17:46:05,618 - INFO - 视频已存储到数据库: 星际之门资金来源成疑，NVDA的阶段性调整开始了，TSLA和GOOG财报能否拯救大盘？
+2025-07-25 17:46:05,618 - INFO - 频道 @美股研究社 找到 3 个视频
+2025-07-25 17:46:05,637 - INFO - 开始分析视频: 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！
+2025-07-25 17:46:05,637 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:48:10,002 - INFO - 视频分析完成
+2025-07-25 17:48:10,004 - ERROR - JSON解析失败，内容开头: [
+  {
+    "video_url": "https://www.youtube.com/watch?v=X7sxMAdNqnk",
+    "blogger_name": "@美股研究社",
+    "video_date": "2025-07-24 20:54:21",
+    "news_event": "标普500指数波动性极低，仅0.07%",
+    "news_event_da
+2025-07-25 17:48:10,005 - WARNING - 视频 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！ JSON解析失败，第 1 次尝试，准备重新分析
+2025-07-25 17:48:10,005 - INFO - 开始分析视频: 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！
+2025-07-25 17:48:10,005 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:49:40,774 - INFO - 视频分析完成
+2025-07-25 17:49:40,778 - INFO - 成功解析JSON，提取 27 条记录
+2025-07-25 17:49:41,407 - INFO - 成功插入 27 条分析结果
+2025-07-25 17:49:41,407 - INFO - 视频 三大指数走出分化行情，机构紧急抱紧超级巨头进行避险，美联储和特朗普的公开对决开始了！ 分析完成，共 27 条结果
+2025-07-25 17:50:11,472 - INFO - 视频 特朗普AI法案成上涨导火索，价值股开始轮番上涨行情，TSLA和GOOG交出了一份怎样的答卷？ 已分析过，跳过
+2025-07-25 17:50:11,488 - INFO - 视频 星际之门资金来源成疑，NVDA的阶段性调整开始了，TSLA和GOOG财报能否拯救大盘？ 已分析过，跳过
+2025-07-25 17:50:11,488 - INFO - 频道 @美股研究社 成功分析 3/3 个视频
+2025-07-25 17:50:12,492 - INFO - 处理频道: @TradesMax (6/19)
+2025-07-25 17:50:12,492 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-07-25 17:50:12,492 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-07-25 17:50:13,046 - INFO - 找到 50 个视频
+2025-07-25 17:50:13,047 - INFO - 获取视频: 美股 2025年最强科技股上市，设计软件独角兽Figma深度分析！会是下一个CRCL吗？
+2025-07-25 17:50:13,047 - INFO - 过滤后取 1 个最新视频
+2025-07-25 17:50:13,109 - INFO - 视频已存储到数据库: 美股 2025年最强科技股上市，设计软件独角兽Figma深度分析！会是下一个CRCL吗？
+2025-07-25 17:50:13,109 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-07-25 17:50:13,126 - INFO - 开始分析视频: 美股 2025年最强科技股上市，设计软件独角兽Figma深度分析！会是下一个CRCL吗？
+2025-07-25 17:50:13,126 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:51:16,794 - INFO - 视频分析完成
+2025-07-25 17:51:16,798 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-25 17:51:17,317 - INFO - 成功插入 20 条分析结果
+2025-07-25 17:51:17,317 - INFO - 视频 美股 2025年最强科技股上市，设计软件独角兽Figma深度分析！会是下一个CRCL吗？ 分析完成，共 20 条结果
+2025-07-25 17:51:47,322 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-07-25 17:51:48,326 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-07-25 17:51:48,328 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-07-25 17:51:48,328 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-07-25 17:51:48,653 - INFO - 找到 50 个视频
+2025-07-25 17:51:48,653 - INFO - 获取视频: 特斯拉财报稀烂，谷歌业绩88分！接下来如何操作？
+2025-07-25 17:51:48,654 - INFO - 过滤后取 1 个最新视频
+2025-07-25 17:51:48,721 - INFO - 视频 https://www.youtube.com/watch?v=gheaJmMjLDs 已存在，跳过视频信息存储
+2025-07-25 17:51:48,722 - INFO - 视频已存储到数据库: 特斯拉财报稀烂，谷歌业绩88分！接下来如何操作？
+2025-07-25 17:51:48,722 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-07-25 17:51:48,761 - INFO - 视频 特斯拉财报稀烂，谷歌业绩88分！接下来如何操作？ 已分析过，跳过
+2025-07-25 17:51:48,761 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-07-25 17:51:49,766 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-07-25 17:51:49,767 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-07-25 17:51:49,767 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-07-25 17:51:50,117 - INFO - 找到 50 个视频
+2025-07-25 17:51:50,118 - INFO - 过滤后取 0 个最新视频
+2025-07-25 17:51:50,119 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-07-25 17:51:51,122 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-07-25 17:51:51,123 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-07-25 17:51:51,123 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-07-25 17:51:51,541 - INFO - 找到 50 个视频
+2025-07-25 17:51:51,541 - INFO - 获取视频: 市场回撤在即？顶级机构提醒上对冲！川普参观美联储，鲍威尔表情精彩；用投资换关税，韩国学日本模式；英特尔拒绝“空头支票”，经济蓄势待发！
+2025-07-25 17:51:51,541 - INFO - 获取视频: 美日协议达成，日本全面妥协，开放汽车、大米市场！欧盟接受15%关税，协议即将达成？马斯克聚焦未来愿景，投资者不买账；谷歌全线超预期，错判反思
+2025-07-25 17:51:51,542 - INFO - 获取视频: 大资金看涨是因为川普？最多头策略师预测，标普500年底7000，大科技还能涨！关税为什么对经济影响这么小？苹果向欧盟妥协，Meta反倒拒绝
+2025-07-25 17:51:51,542 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:51:51,584 - INFO - 视频已存储到数据库: 市场回撤在即？顶级机构提醒上对冲！川普参观美联储，鲍威尔表情精彩；用投资换关税，韩国学日本模式；英特尔拒绝“空头支票”，经济蓄势待发！
+2025-07-25 17:51:51,588 - INFO - 视频 https://www.youtube.com/watch?v=QehWLj0N948 已存在，跳过视频信息存储
+2025-07-25 17:51:51,588 - INFO - 视频已存储到数据库: 美日协议达成，日本全面妥协，开放汽车、大米市场！欧盟接受15%关税，协议即将达成？马斯克聚焦未来愿景，投资者不买账；谷歌全线超预期，错判反思
+2025-07-25 17:51:51,594 - INFO - 视频 https://www.youtube.com/watch?v=G_Nb8ylvalU 已存在，跳过视频信息存储
+2025-07-25 17:51:51,594 - INFO - 视频已存储到数据库: 大资金看涨是因为川普？最多头策略师预测，标普500年底7000，大科技还能涨！关税为什么对经济影响这么小？苹果向欧盟妥协，Meta反倒拒绝
+2025-07-25 17:51:51,594 - INFO - 频道 @MeiTouNews 找到 3 个视频
+2025-07-25 17:51:51,611 - INFO - 开始分析视频: 市场回撤在即？顶级机构提醒上对冲！川普参观美联储，鲍威尔表情精彩；用投资换关税，韩国学日本模式；英特尔拒绝“空头支票”，经济蓄势待发！
+2025-07-25 17:51:51,611 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:53:14,474 - INFO - 视频分析完成
+2025-07-25 17:53:14,476 - INFO - 成功解析JSON，提取 15 条记录
+2025-07-25 17:53:14,844 - INFO - 成功插入 15 条分析结果
+2025-07-25 17:53:14,845 - INFO - 视频 市场回撤在即？顶级机构提醒上对冲！川普参观美联储，鲍威尔表情精彩；用投资换关税，韩国学日本模式；英特尔拒绝“空头支票”，经济蓄势待发！ 分析完成，共 15 条结果
+2025-07-25 17:53:44,874 - INFO - 视频 美日协议达成，日本全面妥协，开放汽车、大米市场！欧盟接受15%关税，协议即将达成？马斯克聚焦未来愿景，投资者不买账；谷歌全线超预期，错判反思 已分析过，跳过
+2025-07-25 17:53:44,892 - INFO - 视频 大资金看涨是因为川普？最多头策略师预测，标普500年底7000，大科技还能涨！关税为什么对经济影响这么小？苹果向欧盟妥协，Meta反倒拒绝 已分析过，跳过
+2025-07-25 17:53:44,892 - INFO - 频道 @MeiTouNews 成功分析 3/3 个视频
+2025-07-25 17:53:45,901 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-07-25 17:53:45,902 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-07-25 17:53:45,902 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-07-25 17:53:46,454 - INFO - 找到 50 个视频
+2025-07-25 17:53:46,454 - INFO - 获取视频: The Problem With Caleb Hammer
+2025-07-25 17:53:46,454 - INFO - 获取视频: This One Trick Finds Cheaper Prices!
+2025-07-25 17:53:46,454 - INFO - 获取视频: MrBeast Dropped Out of College Then Retired His Mom
+2025-07-25 17:53:46,455 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:53:46,489 - INFO - 视频已存储到数据库: The Problem With Caleb Hammer
+2025-07-25 17:53:46,493 - INFO - 视频 https://www.youtube.com/watch?v=U1pcp73dQnk 已存在，跳过视频信息存储
+2025-07-25 17:53:46,493 - INFO - 视频已存储到数据库: This One Trick Finds Cheaper Prices!
+2025-07-25 17:53:46,497 - INFO - 视频 https://www.youtube.com/watch?v=a0T6V6EscC0 已存在，跳过视频信息存储
+2025-07-25 17:53:46,497 - INFO - 视频已存储到数据库: MrBeast Dropped Out of College Then Retired His Mom
+2025-07-25 17:53:46,497 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-07-25 17:53:46,513 - INFO - 开始分析视频: The Problem With Caleb Hammer
+2025-07-25 17:53:46,513 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:54:06,230 - INFO - 视频分析完成
+2025-07-25 17:54:06,231 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-25 17:54:06,278 - INFO - 成功插入 1 条分析结果
+2025-07-25 17:54:06,278 - INFO - 视频 The Problem With Caleb Hammer 分析完成，共 1 条结果
+2025-07-25 17:54:36,414 - INFO - 开始分析视频: This One Trick Finds Cheaper Prices!
+2025-07-25 17:54:36,415 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:54:49,195 - INFO - 视频分析完成
+2025-07-25 17:54:49,195 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-25 17:54:49,195 - WARNING - 解析结果为空列表
+2025-07-25 17:54:49,195 - WARNING - 视频 This One Trick Finds Cheaper Prices! 没有有效的分析结果
+2025-07-25 17:54:49,195 - WARNING - 视频 This One Trick Finds Cheaper Prices! 没有有效的分析结果
+2025-07-25 17:54:49,281 - INFO - 开始分析视频: MrBeast Dropped Out of College Then Retired His Mom
+2025-07-25 17:54:49,281 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:55:07,836 - INFO - 视频分析完成
+2025-07-25 17:55:07,838 - INFO - 成功解析JSON，提取 0 条记录
+2025-07-25 17:55:07,838 - WARNING - 解析结果为空列表
+2025-07-25 17:55:07,838 - WARNING - 视频 MrBeast Dropped Out of College Then Retired His Mom 没有有效的分析结果
+2025-07-25 17:55:07,838 - WARNING - 视频 MrBeast Dropped Out of College Then Retired His Mom 没有有效的分析结果
+2025-07-25 17:55:07,838 - INFO - 频道 @GrahamStephan 成功分析 1/3 个视频
+2025-07-25 17:55:08,848 - INFO - 处理频道: @bellafinance (11/19)
+2025-07-25 17:55:08,851 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-07-25 17:55:08,851 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-07-25 17:55:09,426 - INFO - 找到 50 个视频
+2025-07-25 17:55:09,427 - INFO - 获取视频: 今天：历史性一幕！财报分析： TESLA，谷歌 ...
+2025-07-25 17:55:09,427 - INFO - 获取视频: 美股：重磅利好！
+2025-07-25 17:55:09,427 - INFO - 获取视频: 联储主席，重磅发声！个人核心持股： 谷歌解读...机构最新预测...
+2025-07-25 17:55:09,428 - INFO - 过滤后取 3 个最新视频
+2025-07-25 17:55:09,664 - INFO - 视频已存储到数据库: 今天：历史性一幕！财报分析： TESLA，谷歌 ...
+2025-07-25 17:55:09,668 - INFO - 视频 https://www.youtube.com/watch?v=c8bHS_DxPkg 已存在，跳过视频信息存储
+2025-07-25 17:55:09,668 - INFO - 视频已存储到数据库: 美股：重磅利好！
+2025-07-25 17:55:09,672 - INFO - 视频 https://www.youtube.com/watch?v=RR6PhbUmEEI 已存在，跳过视频信息存储
+2025-07-25 17:55:09,672 - INFO - 视频已存储到数据库: 联储主席，重磅发声！个人核心持股： 谷歌解读...机构最新预测...
+2025-07-25 17:55:09,672 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-07-25 17:55:09,740 - INFO - 开始分析视频: 今天：历史性一幕！财报分析： TESLA，谷歌 ...
+2025-07-25 17:55:09,740 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:56:31,458 - INFO - 视频分析完成
+2025-07-25 17:56:31,460 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-25 17:56:31,867 - INFO - 成功插入 20 条分析结果
+2025-07-25 17:56:31,868 - INFO - 视频 今天：历史性一幕！财报分析： TESLA，谷歌 ... 分析完成，共 20 条结果
+2025-07-25 17:57:01,890 - INFO - 视频 美股：重磅利好！ 已分析过，跳过
+2025-07-25 17:57:01,909 - INFO - 视频 联储主席，重磅发声！个人核心持股： 谷歌解读...机构最新预测... 已分析过，跳过
+2025-07-25 17:57:01,909 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-07-25 17:57:02,920 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-07-25 17:57:02,920 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-07-25 17:57:02,920 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-07-25 17:57:03,439 - INFO - 找到 50 个视频
+2025-07-25 17:57:03,440 - INFO - 获取视频: Fiserv罕見暴跌20%：絕佳買點？ | Google財報：遲早被AI取代...要確定欸！
+2025-07-25 17:57:03,440 - INFO - 获取视频: 健保業關鍵一週：重要投資觀念講解 | Google&Tesla財報預測 | Grab大漲10%
+2025-07-25 17:57:03,441 - INFO - 过滤后取 2 个最新视频
+2025-07-25 17:57:03,475 - INFO - 视频已存储到数据库: Fiserv罕見暴跌20%：絕佳買點？ | Google財報：遲早被AI取代...要確定欸！
+2025-07-25 17:57:03,479 - INFO - 视频 https://www.youtube.com/watch?v=JNvT_G2jXZ4 已存在，跳过视频信息存储
+2025-07-25 17:57:03,480 - INFO - 视频已存储到数据库: 健保業關鍵一週：重要投資觀念講解 | Google&Tesla財報預測 | Grab大漲10%
+2025-07-25 17:57:03,480 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-07-25 17:57:03,496 - INFO - 开始分析视频: Fiserv罕見暴跌20%：絕佳買點？ | Google財報：遲早被AI取代...要確定欸！
+2025-07-25 17:57:03,496 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:58:20,245 - INFO - 视频分析完成
+2025-07-25 17:58:20,248 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-25 17:58:20,636 - INFO - 成功插入 8 条分析结果
+2025-07-25 17:58:20,636 - INFO - 视频 Fiserv罕見暴跌20%：絕佳買點？ | Google財報：遲早被AI取代...要確定欸！ 分析完成，共 8 条结果
+2025-07-25 17:58:50,668 - INFO - 视频 健保業關鍵一週：重要投資觀念講解 | Google&Tesla財報預測 | Grab大漲10% 已分析过，跳过
+2025-07-25 17:58:50,669 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-07-25 17:58:51,678 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-07-25 17:58:51,680 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-07-25 17:58:51,680 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-07-25 17:58:52,654 - INFO - 找到 50 个视频
+2025-07-25 17:58:52,656 - INFO - 获取视频: Opendoor Stock Huge News! | #stockmarket #news #crypto #trading #bitcoin #btc #stocks #memestocks
+2025-07-25 17:58:52,656 - INFO - 获取视频: Tesla Stock Falls After Profit Crash! | #stockmarket #crypto #news #trading #teslastock #tsla #tesla
+2025-07-25 17:58:52,656 - INFO - 获取视频: Google an Undervalued Growth Stock to Buy Now? | #stockmarket #crypto #news #trading #stocks #btc
+2025-07-25 17:58:52,656 - INFO - 获取视频: Palantir Stock Prediction for 2026! | #stockmarket #crypto #news #pltr #pltrstock #palantirstock
+2025-07-25 17:58:52,657 - INFO - 获取视频: Should You Buy Tesla Stock on the Dip? | TSLA Stock Analysis | Tesla Earnings Review by CFA
+2025-07-25 17:58:52,657 - INFO - 获取视频: Is Alphabet Still 1 of the Best Stocks to Buy Now? | GOOG Analysis | Google Earnings Analysis by CFA
+2025-07-25 17:58:52,657 - INFO - 获取视频: My Palantir Stock Price Prediction for 2026! | PLTR Stock Prediction | Palantir Stock Prediction
+2025-07-25 17:58:52,657 - INFO - 获取视频: Opendoor Stock Investors Need to Know This! | OPEN Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: Massive News for Taiwan Semiconductor Stock Investors! | TSM Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: 1 Undervalued AI Stock to Buy Now! | #stockmarket #trading #cryptocurrency #investing #crypto #btc
+2025-07-25 17:58:52,657 - INFO - 获取视频: Buy Microsoft Stock Now? | #stockmarket #trading #cryptocurrency #investing #crypto #bitcoin #stocks
+2025-07-25 17:58:52,657 - INFO - 获取视频: Taiwan Semiconductor is Decreasing its Biggest Risk | #stockmarket #trading #investing #crypto #news
+2025-07-25 17:58:52,657 - INFO - 获取视频: You Won't Believe My Tesla Stock Prediction! | #tslastock #teslastock #tslaprediction #stockmarket
+2025-07-25 17:58:52,657 - INFO - 获取视频: My Tesla Stock Price Prediction for 2026! | TSLA Stock Prediction | Tesla Stock Prediction
+2025-07-25 17:58:52,657 - INFO - 获取视频: Why Is Everyone Talking About Opendoor Stock? | OPEN Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: I'm Downgrading Taiwan Semiconductor Stock | TSM Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: Should You Buy Microsoft Stock Before July 30? | MSFT Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: Should Investors Buy Qualcomm Stock Before Jul 30? | QCOM Stock Analysis
+2025-07-25 17:58:52,657 - INFO - 获取视频: Huge News for ASML Stock Investors! | #stockmarket #trading #cryptocurrency #investing #crypto #asml
+2025-07-25 17:58:52,657 - INFO - 获取视频: Buy Opendoor Stock Now? | #stockmarket #trading #investing #cryptocurrency #crypto #stocks #invest
+2025-07-25 17:58:52,657 - INFO - 获取视频: Buy BigBear.ai Stock Now? | #bbai #bbaistock #bitcoin #investing #cryptocurrency #trading #stocks
+2025-07-25 17:58:52,657 - INFO - 获取视频: Why Is Opendoor Stock Soaring and is it a Buying Opportunity? | OPEN Stock Analysis
+2025-07-25 17:58:52,658 - INFO - 获取视频: Massive News for ASML Stock Investors! | ASML Stock Analysis
+2025-07-25 17:58:52,658 - INFO - 获取视频: Should You Buy BigBear.ai Stock Before August 11? | BBAI Stock Analysis | BigBear Stock Analysis
+2025-07-25 17:58:52,658 - INFO - 过滤后取 24 个最新视频
+2025-07-25 17:58:52,690 - INFO - 视频已存储到数据库: Opendoor Stock Huge News! | #stockmarket #news #crypto #trading #bitcoin #btc #stocks #memestocks
+2025-07-25 17:58:52,695 - INFO - 视频已存储到数据库: Tesla Stock Falls After Profit Crash! | #stockmarket #crypto #news #trading #teslastock #tsla #tesla
+2025-07-25 17:58:52,700 - INFO - 视频已存储到数据库: Google an Undervalued Growth Stock to Buy Now? | #stockmarket #crypto #news #trading #stocks #btc
+2025-07-25 17:58:52,705 - INFO - 视频已存储到数据库: Palantir Stock Prediction for 2026! | #stockmarket #crypto #news #pltr #pltrstock #palantirstock
+2025-07-25 17:58:52,709 - INFO - 视频已存储到数据库: Should You Buy Tesla Stock on the Dip? | TSLA Stock Analysis | Tesla Earnings Review by CFA
+2025-07-25 17:58:52,715 - INFO - 视频已存储到数据库: Is Alphabet Still 1 of the Best Stocks to Buy Now? | GOOG Analysis | Google Earnings Analysis by CFA
+2025-07-25 17:58:52,726 - INFO - 视频已存储到数据库: My Palantir Stock Price Prediction for 2026! | PLTR Stock Prediction | Palantir Stock Prediction
+2025-07-25 17:58:52,732 - INFO - 视频已存储到数据库: Opendoor Stock Investors Need to Know This! | OPEN Stock Analysis
+2025-07-25 17:58:52,737 - INFO - 视频已存储到数据库: Massive News for Taiwan Semiconductor Stock Investors! | TSM Stock Analysis
+2025-07-25 17:58:52,741 - INFO - 视频 https://www.youtube.com/watch?v=dCh4ussKCW4 已存在，跳过视频信息存储
+2025-07-25 17:58:52,741 - INFO - 视频已存储到数据库: 1 Undervalued AI Stock to Buy Now! | #stockmarket #trading #cryptocurrency #investing #crypto #btc
+2025-07-25 17:58:52,745 - INFO - 视频 https://www.youtube.com/watch?v=wFCOiO0NW_E 已存在，跳过视频信息存储
+2025-07-25 17:58:52,745 - INFO - 视频已存储到数据库: Buy Microsoft Stock Now? | #stockmarket #trading #cryptocurrency #investing #crypto #bitcoin #stocks
+2025-07-25 17:58:52,748 - INFO - 视频 https://www.youtube.com/watch?v=078n7pbzyY0 已存在，跳过视频信息存储
+2025-07-25 17:58:52,749 - INFO - 视频已存储到数据库: Taiwan Semiconductor is Decreasing its Biggest Risk | #stockmarket #trading #investing #crypto #news
+2025-07-25 17:58:52,752 - INFO - 视频 https://www.youtube.com/watch?v=VLGxK-oUHvs 已存在，跳过视频信息存储
+2025-07-25 17:58:52,752 - INFO - 视频已存储到数据库: You Won't Believe My Tesla Stock Prediction! | #tslastock #teslastock #tslaprediction #stockmarket
+2025-07-25 17:58:52,755 - INFO - 视频 https://www.youtube.com/watch?v=o3bCtyiF9Rc 已存在，跳过视频信息存储
+2025-07-25 17:58:52,756 - INFO - 视频已存储到数据库: My Tesla Stock Price Prediction for 2026! | TSLA Stock Prediction | Tesla Stock Prediction
+2025-07-25 17:58:52,759 - INFO - 视频 https://www.youtube.com/watch?v=Gqnp1YMUbl8 已存在，跳过视频信息存储
+2025-07-25 17:58:52,759 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Opendoor Stock? | OPEN Stock Analysis
+2025-07-25 17:58:52,762 - INFO - 视频 https://www.youtube.com/watch?v=qSQ1F0OWLmg 已存在，跳过视频信息存储
+2025-07-25 17:58:52,763 - INFO - 视频已存储到数据库: I'm Downgrading Taiwan Semiconductor Stock | TSM Stock Analysis
+2025-07-25 17:58:52,766 - INFO - 视频 https://www.youtube.com/watch?v=8JMOBZ05Et0 已存在，跳过视频信息存储
+2025-07-25 17:58:52,766 - INFO - 视频已存储到数据库: Should You Buy Microsoft Stock Before July 30? | MSFT Stock Analysis
+2025-07-25 17:58:52,769 - INFO - 视频 https://www.youtube.com/watch?v=DW7Ym8smkv0 已存在，跳过视频信息存储
+2025-07-25 17:58:52,770 - INFO - 视频已存储到数据库: Should Investors Buy Qualcomm Stock Before Jul 30? | QCOM Stock Analysis
+2025-07-25 17:58:52,773 - INFO - 视频 https://www.youtube.com/watch?v=Zn3jhb8Qaa4 已存在，跳过视频信息存储
+2025-07-25 17:58:52,773 - INFO - 视频已存储到数据库: Huge News for ASML Stock Investors! | #stockmarket #trading #cryptocurrency #investing #crypto #asml
+2025-07-25 17:58:52,776 - INFO - 视频 https://www.youtube.com/watch?v=dZp3T2aCmEc 已存在，跳过视频信息存储
+2025-07-25 17:58:52,776 - INFO - 视频已存储到数据库: Buy Opendoor Stock Now? | #stockmarket #trading #investing #cryptocurrency #crypto #stocks #invest
+2025-07-25 17:58:52,780 - INFO - 视频 https://www.youtube.com/watch?v=NPDywckecq4 已存在，跳过视频信息存储
+2025-07-25 17:58:52,780 - INFO - 视频已存储到数据库: Buy BigBear.ai Stock Now? | #bbai #bbaistock #bitcoin #investing #cryptocurrency #trading #stocks
+2025-07-25 17:58:52,783 - INFO - 视频 https://www.youtube.com/watch?v=b-RImw_HNms 已存在，跳过视频信息存储
+2025-07-25 17:58:52,783 - INFO - 视频已存储到数据库: Why Is Opendoor Stock Soaring and is it a Buying Opportunity? | OPEN Stock Analysis
+2025-07-25 17:58:52,786 - INFO - 视频 https://www.youtube.com/watch?v=oYvFbbvtJac 已存在，跳过视频信息存储
+2025-07-25 17:58:52,786 - INFO - 视频已存储到数据库: Massive News for ASML Stock Investors! | ASML Stock Analysis
+2025-07-25 17:58:52,789 - INFO - 视频 https://www.youtube.com/watch?v=UBzC0hFdW8E 已存在，跳过视频信息存储
+2025-07-25 17:58:52,790 - INFO - 视频已存储到数据库: Should You Buy BigBear.ai Stock Before August 11? | BBAI Stock Analysis | BigBear Stock Analysis
+2025-07-25 17:58:52,790 - INFO - 频道 @parkevtatevosiancfa9544 找到 24 个视频
+2025-07-25 17:58:52,803 - INFO - 开始分析视频: Opendoor Stock Huge News! | #stockmarket #news #crypto #trading #bitcoin #btc #stocks #memestocks
+2025-07-25 17:58:52,803 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 17:59:12,743 - INFO - 视频分析完成
+2025-07-25 17:59:12,744 - INFO - 成功解析JSON，提取 3 条记录
+2025-07-25 17:59:12,875 - INFO - 成功插入 3 条分析结果
+2025-07-25 17:59:12,875 - INFO - 视频 Opendoor Stock Huge News! | #stockmarket #news #crypto #trading #bitcoin #btc #stocks #memestocks 分析完成，共 3 条结果
+2025-07-25 17:59:43,030 - INFO - 开始分析视频: Tesla Stock Falls After Profit Crash! | #stockmarket #crypto #news #trading #teslastock #tsla #tesla
+2025-07-25 17:59:43,030 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:00:07,505 - INFO - 视频分析完成
+2025-07-25 18:00:07,505 - INFO - 成功解析JSON，提取 3 条记录
+2025-07-25 18:00:07,805 - INFO - 成功插入 3 条分析结果
+2025-07-25 18:00:07,805 - INFO - 视频 Tesla Stock Falls After Profit Crash! | #stockmarket #crypto #news #trading #teslastock #tsla #tesla 分析完成，共 3 条结果
+2025-07-25 18:00:37,961 - INFO - 开始分析视频: Google an Undervalued Growth Stock to Buy Now? | #stockmarket #crypto #news #trading #stocks #btc
+2025-07-25 18:00:37,962 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:01:00,982 - INFO - 视频分析完成
+2025-07-25 18:01:00,984 - INFO - 成功解析JSON，提取 3 条记录
+2025-07-25 18:01:01,288 - INFO - 成功插入 3 条分析结果
+2025-07-25 18:01:01,288 - INFO - 视频 Google an Undervalued Growth Stock to Buy Now? | #stockmarket #crypto #news #trading #stocks #btc 分析完成，共 3 条结果
+2025-07-25 18:01:31,433 - INFO - 开始分析视频: Palantir Stock Prediction for 2026! | #stockmarket #crypto #news #pltr #pltrstock #palantirstock
+2025-07-25 18:01:31,433 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:02:07,009 - INFO - 视频分析完成
+2025-07-25 18:02:07,010 - INFO - 成功解析JSON，提取 3 条记录
+2025-07-25 18:02:07,315 - INFO - 成功插入 3 条分析结果
+2025-07-25 18:02:07,315 - INFO - 视频 Palantir Stock Prediction for 2026! | #stockmarket #crypto #news #pltr #pltrstock #palantirstock 分析完成，共 3 条结果
+2025-07-25 18:02:37,419 - INFO - 开始分析视频: Should You Buy Tesla Stock on the Dip? | TSLA Stock Analysis | Tesla Earnings Review by CFA
+2025-07-25 18:02:37,419 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:03:22,046 - INFO - 视频分析完成
+2025-07-25 18:03:22,048 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-25 18:03:22,377 - INFO - 成功插入 7 条分析结果
+2025-07-25 18:03:22,378 - INFO - 视频 Should You Buy Tesla Stock on the Dip? | TSLA Stock Analysis | Tesla Earnings Review by CFA 分析完成，共 7 条结果
+2025-07-25 18:03:52,515 - INFO - 开始分析视频: Is Alphabet Still 1 of the Best Stocks to Buy Now? | GOOG Analysis | Google Earnings Analysis by CFA
+2025-07-25 18:03:52,516 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:04:58,324 - INFO - 视频分析完成
+2025-07-25 18:04:58,325 - INFO - 成功解析JSON，提取 8 条记录
+2025-07-25 18:04:58,593 - INFO - 成功插入 8 条分析结果
+2025-07-25 18:04:58,593 - INFO - 视频 Is Alphabet Still 1 of the Best Stocks to Buy Now? | GOOG Analysis | Google Earnings Analysis by CFA 分析完成，共 8 条结果
+2025-07-25 18:05:28,625 - INFO - 开始分析视频: My Palantir Stock Price Prediction for 2026! | PLTR Stock Prediction | Palantir Stock Prediction
+2025-07-25 18:05:28,625 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:06:10,654 - INFO - 视频分析完成
+2025-07-25 18:06:10,655 - INFO - 成功解析JSON，提取 6 条记录
+2025-07-25 18:06:10,877 - INFO - 成功插入 6 条分析结果
+2025-07-25 18:06:10,877 - INFO - 视频 My Palantir Stock Price Prediction for 2026! | PLTR Stock Prediction | Palantir Stock Prediction 分析完成，共 6 条结果
+2025-07-25 18:06:40,908 - INFO - 开始分析视频: Opendoor Stock Investors Need to Know This! | OPEN Stock Analysis
+2025-07-25 18:06:40,908 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:07:19,742 - INFO - 视频分析完成
+2025-07-25 18:07:19,744 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-25 18:07:20,076 - INFO - 成功插入 7 条分析结果
+2025-07-25 18:07:20,076 - INFO - 视频 Opendoor Stock Investors Need to Know This! | OPEN Stock Analysis 分析完成，共 7 条结果
+2025-07-25 18:07:50,220 - INFO - 开始分析视频: Massive News for Taiwan Semiconductor Stock Investors! | TSM Stock Analysis
+2025-07-25 18:07:50,221 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:08:35,375 - INFO - 视频分析完成
+2025-07-25 18:08:35,377 - INFO - 成功解析JSON，提取 11 条记录
+2025-07-25 18:08:35,771 - INFO - 成功插入 11 条分析结果
+2025-07-25 18:08:35,772 - INFO - 视频 Massive News for Taiwan Semiconductor Stock Investors! | TSM Stock Analysis 分析完成，共 11 条结果
+2025-07-25 18:09:05,805 - INFO - 视频 1 Undervalued AI Stock to Buy Now! | #stockmarket #trading #cryptocurrency #investing #crypto #btc 已分析过，跳过
+2025-07-25 18:09:05,823 - INFO - 视频 Buy Microsoft Stock Now? | #stockmarket #trading #cryptocurrency #investing #crypto #bitcoin #stocks 已分析过，跳过
+2025-07-25 18:09:05,838 - INFO - 视频 Taiwan Semiconductor is Decreasing its Biggest Risk | #stockmarket #trading #investing #crypto #news 已分析过，跳过
+2025-07-25 18:09:05,854 - INFO - 视频 You Won't Believe My Tesla Stock Prediction! | #tslastock #teslastock #tslaprediction #stockmarket 已分析过，跳过
+2025-07-25 18:09:05,869 - INFO - 视频 My Tesla Stock Price Prediction for 2026! | TSLA Stock Prediction | Tesla Stock Prediction 已分析过，跳过
+2025-07-25 18:09:05,883 - INFO - 视频 Why Is Everyone Talking About Opendoor Stock? | OPEN Stock Analysis 已分析过，跳过
+2025-07-25 18:09:05,897 - INFO - 视频 I'm Downgrading Taiwan Semiconductor Stock | TSM Stock Analysis 已分析过，跳过
+2025-07-25 18:09:05,910 - INFO - 视频 Should You Buy Microsoft Stock Before July 30? | MSFT Stock Analysis 已分析过，跳过
+2025-07-25 18:09:05,923 - INFO - 视频 Should Investors Buy Qualcomm Stock Before Jul 30? | QCOM Stock Analysis 已分析过，跳过
+2025-07-25 18:09:05,937 - INFO - 视频 Huge News for ASML Stock Investors! | #stockmarket #trading #cryptocurrency #investing #crypto #asml 已分析过，跳过
+2025-07-25 18:09:05,950 - INFO - 视频 Buy Opendoor Stock Now? | #stockmarket #trading #investing #cryptocurrency #crypto #stocks #invest 已分析过，跳过
+2025-07-25 18:09:05,963 - INFO - 视频 Buy BigBear.ai Stock Now? | #bbai #bbaistock #bitcoin #investing #cryptocurrency #trading #stocks 已分析过，跳过
+2025-07-25 18:09:05,976 - INFO - 视频 Why Is Opendoor Stock Soaring and is it a Buying Opportunity? | OPEN Stock Analysis 已分析过，跳过
+2025-07-25 18:09:05,990 - INFO - 视频 Massive News for ASML Stock Investors! | ASML Stock Analysis 已分析过，跳过
+2025-07-25 18:09:06,003 - INFO - 视频 Should You Buy BigBear.ai Stock Before August 11? | BBAI Stock Analysis | BigBear Stock Analysis 已分析过，跳过
+2025-07-25 18:09:06,003 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 24/24 个视频
+2025-07-25 18:09:07,005 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-07-25 18:09:07,007 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-07-25 18:09:07,008 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-07-25 18:09:07,599 - INFO - 找到 50 个视频
+2025-07-25 18:09:07,600 - INFO - 获取视频: Momentum Leaders Are Rotating — Here’s How to Find Them
+2025-07-25 18:09:07,601 - INFO - 获取视频: Crazy, Crazy Markets! Are You Ok?
+2025-07-25 18:09:07,601 - INFO - 获取视频: A Wild Ride For The History Books: 2025 Mid-Year Recap + Outlook
+2025-07-25 18:09:07,601 - INFO - 过滤后取 3 个最新视频
+2025-07-25 18:09:07,635 - INFO - 视频已存储到数据库: Momentum Leaders Are Rotating — Here’s How to Find Them
+2025-07-25 18:09:07,639 - INFO - 视频 https://www.youtube.com/watch?v=qCT7BN9kmJ0 已存在，跳过视频信息存储
+2025-07-25 18:09:07,640 - INFO - 视频已存储到数据库: Crazy, Crazy Markets! Are You Ok?
+2025-07-25 18:09:07,643 - INFO - 视频 https://www.youtube.com/watch?v=oITcprRqne8 已存在，跳过视频信息存储
+2025-07-25 18:09:07,644 - INFO - 视频已存储到数据库: A Wild Ride For The History Books: 2025 Mid-Year Recap + Outlook
+2025-07-25 18:09:07,644 - INFO - 频道 @StockChartsTV 找到 3 个视频
+2025-07-25 18:09:07,660 - INFO - 开始分析视频: Momentum Leaders Are Rotating — Here’s How to Find Them
+2025-07-25 18:09:07,660 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:11:52,221 - INFO - 视频分析完成
+2025-07-25 18:11:52,223 - INFO - 成功解析JSON，提取 81 条记录
+2025-07-25 18:11:53,591 - INFO - 成功插入 81 条分析结果
+2025-07-25 18:11:53,592 - INFO - 视频 Momentum Leaders Are Rotating — Here’s How to Find Them 分析完成，共 81 条结果
+2025-07-25 18:12:23,730 - INFO - 视频 Crazy, Crazy Markets! Are You Ok? 已分析过，跳过
+2025-07-25 18:12:23,748 - INFO - 开始分析视频: A Wild Ride For The History Books: 2025 Mid-Year Recap + Outlook
+2025-07-25 18:12:23,748 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:15:31,370 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1215075) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-07-25 18:15:31,371 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1215075) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-07-25 18:15:31,371 - ERROR - 处理视频 A Wild Ride For The History Books: 2025 Mid-Year Recap + Outlook 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1215075) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-07-25 18:15:31,374 - INFO - 频道 @StockChartsTV 成功分析 2/3 个视频
+2025-07-25 18:15:32,384 - INFO - 处理频道: @claytrader (15/19)
+2025-07-25 18:15:32,390 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-07-25 18:15:32,390 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-07-25 18:15:34,019 - INFO - 找到 50 个视频
+2025-07-25 18:15:34,021 - INFO - 过滤后取 0 个最新视频
+2025-07-25 18:15:34,021 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-07-25 18:15:35,029 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-07-25 18:15:35,031 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-07-25 18:15:35,031 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-07-25 18:15:35,859 - INFO - 找到 50 个视频
+2025-07-25 18:15:35,860 - INFO - 获取视频: Why energy is overlooked by investors as an AI-adjacent play #EnergyInvesting #InvestmentTrends
+2025-07-25 18:15:35,860 - INFO - 获取视频: Nasdaq Leads Mixed Session; Veeva, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-07-25 18:15:35,861 - INFO - 获取视频: What Is A Stablecoin?
+2025-07-25 18:15:35,861 - INFO - 获取视频: S&P 500 Hits New High On Trade Deals; Vistra, Veeva, Axon Enterprise In Focus | Stock Market Today
+2025-07-25 18:15:35,861 - INFO - 获取视频: Netflix wants to hit a $1 trillion valuation. Here’s how the streaming giant could get there. #nflx
+2025-07-25 18:15:35,861 - INFO - 获取视频: Growth Lags In Mixed Session; Tesla, Booking, Circle In Focus | Stock Market Today
+2025-07-25 18:15:35,862 - INFO - 过滤后取 6 个最新视频
+2025-07-25 18:15:36,120 - INFO - 视频已存储到数据库: Why energy is overlooked by investors as an AI-adjacent play #EnergyInvesting #InvestmentTrends
+2025-07-25 18:15:36,124 - INFO - 视频已存储到数据库: Nasdaq Leads Mixed Session; Veeva, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-07-25 18:15:36,127 - INFO - 视频 https://www.youtube.com/watch?v=ElAO_uXtHKg 已存在，跳过视频信息存储
+2025-07-25 18:15:36,127 - INFO - 视频已存储到数据库: What Is A Stablecoin?
+2025-07-25 18:15:36,131 - INFO - 视频 https://www.youtube.com/watch?v=womL-dAWs9s 已存在，跳过视频信息存储
+2025-07-25 18:15:36,131 - INFO - 视频已存储到数据库: S&P 500 Hits New High On Trade Deals; Vistra, Veeva, Axon Enterprise In Focus | Stock Market Today
+2025-07-25 18:15:36,135 - INFO - 视频 https://www.youtube.com/watch?v=VQwrlusWyv8 已存在，跳过视频信息存储
+2025-07-25 18:15:36,135 - INFO - 视频已存储到数据库: Netflix wants to hit a $1 trillion valuation. Here’s how the streaming giant could get there. #nflx
+2025-07-25 18:15:36,138 - INFO - 视频 https://www.youtube.com/watch?v=5AEGp3UUDHw 已存在，跳过视频信息存储
+2025-07-25 18:15:36,138 - INFO - 视频已存储到数据库: Growth Lags In Mixed Session; Tesla, Booking, Circle In Focus | Stock Market Today
+2025-07-25 18:15:36,138 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-07-25 18:15:36,224 - INFO - 开始分析视频: Why energy is overlooked by investors as an AI-adjacent play #EnergyInvesting #InvestmentTrends
+2025-07-25 18:15:36,224 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:16:02,196 - INFO - 视频分析完成
+2025-07-25 18:16:02,196 - INFO - 成功解析JSON，提取 4 条记录
+2025-07-25 18:16:02,386 - INFO - 成功插入 4 条分析结果
+2025-07-25 18:16:02,386 - INFO - 视频 Why energy is overlooked by investors as an AI-adjacent play #EnergyInvesting #InvestmentTrends 分析完成，共 4 条结果
+2025-07-25 18:16:32,461 - INFO - 开始分析视频: Nasdaq Leads Mixed Session; Veeva, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-07-25 18:16:32,461 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:17:59,560 - INFO - 视频分析完成
+2025-07-25 18:17:59,562 - INFO - 成功解析JSON，提取 20 条记录
+2025-07-25 18:18:00,083 - INFO - 成功插入 20 条分析结果
+2025-07-25 18:18:00,084 - INFO - 视频 Nasdaq Leads Mixed Session; Veeva, DoorDash, Urban Outfitters In Focus | Stock Market Today 分析完成，共 20 条结果
+2025-07-25 18:18:30,223 - INFO - 视频 What Is A Stablecoin? 已分析过，跳过
+2025-07-25 18:18:30,237 - INFO - 视频 S&P 500 Hits New High On Trade Deals; Vistra, Veeva, Axon Enterprise In Focus | Stock Market Today 已分析过，跳过
+2025-07-25 18:18:30,251 - INFO - 视频 Netflix wants to hit a $1 trillion valuation. Here’s how the streaming giant could get there. #nflx 已分析过，跳过
+2025-07-25 18:18:30,264 - INFO - 视频 Growth Lags In Mixed Session; Tesla, Booking, Circle In Focus | Stock Market Today 已分析过，跳过
+2025-07-25 18:18:30,264 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-07-25 18:18:31,274 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-07-25 18:18:31,275 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-07-25 18:18:31,275 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-07-25 18:18:31,872 - INFO - 找到 50 个视频
+2025-07-25 18:18:31,873 - INFO - 获取视频: MEME STOCKS ARE BACK! 🚨 Why Retail Is Going Wild Again 🚀 #open #kss #dnut
+2025-07-25 18:18:31,874 - INFO - 获取视频: 🎯 TARGET: From $89 to $134? This Chart Says Yes!📈
+2025-07-25 18:18:31,874 - INFO - 获取视频: ⚡Wild Swings for Tesla & Google...But What’s Next? 🤔
+2025-07-25 18:18:31,874 - INFO - 获取视频: $1000 to Invest 🚀 LOTTO Earnings Play UP NEXT ‼️
+2025-07-25 18:18:31,874 - INFO - 获取视频: 🪦 Gravestone Doji Spotted: Market Reversal Ahead? 😵
+2025-07-25 18:18:31,874 - INFO - 获取视频: ⛈️ Calm Before the Storm? August Volatility Play Incoming! 😱
+2025-07-25 18:18:31,874 - INFO - 获取视频: Warning Signal on SPY & Big Tech Predictions
+2025-07-25 18:18:31,874 - INFO - 获取视频: 🏗️ Why Wall Street's Loading Up on QXO 🤖
+2025-07-25 18:18:31,874 - INFO - 获取视频: 🚨 QXO at $22… Ready for Liftoff to $50? 🚀
+2025-07-25 18:18:31,874 - INFO - 过滤后取 9 个最新视频
+2025-07-25 18:18:31,927 - INFO - 视频已存储到数据库: MEME STOCKS ARE BACK! 🚨 Why Retail Is Going Wild Again 🚀 #open #kss #dnut
+2025-07-25 18:18:31,932 - INFO - 视频已存储到数据库: 🎯 TARGET: From $89 to $134? This Chart Says Yes!📈
+2025-07-25 18:18:31,937 - INFO - 视频已存储到数据库: ⚡Wild Swings for Tesla & Google...But What’s Next? 🤔
+2025-07-25 18:18:31,940 - INFO - 视频 https://www.youtube.com/watch?v=hQty9BFFhF0 已存在，跳过视频信息存储
+2025-07-25 18:18:31,940 - INFO - 视频已存储到数据库: $1000 to Invest 🚀 LOTTO Earnings Play UP NEXT ‼️
+2025-07-25 18:18:31,944 - INFO - 视频 https://www.youtube.com/watch?v=bBq0AhUbgFw 已存在，跳过视频信息存储
+2025-07-25 18:18:31,944 - INFO - 视频已存储到数据库: 🪦 Gravestone Doji Spotted: Market Reversal Ahead? 😵
+2025-07-25 18:18:31,947 - INFO - 视频 https://www.youtube.com/watch?v=CgvTdx8gtLY 已存在，跳过视频信息存储
+2025-07-25 18:18:31,947 - INFO - 视频已存储到数据库: ⛈️ Calm Before the Storm? August Volatility Play Incoming! 😱
+2025-07-25 18:18:31,950 - INFO - 视频 https://www.youtube.com/watch?v=PLmVfqh00h8 已存在，跳过视频信息存储
+2025-07-25 18:18:31,950 - INFO - 视频已存储到数据库: Warning Signal on SPY & Big Tech Predictions
+2025-07-25 18:18:31,954 - INFO - 视频 https://www.youtube.com/watch?v=RCHuNdmtSl8 已存在，跳过视频信息存储
+2025-07-25 18:18:31,954 - INFO - 视频已存储到数据库: 🏗️ Why Wall Street's Loading Up on QXO 🤖
+2025-07-25 18:18:31,958 - INFO - 视频 https://www.youtube.com/watch?v=KwQeiJYAbjo 已存在，跳过视频信息存储
+2025-07-25 18:18:31,958 - INFO - 视频已存储到数据库: 🚨 QXO at $22… Ready for Liftoff to $50? 🚀
+2025-07-25 18:18:31,958 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-07-25 18:18:31,974 - INFO - 开始分析视频: MEME STOCKS ARE BACK! 🚨 Why Retail Is Going Wild Again 🚀 #open #kss #dnut
+2025-07-25 18:18:31,974 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:19:12,432 - INFO - 视频分析完成
+2025-07-25 18:19:12,434 - INFO - 成功解析JSON，提取 7 条记录
+2025-07-25 18:19:12,575 - INFO - 成功插入 7 条分析结果
+2025-07-25 18:19:12,575 - INFO - 视频 MEME STOCKS ARE BACK! 🚨 Why Retail Is Going Wild Again 🚀 #open #kss #dnut 分析完成，共 7 条结果
+2025-07-25 18:19:42,605 - INFO - 开始分析视频: 🎯 TARGET: From $89 to $134? This Chart Says Yes!📈
+2025-07-25 18:19:42,605 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:19:56,871 - INFO - 视频分析完成
+2025-07-25 18:19:56,872 - INFO - 成功解析JSON，提取 1 条记录
+2025-07-25 18:19:57,026 - INFO - 成功插入 1 条分析结果
+2025-07-25 18:19:57,026 - INFO - 视频 🎯 TARGET: From $89 to $134? This Chart Says Yes!📈 分析完成，共 1 条结果
+2025-07-25 18:20:27,165 - INFO - 开始分析视频: ⚡Wild Swings for Tesla & Google...But What’s Next? 🤔
+2025-07-25 18:20:27,165 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:20:42,384 - INFO - 视频分析完成
+2025-07-25 18:20:42,385 - INFO - 成功解析JSON，提取 2 条记录
+2025-07-25 18:20:42,584 - INFO - 成功插入 2 条分析结果
+2025-07-25 18:20:42,584 - INFO - 视频 ⚡Wild Swings for Tesla & Google...But What’s Next? 🤔 分析完成，共 2 条结果
+2025-07-25 18:21:12,616 - INFO - 视频 $1000 to Invest 🚀 LOTTO Earnings Play UP NEXT ‼️ 已分析过，跳过
+2025-07-25 18:21:12,633 - INFO - 视频 🪦 Gravestone Doji Spotted: Market Reversal Ahead? 😵 已分析过，跳过
+2025-07-25 18:21:12,649 - INFO - 视频 ⛈️ Calm Before the Storm? August Volatility Play Incoming! 😱 已分析过，跳过
+2025-07-25 18:21:12,664 - INFO - 视频 Warning Signal on SPY & Big Tech Predictions 已分析过，跳过
+2025-07-25 18:21:12,679 - INFO - 视频 🏗️ Why Wall Street's Loading Up on QXO 🤖 已分析过，跳过
+2025-07-25 18:21:12,694 - INFO - 视频 🚨 QXO at $22… Ready for Liftoff to $50? 🚀 已分析过，跳过
+2025-07-25 18:21:12,694 - INFO - 频道 @StockswithJosh 成功分析 9/9 个视频
+2025-07-25 18:21:13,703 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-07-25 18:21:13,704 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-07-25 18:21:13,704 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-07-25 18:21:14,092 - INFO - 找到 50 个视频
+2025-07-25 18:21:14,093 - INFO - 获取视频: Stock Market After Hours: Market All Time Highs and Earnings Season
+2025-07-25 18:21:14,093 - INFO - 获取视频: My New Top 10 Growth Stocks for 2025
+2025-07-25 18:21:14,094 - INFO - 过滤后取 2 个最新视频
+2025-07-25 18:21:14,099 - INFO - 视频 https://www.youtube.com/watch?v=2SY-Ut8tnSs 已存在，跳过视频信息存储
+2025-07-25 18:21:14,099 - INFO - 视频已存储到数据库: Stock Market After Hours: Market All Time Highs and Earnings Season
+2025-07-25 18:21:14,103 - INFO - 视频 https://www.youtube.com/watch?v=xTo1q7ZsZe4 已存在，跳过视频信息存储
+2025-07-25 18:21:14,103 - INFO - 视频已存储到数据库: My New Top 10 Growth Stocks for 2025
+2025-07-25 18:21:14,103 - INFO - 频道 @MarkRoussinCPA 找到 2 个视频
+2025-07-25 18:21:14,119 - INFO - 视频 Stock Market After Hours: Market All Time Highs and Earnings Season 已分析过，跳过
+2025-07-25 18:21:14,135 - INFO - 视频 My New Top 10 Growth Stocks for 2025 已分析过，跳过
+2025-07-25 18:21:14,135 - INFO - 频道 @MarkRoussinCPA 成功分析 2/2 个视频
+2025-07-25 18:21:15,145 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-07-25 18:21:15,147 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-07-25 18:21:15,147 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-07-25 18:21:15,625 - INFO - 找到 50 个视频
+2025-07-25 18:21:15,626 - INFO - 获取视频: This Retirement Portfolio Strategy Should Replace Bonds Yesterday!
+2025-07-25 18:21:15,626 - INFO - 过滤后取 1 个最新视频
+2025-07-25 18:21:15,631 - INFO - 视频 https://www.youtube.com/watch?v=nLmlmfVZ2p4 已存在，跳过视频信息存储
+2025-07-25 18:21:15,631 - INFO - 视频已存储到数据库: This Retirement Portfolio Strategy Should Replace Bonds Yesterday!
+2025-07-25 18:21:15,631 - INFO - 频道 @AverageJoeInvestor 找到 1 个视频
+2025-07-25 18:21:15,648 - INFO - 视频 This Retirement Portfolio Strategy Should Replace Bonds Yesterday! 已分析过，跳过
+2025-07-25 18:21:15,648 - INFO - 频道 @AverageJoeInvestor 成功分析 1/1 个视频
+2025-07-25 18:21:16,658 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-07-25 18:21:16,658 - INFO - YouTube视频分析完成
+2025-07-25 18:21:16,659 - INFO - 步骤2: 开始主分析...
+2025-07-25 18:21:16,661 - INFO - 数据库表初始化完成
+2025-07-25 18:21:16,662 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,662 - INFO - 主分析器初始化成功
+2025-07-25 18:21:16,761 - INFO - 开始主分析
+2025-07-25 18:21:16,761 - INFO - 时间范围: 2025-07-24 00:00:00 到 2025-07-25 23:59:59
+2025-07-25 18:21:16,761 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-25 18:21:16,781 - INFO - 获取到 94 条原始数据
+2025-07-25 18:21:16,781 - INFO - 开始并行分析 8 个股票，使用 9 个线程
+2025-07-25 18:21:16,782 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,782 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-25 18:21:16,782 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,782 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,783 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-25 18:21:16,783 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,783 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,784 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,784 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-25 18:21:16,785 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,785 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,785 - INFO - 开始分析股票 MSFT 的主数据
+2025-07-25 18:21:16,785 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,785 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,785 - INFO - Gemini客户端初始化成功
+2025-07-25 18:21:16,786 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-25 18:21:16,786 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-25 18:21:16,786 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,786 - INFO - 开始分析股票 SPY 的主数据
+2025-07-25 18:21:16,787 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-25 18:21:16,787 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,787 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,787 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:16,788 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:21:23,885 - INFO - 主分析JSON解析成功
+2025-07-25 18:21:23,885 - INFO - 股票 AMZN 主分析完成
+2025-07-25 18:21:24,024 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-07-25 18:21:24,024 - INFO - 股票 AMZN 分析完成，总分: 0.950
+2025-07-25 18:21:24,025 - INFO - 股票 AMZN 处理成功
+2025-07-25 18:21:27,411 - INFO - 主分析JSON解析成功
+2025-07-25 18:21:27,412 - INFO - 股票 MSFT 主分析完成
+2025-07-25 18:21:27,445 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-07-25 18:21:27,445 - INFO - 股票 MSFT 分析完成，总分: -0.650
+2025-07-25 18:21:27,446 - INFO - 股票 MSFT 处理成功
+2025-07-25 18:21:35,629 - INFO - 主分析JSON解析成功
+2025-07-25 18:21:35,629 - INFO - 股票 AAPL 主分析完成
+2025-07-25 18:21:35,666 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-07-25 18:21:35,666 - INFO - 股票 AAPL 分析完成，总分: 0.220
+2025-07-25 18:21:35,666 - INFO - 股票 AAPL 处理成功
+2025-07-25 18:21:39,200 - INFO - 主分析JSON解析成功
+2025-07-25 18:21:39,200 - INFO - 股票 NVDA 主分析完成
+2025-07-25 18:21:39,235 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-07-25 18:21:39,235 - INFO - 股票 NVDA 分析完成，总分: 0.310
+2025-07-25 18:21:39,235 - INFO - 股票 NVDA 处理成功
+2025-07-25 18:21:46,524 - INFO - 主分析JSON解析成功
+2025-07-25 18:21:46,526 - INFO - 股票 QQQ 主分析完成
+2025-07-25 18:21:46,564 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-07-25 18:21:46,564 - INFO - 股票 QQQ 分析完成，总分: 0.070
+2025-07-25 18:21:46,565 - INFO - 股票 QQQ 处理成功
+2025-07-25 18:22:02,544 - INFO - 主分析JSON解析成功
+2025-07-25 18:22:02,545 - INFO - 股票 GOOGL 主分析完成
+2025-07-25 18:22:02,645 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-07-25 18:22:02,646 - INFO - 股票 GOOGL 分析完成，总分: 0.260
+2025-07-25 18:22:02,646 - INFO - 股票 GOOGL 处理成功
+2025-07-25 18:22:06,706 - INFO - 主分析JSON解析成功
+2025-07-25 18:22:06,707 - INFO - 股票 TSLA 主分析完成
+2025-07-25 18:22:06,774 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-07-25 18:22:06,774 - INFO - 股票 TSLA 分析完成，总分: -0.300
+2025-07-25 18:22:06,774 - INFO - 股票 TSLA 处理成功
+2025-07-25 18:22:12,336 - INFO - 主分析JSON解析成功
+2025-07-25 18:22:12,336 - INFO - 股票 SPY 主分析完成
+2025-07-25 18:22:12,492 - INFO - 成功插入股票 SPY 的主分析结果
+2025-07-25 18:22:12,492 - INFO - 股票 SPY 分析完成，总分: -0.050
+2025-07-25 18:22:12,492 - INFO - 股票 SPY 处理成功
+2025-07-25 18:22:12,492 - INFO - 分析完成: 8/8 个股票成功处理
+2025-07-25 18:22:12,492 - INFO - 主分析完成！成功分析 8/8 个股票
+2025-07-25 18:22:12,492 - INFO - 主分析完成
+2025-07-25 18:22:12,492 - INFO - 步骤3: 生成结果报告...
+2025-07-25 18:22:12,560 - INFO - 结果已导出到文件: results/result_2025-07-25.txt
+2025-07-25 18:22:12,560 - INFO - 结果报告生成完成
+2025-07-25 18:22:12,560 - INFO - 每日自动分析流程完成！
+2025-07-25 18:29:35,427 - INFO - 开始每日自动分析流程
+2025-07-25 18:29:35,429 - INFO - 跳过YouTube视频分析步骤
+2025-07-25 18:29:35,429 - INFO - 步骤2: 开始主分析...
+2025-07-25 18:29:35,431 - INFO - 数据库表初始化完成
+2025-07-25 18:29:35,432 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,432 - INFO - 主分析器初始化成功
+2025-07-25 18:29:35,494 - INFO - 开始主分析
+2025-07-25 18:29:35,494 - INFO - 时间范围: 2025-07-24 00:00:00 到 2025-07-25 23:59:59
+2025-07-25 18:29:35,495 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-25 18:29:35,633 - INFO - 获取到 94 条原始数据
+2025-07-25 18:29:35,633 - INFO - 开始并行分析 8 个股票，使用 9 个线程
+2025-07-25 18:29:35,634 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,634 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,634 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-25 18:29:35,634 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,634 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-25 18:29:35,634 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,634 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,634 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,634 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-25 18:29:35,635 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,635 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,635 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,635 - INFO - 开始分析股票 MSFT 的主数据
+2025-07-25 18:29:35,635 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:35,636 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-25 18:29:35,636 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,636 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-25 18:29:35,637 - INFO - 开始分析股票 SPY 的主数据
+2025-07-25 18:29:35,637 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,637 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-25 18:29:35,637 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,638 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,638 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:35,638 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:38,160 - ERROR - 分析股票 QQQ 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:29:38,160 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:29:45,752 - ERROR - 分析股票 AMZN 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:29:45,752 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:29:58,893 - INFO - 开始每日自动分析流程
+2025-07-25 18:29:58,894 - INFO - 跳过YouTube视频分析步骤
+2025-07-25 18:29:58,894 - INFO - 步骤2: 开始主分析...
+2025-07-25 18:29:58,897 - INFO - 数据库表初始化完成
+2025-07-25 18:29:58,897 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:58,897 - INFO - 主分析器初始化成功
+2025-07-25 18:29:58,961 - INFO - 开始主分析
+2025-07-25 18:29:58,961 - INFO - 时间范围: 2025-07-24 00:00:00 到 2025-07-25 23:59:59
+2025-07-25 18:29:58,961 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-25 18:29:59,101 - INFO - 获取到 94 条原始数据
+2025-07-25 18:29:59,101 - INFO - 开始并行分析 8 个股票，使用 9 个线程
+2025-07-25 18:29:59,102 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,102 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,102 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-25 18:29:59,102 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,102 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-25 18:29:59,102 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,102 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,102 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,103 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-25 18:29:59,103 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,103 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,103 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,103 - INFO - Gemini客户端初始化成功
+2025-07-25 18:29:59,103 - INFO - 开始分析股票 MSFT 的主数据
+2025-07-25 18:29:59,103 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-25 18:29:59,104 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,105 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-25 18:29:59,105 - INFO - 开始分析股票 SPY 的主数据
+2025-07-25 18:29:59,105 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-25 18:29:59,105 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,105 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,106 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,106 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:29:59,106 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:01,037 - ERROR - 分析股票 GOOGL 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:01,037 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:01,469 - ERROR - 分析股票 QQQ 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:01,469 - ERROR - 分析股票 TSLA 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:01,470 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:01,470 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:02,736 - ERROR - 分析股票 SPY 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:02,736 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:24,285 - INFO - 开始每日自动分析流程
+2025-07-25 18:30:24,286 - INFO - 跳过YouTube视频分析步骤
+2025-07-25 18:30:24,286 - INFO - 步骤2: 开始主分析...
+2025-07-25 18:30:24,290 - INFO - 数据库表初始化完成
+2025-07-25 18:30:24,290 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,290 - INFO - 主分析器初始化成功
+2025-07-25 18:30:24,355 - INFO - 开始主分析
+2025-07-25 18:30:24,355 - INFO - 时间范围: 2025-07-24 00:00:00 到 2025-07-25 23:59:59
+2025-07-25 18:30:24,355 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-07-25 18:30:24,488 - INFO - 获取到 94 条原始数据
+2025-07-25 18:30:24,488 - INFO - 开始并行分析 8 个股票，使用 9 个线程
+2025-07-25 18:30:24,489 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,489 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,489 - INFO - 开始分析股票 AAPL 的主数据
+2025-07-25 18:30:24,489 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,489 - INFO - 开始分析股票 AMZN 的主数据
+2025-07-25 18:30:24,489 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,489 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,489 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,489 - INFO - 开始分析股票 GOOGL 的主数据
+2025-07-25 18:30:24,490 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,490 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,490 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,490 - INFO - 开始分析股票 MSFT 的主数据
+2025-07-25 18:30:24,490 - INFO - Gemini客户端初始化成功
+2025-07-25 18:30:24,491 - INFO - 开始分析股票 NVDA 的主数据
+2025-07-25 18:30:24,491 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,491 - INFO - 开始分析股票 QQQ 的主数据
+2025-07-25 18:30:24,492 - INFO - 开始分析股票 SPY 的主数据
+2025-07-25 18:30:24,492 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,492 - INFO - 开始分析股票 TSLA 的主数据
+2025-07-25 18:30:24,492 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,493 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,493 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:24,493 - INFO - AFC is enabled with max remote calls: 10.
+2025-07-25 18:30:29,946 - ERROR - 分析股票 AMZN 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:29,947 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:33,181 - ERROR - 分析股票 MSFT 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:33,182 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:35,634 - ERROR - 分析股票 TSLA 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:35,634 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:37,068 - ERROR - 分析股票 QQQ 主数据时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}
+2025-07-25 18:30:37,068 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The model is overloaded. Please try again later.', 'status': 'UNAVAILABLE'}}, 20.0秒后重试
+2025-07-25 18:30:55,148 - INFO - 开始每日自动分析流程
+2025-07-25 18:30:55,149 - INFO - 跳过YouTube视频分析步骤
+2025-07-25 18:30:55,149 - INFO - 跳过主分析和结果报告生成
+2025-07-25 18:30:55,149 - INFO - 步骤4: 发送飞书通知...
+2025-07-25 18:30:56,626 - INFO - 飞书消息发送成功
+2025-07-25 18:30:56,627 - INFO - 已发送分析报告卡片到飞书
+2025-07-25 18:30:56,627 - INFO - 飞书通知发送完成
+2025-07-25 18:30:56,627 - INFO - 每日自动分析流程完成！
