@@ -33,9 +33,32 @@ def parse_arguments():
         "--skip-master", action="store_true", help="跳过主分析和结果报告生成"
     )
     parser.add_argument(
-        "--feishu", action="store_true", help="发送分析结果卡片到飞书群"
+        "--skip-feishu", action="store_true", help="发送分析结果卡片到飞书群"
+    )
+    parser.add_argument(
+        "--force-run", action="store_true", help="强制运行，忽略交易日检查"
     )
     return parser.parse_args()
+
+
+def adjust_args_for_trading_day(args) -> None:
+    """根据交易日情况调整执行参数"""
+    # 如果用户强制运行，则不做任何调整
+    if args.force_run:
+        logger.info("使用 --force-run 参数，忽略交易日检查")
+        return
+
+    # 检查今天是否为交易日
+    is_trading_day = DateUtils.is_trading_day()
+    current_date = DateUtils.format_date(DateUtils.get_current_eastern_time())
+
+    if is_trading_day:
+        logger.info(f"今日 ({current_date}) 是交易日，执行完整分析流程")
+    else:
+        logger.info(f"今日 ({current_date}) 不是交易日，自动跳过主分析和飞书通知")
+        # 非交易日时自动跳过主分析和飞书通知
+        args.skip_master = True
+        args.skip_feishu = True
 
 
 def execute_pipeline_steps(config: Config, args) -> bool:
@@ -71,7 +94,7 @@ def execute_pipeline_steps(config: Config, args) -> bool:
         logger.info("跳过主分析和结果报告生成")
 
     # 步骤4：发送飞书通知（如果启用）
-    if args.feishu:
+    if not args.skip_feishu:
         logger.info("步骤4: 发送飞书通知...")
         if _send_feishu_notification(config, args):
             logger.info("飞书通知发送完成")
@@ -95,15 +118,14 @@ def print_execution_summary(args) -> None:
         print("✅ 主分析聚合 - 完成")
         print("✅ 结果报告生成 - 完成")
         print("📁 结果文件已保存到 results/ 目录")
-
-        if args.feishu:
-            print("✅ 飞书通知（卡片模式） - 完成")
     else:
         print("⏭️ 主分析聚合 - 已跳过")
         print("⏭️ 结果报告生成 - 已跳过")
 
-        if args.feishu:
-            print("✅ 飞书通知（卡片模式） - 完成")
+    if not args.skip_feishu:
+        print("✅ 飞书通知（卡片模式） - 完成")
+    else:
+        print("⏭️ 飞书通知（卡片模式） - 已跳过")
 
     print("=" * 80)
 
@@ -114,6 +136,9 @@ def main():
     logger.info("开始每日自动分析流程")
 
     try:
+        # 根据交易日情况调整执行参数
+        adjust_args_for_trading_day(args)
+
         # 创建并验证配置
         config = Config()
         if not config.validate():

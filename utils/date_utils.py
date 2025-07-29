@@ -64,11 +64,11 @@ class DateUtils:
 
     @classmethod
     def get_daily_date_range(cls) -> Tuple[datetime, datetime]:
-        """获取每日运行的日期范围：上一个美股交易日开始时间到当日结束时间"""
+        """获取每日运行的日期范围：上一个美股交易日开始时间到当日凌晨4点"""
         now = cls.get_current_eastern_time()
 
-        # 当日结束时间 23:59:59
-        end_date = now.replace(hour=23, minute=59, second=59, microsecond=0)
+        # 当日结束时间 04:00:00
+        end_date = now.replace(hour=4, minute=0, second=0, microsecond=0)
 
         # 上一个美股交易日开始时间 00:00:00
         start_date = cls.get_previous_trading_day(now)
@@ -132,6 +132,28 @@ class DateUtils:
         start_date = cls.get_previous_trading_day(target_date)
 
         return start_date, end_date
+
+    @classmethod
+    def is_trading_day(cls, target_date: datetime = None) -> bool:
+        """判断指定日期是否为美股交易日
+
+        Args:
+            target_date: 目标日期，默认为当前美东时间
+
+        Returns:
+            bool: 是否为交易日
+        """
+        if target_date is None:
+            target_date = cls.get_current_eastern_time()
+
+        # 使用 pandas_market_calendars 判断是否为交易日
+        nyse = mcal.get_calendar("NYSE")
+        target_date_str = target_date.date()
+        trading_days = nyse.valid_days(
+            start_date=target_date_str, end_date=target_date_str
+        )
+
+        return len(trading_days) > 0
 
     @classmethod
     def get_trading_days_between(cls, start_date: str, end_date: str) -> List[datetime]:
