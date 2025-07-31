@@ -1,24 +1,47 @@
 #!/bin/zsh
 
-# >>> conda initialize >>>
-# !! Contents within this block are managed by 'conda init' !!
-__conda_setup="$('/Users/wangzihan/miniforge3/bin/conda' 'shell.zsh' 'hook' 2> /dev/null)"
-if [ $? -eq 0 ]; then
-    eval "$__conda_setup"
+# --- 脚本安全设置 ---
+# -e: 任何命令失败(返回非零退出码)则立即退出
+# -o pipefail: 管道中的任何一个命令失败，则整个管道都视为失败
+set -e
+set -o pipefail
+
+# --- 配置变量 (以后只需要在这里修改路径) ---
+PROJECT_DIR="/Users/wangzihan/Desktop/quant-agent"
+PYTHON_EXEC="/Users/wangzihan/miniforge3/envs/quant/bin/python"
+PYTHON_SCRIPT="${PROJECT_DIR}/scripts/daily_pipeline.py"
+
+# --- 脚本主逻辑 ---
+# 记录脚本启动和接收到的所有参数($@)
+echo "============================================================"
+echo "Job started at: $(date)"
+echo "Running script: $0"
+echo "Arguments received: $@"
+echo "------------------------------------------------------------"
+
+# 切换到项目目录，如果失败，脚本会因为 set -e 而中止
+cd "$PROJECT_DIR"
+echo "Changed directory to: $(pwd)"
+
+# 执行 Python 脚本，并将所有传递给此脚本的参数($@)原封不动地传递给 Python
+# "$@" 会智能地处理带空格的参数等情况
+echo "Executing command: $PYTHON_EXEC $PYTHON_SCRIPT $@"
+"$PYTHON_EXEC" "$PYTHON_SCRIPT" "$@"
+
+# 捕获 Python 脚本的退出码
+exit_code=$?
+
+# 根据退出码判断并记录最终状态
+if [ $exit_code -eq 0 ]; then
+    echo "------------------------------------------------------------"
+    echo "✅ Python script finished successfully."
+    echo "Job finished at: $(date)"
+    echo "============================================================"
+    exit 0
 else
-    if [ -f "/Users/wangzihan/miniforge3/etc/profile.d/conda.sh" ]; then
-        . "/Users/wangzihan/miniforge3/etc/profile.d/conda.sh"
-    else
-        export PATH="/Users/wangzihan/miniforge3/bin:$PATH"
-    fi
+    echo "------------------------------------------------------------"
+    echo "❌ ERROR: Python script failed with exit code $exit_code."
+    echo "Job failed at: $(date)"
+    echo "============================================================"
+    exit $exit_code
 fi
-unset __conda_setup
-# <<< conda initialize <<<
-
-conda activate quant
-
-# 进入指定目录
-cd /Users/wangzihan/Desktop/quant-agent
-
-# 运行 Python 脚本
-/Users/wangzihan/miniforge3/envs/quant/bin/python /Users/wangzihan/Desktop/quant-agent/scripts/daily_pipeline.py
