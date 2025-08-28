@@ -1,0 +1,722 @@
+2025-08-02 16:07:50,937 - INFO - 开始每日自动分析流程
+2025-08-02 16:07:51,235 - INFO - 今日 (2025-08-02) 不是交易日，自动跳过主分析和飞书通知
+2025-08-02 16:07:51,237 - INFO - 步骤1: 开始YouTube视频分析...
+2025-08-02 16:07:51,244 - INFO - 数据库表初始化完成
+2025-08-02 16:07:51,247 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-02 16:07:51,253 - INFO - YouTube服务初始化成功
+2025-08-02 16:07:51,254 - INFO - Gemini客户端初始化成功
+2025-08-02 16:07:51,254 - INFO - YouTube Pipeline 初始化成功
+2025-08-02 16:07:51,628 - INFO - 开始分析时间范围: 2025-08-01 00:00:00 到 2025-08-02 04:00:00
+2025-08-02 16:07:51,628 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-08-02 16:07:51,630 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-08-02 16:07:51,630 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-08-02 16:07:52,445 - INFO - 找到 50 个视频
+2025-08-02 16:07:52,446 - INFO - 过滤后取 0 个最新视频
+2025-08-02 16:07:52,447 - WARNING - 频道 @NaNaShuoMeiGu 没有找到符合条件的视频
+2025-08-02 16:07:53,588 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-08-02 16:07:53,590 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-08-02 16:07:53,590 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-08-02 16:07:54,074 - INFO - 找到 50 个视频
+2025-08-02 16:07:54,075 - INFO - 获取视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 16:07:54,075 - INFO - 获取视频: 不听话，美股现惊险一刻。【2025-07-30】
+2025-08-02 16:07:54,076 - INFO - 过滤后取 2 个最新视频
+2025-08-02 16:07:54,230 - INFO - 视频已存储到数据库: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 16:07:54,249 - INFO - 视频 https://www.youtube.com/watch?v=uozsTqE_3vU 已存在，跳过视频信息存储
+2025-08-02 16:07:54,249 - INFO - 视频已存储到数据库: 不听话，美股现惊险一刻。【2025-07-30】
+2025-08-02 16:07:54,249 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-08-02 16:07:54,429 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 16:07:54,430 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 17:08:33,239 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 17:08:33,244 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-02 17:26:15,313 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 17:26:15,321 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 18:10:07,427 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 18:10:07,431 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-02 18:50:10,225 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 18:50:10,234 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 19:57:59,007 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 19:57:59,010 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 19:57:59,011 - WARNING - 视频 美股：亏得不敢露面？【2025-08-01】 分析失败，第 1 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 19:57:59,014 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 19:57:59,015 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 20:48:35,444 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 20:48:35,450 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-02 21:12:32,649 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 21:12:32,659 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:13:32,214 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 22:13:32,219 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-02 22:16:10,730 - INFO - 开始分析视频: 美股：亏得不敢露面？【2025-08-01】
+2025-08-02 22:16:10,740 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:17:06,772 - INFO - 视频分析完成
+2025-08-02 22:17:06,779 - INFO - 成功解析JSON，提取 26 条记录
+2025-08-02 22:17:08,277 - INFO - 成功插入 26 条分析结果
+2025-08-02 22:17:08,278 - INFO - 视频 美股：亏得不敢露面？【2025-08-01】 分析完成，共 26 条结果
+2025-08-02 22:17:38,585 - INFO - 视频 不听话，美股现惊险一刻。【2025-07-30】 已分析过，跳过
+2025-08-02 22:17:38,587 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-08-02 22:17:39,660 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-08-02 22:17:39,672 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-08-02 22:17:39,682 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-08-02 22:17:40,362 - INFO - 找到 50 个视频
+2025-08-02 22:17:40,364 - INFO - 获取视频: 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票
+2025-08-02 22:17:40,364 - INFO - 获取视频: 7月31日，美股机会解读，英伟达，RGTI，APLD，CRWV，META，CVNA，NBIS，微软，ALAB，HIMS，SOFI，甲骨文，SNOW，美股大盘 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-08-02 22:17:40,365 - INFO - 获取视频: 7月30日，美股机会解读：英伟达，MRVL，HIMS，OKLO，BMNR，HOOD，博通，AMD，超微电脑，特斯拉，比特币，中芯国际，药明生物❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票
+2025-08-02 22:17:40,366 - INFO - 过滤后取 3 个最新视频
+2025-08-02 22:17:40,503 - INFO - 视频已存储到数据库: 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票
+2025-08-02 22:17:40,532 - INFO - 视频 https://www.youtube.com/watch?v=DE5InqModEE 已存在，跳过视频信息存储
+2025-08-02 22:17:40,532 - INFO - 视频已存储到数据库: 7月31日，美股机会解读，英伟达，RGTI，APLD，CRWV，META，CVNA，NBIS，微软，ALAB，HIMS，SOFI，甲骨文，SNOW，美股大盘 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-08-02 22:17:40,543 - INFO - 视频 https://www.youtube.com/watch?v=tTcwTkOPGJg 已存在，跳过视频信息存储
+2025-08-02 22:17:40,547 - INFO - 视频已存储到数据库: 7月30日，美股机会解读：英伟达，MRVL，HIMS，OKLO，BMNR，HOOD，博通，AMD，超微电脑，特斯拉，比特币，中芯国际，药明生物❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票
+2025-08-02 22:17:40,547 - INFO - 频道 @David_analyze_stock 找到 3 个视频
+2025-08-02 22:17:40,657 - INFO - 开始分析视频: 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票
+2025-08-02 22:17:40,658 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:18:10,041 - ERROR - 调用Gemini API时发生错误: 500 INTERNAL. {'error': {'code': 500, 'message': 'An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting', 'status': 'INTERNAL'}}
+2025-08-02 22:18:10,045 - WARNING - 第 1 次尝试失败: 500 INTERNAL. {'error': {'code': 500, 'message': 'An internal error has occurred. Please retry or report in https://developers.generativeai.google/guide/troubleshooting', 'status': 'INTERNAL'}}, 60.0秒后重试
+2025-08-02 22:19:10,150 - INFO - 开始分析视频: 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票
+2025-08-02 22:19:10,155 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:32:25,960 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-02 22:32:25,969 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-02 22:34:26,054 - INFO - 开始分析视频: 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票
+2025-08-02 22:34:26,062 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:39:32,697 - INFO - 视频分析完成
+2025-08-02 22:39:32,760 - INFO - 成功解析JSON，提取 45 条记录
+2025-08-02 22:39:39,242 - INFO - 成功插入 45 条分析结果
+2025-08-02 22:39:39,252 - INFO - 视频 8月1日，美股机会解读，年底的千万刀富翁点赞了这个视频 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股投资 #美股大涨 #美股大跌 #美股期权  #美股解读  #FIGMA股票 分析完成，共 45 条结果
+2025-08-02 22:40:09,564 - INFO - 视频 7月31日，美股机会解读，英伟达，RGTI，APLD，CRWV，META，CVNA，NBIS，微软，ALAB，HIMS，SOFI，甲骨文，SNOW，美股大盘 ❤️➡️ #美股推荐2025 #英伟达股票 已分析过，跳过
+2025-08-02 22:40:09,625 - INFO - 视频 7月30日，美股机会解读：英伟达，MRVL，HIMS，OKLO，BMNR，HOOD，博通，AMD，超微电脑，特斯拉，比特币，中芯国际，药明生物❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 已分析过，跳过
+2025-08-02 22:40:09,625 - INFO - 频道 @David_analyze_stock 成功分析 3/3 个视频
+2025-08-02 22:40:10,692 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-08-02 22:40:10,695 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-08-02 22:40:10,695 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-08-02 22:40:11,380 - INFO - 找到 50 个视频
+2025-08-02 22:40:11,381 - INFO - 获取视频: 美股 机会？风险？这波跌到哪？SPY、SOXX、SMH！关税落地略超预期！非农助攻TLT异动！
+2025-08-02 22:40:11,382 - INFO - 获取视频: 美股 资金出逃？多等一天！NVDA和AMD结束了吗？AMZN、AAPL财报！COIN、HOOD、FIG！
+2025-08-02 22:40:11,382 - INFO - 获取视频: 美股 META、MSFT暴涨！QCOM财报平淡！鲍威尔鹰到底！AAPL、AMZN明天财报！国际铜价玩崩了！
+2025-08-02 22:40:11,383 - INFO - 过滤后取 3 个最新视频
+2025-08-02 22:40:11,433 - INFO - 视频已存储到数据库: 美股 机会？风险？这波跌到哪？SPY、SOXX、SMH！关税落地略超预期！非农助攻TLT异动！
+2025-08-02 22:40:11,446 - INFO - 视频 https://www.youtube.com/watch?v=cvq1oVA-MP4 已存在，跳过视频信息存储
+2025-08-02 22:40:11,447 - INFO - 视频已存储到数据库: 美股 资金出逃？多等一天！NVDA和AMD结束了吗？AMZN、AAPL财报！COIN、HOOD、FIG！
+2025-08-02 22:40:11,458 - INFO - 视频 https://www.youtube.com/watch?v=xQj1FTK7Z48 已存在，跳过视频信息存储
+2025-08-02 22:40:11,458 - INFO - 视频已存储到数据库: 美股 META、MSFT暴涨！QCOM财报平淡！鲍威尔鹰到底！AAPL、AMZN明天财报！国际铜价玩崩了！
+2025-08-02 22:40:11,458 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-08-02 22:40:11,512 - INFO - 开始分析视频: 美股 机会？风险？这波跌到哪？SPY、SOXX、SMH！关税落地略超预期！非农助攻TLT异动！
+2025-08-02 22:40:11,512 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:41:22,822 - INFO - 视频分析完成
+2025-08-02 22:41:22,825 - INFO - 成功解析JSON，提取 14 条记录
+2025-08-02 22:41:23,658 - INFO - 成功插入 14 条分析结果
+2025-08-02 22:41:23,659 - INFO - 视频 美股 机会？风险？这波跌到哪？SPY、SOXX、SMH！关税落地略超预期！非农助攻TLT异动！ 分析完成，共 14 条结果
+2025-08-02 22:41:53,966 - INFO - 视频 美股 资金出逃？多等一天！NVDA和AMD结束了吗？AMZN、AAPL财报！COIN、HOOD、FIG！ 已分析过，跳过
+2025-08-02 22:41:54,019 - INFO - 视频 美股 META、MSFT暴涨！QCOM财报平淡！鲍威尔鹰到底！AAPL、AMZN明天财报！国际铜价玩崩了！ 已分析过，跳过
+2025-08-02 22:41:54,020 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-08-02 22:41:55,095 - INFO - 处理频道: @美股研究社 (5/19)
+2025-08-02 22:41:55,097 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-08-02 22:41:55,098 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-08-02 22:41:56,126 - INFO - 找到 50 个视频
+2025-08-02 22:41:56,128 - INFO - 获取视频: 华尔街继续计价9月不降息，指数迎来8月魔咒开门黑，决定市场走势的下一个关键因素是什么？
+2025-08-02 22:41:56,128 - INFO - 获取视频: 美联储9月可能不再降息！巨头财报为何未能拯救大盘？芯片板块逆势跳水预示警告信号！
+2025-08-02 22:41:56,129 - INFO - 获取视频: 清仓止盈！未来两个季度为何需远离META？账户现金或许已不足以支撑持续烧钱！
+2025-08-02 22:41:56,129 - INFO - 获取视频: META和MSFT两大巨头彻底疯了！三大股指盘后走势却明显分化，下一步真正的机会在哪里？
+2025-08-02 22:41:56,129 - INFO - 获取视频: UNH暴跌之后何时才能抄底？不妨看看过去的META和AMD，一家企业如何才有困境反转的机会？
+2025-08-02 22:41:56,130 - INFO - 过滤后取 5 个最新视频
+2025-08-02 22:41:56,191 - INFO - 视频已存储到数据库: 华尔街继续计价9月不降息，指数迎来8月魔咒开门黑，决定市场走势的下一个关键因素是什么？
+2025-08-02 22:41:56,206 - INFO - 视频 https://www.youtube.com/watch?v=g0vXzBM5tZ8 已存在，跳过视频信息存储
+2025-08-02 22:41:56,207 - INFO - 视频已存储到数据库: 美联储9月可能不再降息！巨头财报为何未能拯救大盘？芯片板块逆势跳水预示警告信号！
+2025-08-02 22:41:56,221 - INFO - 视频 https://www.youtube.com/watch?v=MtCA0uuDUMo 已存在，跳过视频信息存储
+2025-08-02 22:41:56,224 - INFO - 视频已存储到数据库: 清仓止盈！未来两个季度为何需远离META？账户现金或许已不足以支撑持续烧钱！
+2025-08-02 22:41:56,235 - INFO - 视频 https://www.youtube.com/watch?v=6VCX8ktFQcQ 已存在，跳过视频信息存储
+2025-08-02 22:41:56,236 - INFO - 视频已存储到数据库: META和MSFT两大巨头彻底疯了！三大股指盘后走势却明显分化，下一步真正的机会在哪里？
+2025-08-02 22:41:56,247 - INFO - 视频 https://www.youtube.com/watch?v=ILQRqkBg2mo 已存在，跳过视频信息存储
+2025-08-02 22:41:56,247 - INFO - 视频已存储到数据库: UNH暴跌之后何时才能抄底？不妨看看过去的META和AMD，一家企业如何才有困境反转的机会？
+2025-08-02 22:41:56,247 - INFO - 频道 @美股研究社 找到 5 个视频
+2025-08-02 22:41:56,305 - INFO - 开始分析视频: 华尔街继续计价9月不降息，指数迎来8月魔咒开门黑，决定市场走势的下一个关键因素是什么？
+2025-08-02 22:41:56,306 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:44:12,832 - INFO - 视频分析完成
+2025-08-02 22:44:12,836 - INFO - 成功解析JSON，提取 17 条记录
+2025-08-02 22:44:14,000 - INFO - 成功插入 17 条分析结果
+2025-08-02 22:44:14,000 - INFO - 视频 华尔街继续计价9月不降息，指数迎来8月魔咒开门黑，决定市场走势的下一个关键因素是什么？ 分析完成，共 17 条结果
+2025-08-02 22:44:44,337 - INFO - 视频 美联储9月可能不再降息！巨头财报为何未能拯救大盘？芯片板块逆势跳水预示警告信号！ 已分析过，跳过
+2025-08-02 22:44:44,394 - INFO - 视频 清仓止盈！未来两个季度为何需远离META？账户现金或许已不足以支撑持续烧钱！ 已分析过，跳过
+2025-08-02 22:44:44,442 - INFO - 视频 META和MSFT两大巨头彻底疯了！三大股指盘后走势却明显分化，下一步真正的机会在哪里？ 已分析过，跳过
+2025-08-02 22:44:44,489 - INFO - 视频 UNH暴跌之后何时才能抄底？不妨看看过去的META和AMD，一家企业如何才有困境反转的机会？ 已分析过，跳过
+2025-08-02 22:44:44,490 - INFO - 频道 @美股研究社 成功分析 5/5 个视频
+2025-08-02 22:44:45,545 - INFO - 处理频道: @TradesMax (6/19)
+2025-08-02 22:44:45,546 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-08-02 22:44:45,547 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-08-02 22:44:46,273 - INFO - 找到 50 个视频
+2025-08-02 22:44:46,275 - INFO - 获取视频: 特朗普：佩洛西靠内幕信息发财！可耻！佩洛西：我没有！你才是！ #美股
+2025-08-02 22:44:46,276 - INFO - 获取视频: 美股 2025最强太空新股上市，是下一个SpaceX，有望超越Figma，RKLB，FireFly！
+2025-08-02 22:44:46,277 - INFO - 过滤后取 2 个最新视频
+2025-08-02 22:44:46,328 - INFO - 视频已存储到数据库: 特朗普：佩洛西靠内幕信息发财！可耻！佩洛西：我没有！你才是！ #美股
+2025-08-02 22:44:46,347 - INFO - 视频 https://www.youtube.com/watch?v=B1vcqBoWOf4 已存在，跳过视频信息存储
+2025-08-02 22:44:46,347 - INFO - 视频已存储到数据库: 美股 2025最强太空新股上市，是下一个SpaceX，有望超越Figma，RKLB，FireFly！
+2025-08-02 22:44:46,347 - INFO - 频道 @TradesMax 找到 2 个视频
+2025-08-02 22:44:46,400 - INFO - 开始分析视频: 特朗普：佩洛西靠内幕信息发财！可耻！佩洛西：我没有！你才是！ #美股
+2025-08-02 22:44:46,401 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:45:09,055 - INFO - 视频分析完成
+2025-08-02 22:45:09,058 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-02 22:45:09,317 - INFO - 成功插入 2 条分析结果
+2025-08-02 22:45:09,318 - INFO - 视频 特朗普：佩洛西靠内幕信息发财！可耻！佩洛西：我没有！你才是！ #美股 分析完成，共 2 条结果
+2025-08-02 22:45:39,641 - INFO - 视频 美股 2025最强太空新股上市，是下一个SpaceX，有望超越Figma，RKLB，FireFly！ 已分析过，跳过
+2025-08-02 22:45:39,647 - INFO - 频道 @TradesMax 成功分析 2/2 个视频
+2025-08-02 22:45:40,723 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-08-02 22:45:40,726 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-08-02 22:45:40,726 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-08-02 22:45:41,327 - INFO - 找到 50 个视频
+2025-08-02 22:45:41,329 - INFO - 获取视频: 美股 “七上八下”，8月需谨慎！接下来如何操作？
+2025-08-02 22:45:41,329 - INFO - 获取视频: 2025火爆新股Figma上市！打新买入
+2025-08-02 22:45:41,332 - INFO - 过滤后取 2 个最新视频
+2025-08-02 22:45:41,390 - INFO - 视频已存储到数据库: 美股 “七上八下”，8月需谨慎！接下来如何操作？
+2025-08-02 22:45:41,405 - INFO - 视频 https://www.youtube.com/watch?v=updP9vmwd-w 已存在，跳过视频信息存储
+2025-08-02 22:45:41,405 - INFO - 视频已存储到数据库: 2025火爆新股Figma上市！打新买入
+2025-08-02 22:45:41,405 - INFO - 频道 @老李玩钱 找到 2 个视频
+2025-08-02 22:45:41,467 - INFO - 开始分析视频: 美股 “七上八下”，8月需谨慎！接下来如何操作？
+2025-08-02 22:45:41,468 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-02 22:47:04,275 - INFO - 视频分析完成
+2025-08-02 22:47:04,277 - INFO - 成功解析JSON，提取 23 条记录
+2025-08-02 22:47:05,832 - INFO - 成功插入 23 条分析结果
+2025-08-02 22:47:05,833 - INFO - 视频 美股 “七上八下”，8月需谨慎！接下来如何操作？ 分析完成，共 23 条结果
+2025-08-02 22:47:36,195 - INFO - 视频 2025火爆新股Figma上市！打新买入 已分析过，跳过
+2025-08-02 22:47:36,197 - INFO - 频道 @老李玩钱 成功分析 2/2 个视频
+2025-08-02 22:47:37,270 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-08-02 22:47:37,272 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-08-02 22:47:37,272 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-08-02 22:47:38,188 - INFO - 找到 50 个视频
+2025-08-02 22:47:38,193 - INFO - 过滤后取 0 个最新视频
+2025-08-02 22:47:38,194 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-08-02 22:47:39,252 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-08-02 22:47:39,257 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-08-02 22:47:39,258 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-08-02 22:47:39,663 - INFO - 找到 50 个视频
+2025-08-02 22:47:39,664 - INFO - 获取视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-02 22:47:39,664 - INFO - 获取视频: 全球投资逻辑又变了！亚马逊缺乏竞争力？CEO回答带崩股价；苹果4年最强增长，换机潮来了？通胀偏热阻碍降息；墨西哥关税推迟，韩国承诺3500亿投资；
+2025-08-02 22:47:39,665 - INFO - 获取视频: 鲍威尔守口如瓶，不怕晚！Meta盈利粉碎预期，微软Azure云暴涨近40%，AI正在让巨头越来越赚钱，GDP意外超预期，就业稳健；财政部现在这么做不可持续
+2025-08-02 22:47:39,666 - INFO - 过滤后取 3 个最新视频
+2025-08-02 22:47:39,807 - INFO - 视频已存储到数据库: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-02 22:47:39,834 - INFO - 视频 https://www.youtube.com/watch?v=NK1Qg9Fv9To 已存在，跳过视频信息存储
+2025-08-02 22:47:39,834 - INFO - 视频已存储到数据库: 全球投资逻辑又变了！亚马逊缺乏竞争力？CEO回答带崩股价；苹果4年最强增长，换机潮来了？通胀偏热阻碍降息；墨西哥关税推迟，韩国承诺3500亿投资；
+2025-08-02 22:47:39,847 - INFO - 视频 https://www.youtube.com/watch?v=B3p4Ikzo9rg 已存在，跳过视频信息存储
+2025-08-02 22:47:39,848 - INFO - 视频已存储到数据库: 鲍威尔守口如瓶，不怕晚！Meta盈利粉碎预期，微软Azure云暴涨近40%，AI正在让巨头越来越赚钱，GDP意外超预期，就业稳健；财政部现在这么做不可持续
+2025-08-02 22:47:39,848 - INFO - 频道 @MeiTouNews 找到 3 个视频
+2025-08-02 22:47:39,910 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-02 22:47:39,910 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 00:28:55,147 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 00:28:55,151 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 00:48:52,369 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 00:48:52,375 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 01:52:00,475 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 01:52:00,477 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-03 02:28:14,968 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 02:28:14,978 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 03:30:36,149 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 03:30:36,153 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 03:30:36,156 - WARNING - 视频 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了 分析失败，第 1 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 03:30:36,160 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 03:30:36,161 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 04:31:47,523 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 04:31:47,532 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 05:06:03,412 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 05:06:03,415 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 06:01:08,271 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 06:01:08,274 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-03 06:50:47,891 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 06:50:47,900 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 07:45:42,693 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 07:45:42,699 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 07:45:42,699 - WARNING - 视频 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了 分析失败，第 2 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 07:45:42,703 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 07:45:42,703 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 08:46:36,176 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 08:46:36,180 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 09:03:24,604 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 09:03:24,613 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 09:48:22,869 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 09:48:22,875 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-03 10:41:04,808 - INFO - 开始分析视频: 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了
+2025-08-03 10:41:04,817 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:10:56,358 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 11:10:56,363 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 11:10:56,364 - ERROR - 处理视频 市场怎么突然大跌？除了就业关税，背后还有更深层的原因，看懂才知道如何投资！川普兴奋，美联储理事意外辞职，空出位置了；制造业也出问题了 时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 11:10:56,586 - INFO - 视频 全球投资逻辑又变了！亚马逊缺乏竞争力？CEO回答带崩股价；苹果4年最强增长，换机潮来了？通胀偏热阻碍降息；墨西哥关税推迟，韩国承诺3500亿投资； 已分析过，跳过
+2025-08-03 11:10:56,632 - INFO - 视频 鲍威尔守口如瓶，不怕晚！Meta盈利粉碎预期，微软Azure云暴涨近40%，AI正在让巨头越来越赚钱，GDP意外超预期，就业稳健；财政部现在这么做不可持续 已分析过，跳过
+2025-08-03 11:10:56,632 - INFO - 频道 @MeiTouNews 成功分析 2/3 个视频
+2025-08-03 11:10:57,743 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-08-03 11:10:57,745 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-08-03 11:10:57,745 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-08-03 11:10:57,757 - ERROR - 获取最新视频时发生错误: [SYS] unknown error (_ssl.c:2580)
+2025-08-03 11:10:57,757 - WARNING - 第 1 次尝试失败: [SYS] unknown error (_ssl.c:2580)
+2025-08-03 11:26:05,326 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-08-03 11:26:06,028 - INFO - 找到 50 个视频
+2025-08-03 11:26:06,032 - INFO - 获取视频: I Lost $300,000 Worth of Bitcoin
+2025-08-03 11:26:06,032 - INFO - 获取视频: Elon Musk Owes Me $30,000
+2025-08-03 11:26:06,033 - INFO - 获取视频: Why I LOVE Buying Terrible Houses
+2025-08-03 11:26:06,035 - INFO - 过滤后取 3 个最新视频
+2025-08-03 11:26:06,128 - INFO - 视频已存储到数据库: I Lost $300,000 Worth of Bitcoin
+2025-08-03 11:26:06,148 - INFO - 视频已存储到数据库: Elon Musk Owes Me $30,000
+2025-08-03 11:26:06,165 - INFO - 视频 https://www.youtube.com/watch?v=TF8iy7Dzs18 已存在，跳过视频信息存储
+2025-08-03 11:26:06,165 - INFO - 视频已存储到数据库: Why I LOVE Buying Terrible Houses
+2025-08-03 11:26:06,165 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-08-03 11:26:06,324 - INFO - 开始分析视频: I Lost $300,000 Worth of Bitcoin
+2025-08-03 11:26:06,325 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:26:25,138 - INFO - 视频分析完成
+2025-08-03 11:26:25,140 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-03 11:26:25,437 - INFO - 成功插入 2 条分析结果
+2025-08-03 11:26:25,438 - INFO - 视频 I Lost $300,000 Worth of Bitcoin 分析完成，共 2 条结果
+2025-08-03 11:41:53,301 - INFO - 开始分析视频: Elon Musk Owes Me $30,000
+2025-08-03 11:41:53,303 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:42:29,221 - INFO - 视频分析完成
+2025-08-03 11:42:29,224 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-03 11:42:29,576 - INFO - 成功插入 4 条分析结果
+2025-08-03 11:42:29,577 - INFO - 视频 Elon Musk Owes Me $30,000 分析完成，共 4 条结果
+2025-08-03 11:47:09,299 - INFO - 视频 Why I LOVE Buying Terrible Houses 已分析过，跳过
+2025-08-03 11:47:09,302 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-08-03 11:47:10,439 - INFO - 处理频道: @bellafinance (11/19)
+2025-08-03 11:47:10,441 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-08-03 11:47:10,441 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-08-03 11:47:30,238 - INFO - 找到 50 个视频
+2025-08-03 11:47:30,242 - INFO - 获取视频: 中国面临大麻烦。。。
+2025-08-03 11:47:30,242 - INFO - 获取视频: 牛灾！突然大跳水！！到底发生了什么？个股解读： 苹果 亚马逊...
+2025-08-03 11:47:30,242 - INFO - 获取视频: 美股： 宏观层面乌云密布！个股： 大象也能跳舞, 后续...？巨硬~微软~何时再巨硬...？！
+2025-08-03 11:47:30,244 - INFO - 过滤后取 3 个最新视频
+2025-08-03 11:47:30,388 - INFO - 视频已存储到数据库: 中国面临大麻烦。。。
+2025-08-03 11:47:30,410 - INFO - 视频已存储到数据库: 牛灾！突然大跳水！！到底发生了什么？个股解读： 苹果 亚马逊...
+2025-08-03 11:47:30,425 - INFO - 视频 https://www.youtube.com/watch?v=7pkQduV_Yd0 已存在，跳过视频信息存储
+2025-08-03 11:47:30,426 - INFO - 视频已存储到数据库: 美股： 宏观层面乌云密布！个股： 大象也能跳舞, 后续...？巨硬~微软~何时再巨硬...？！
+2025-08-03 11:47:30,426 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-08-03 11:47:30,494 - INFO - 开始分析视频: 中国面临大麻烦。。。
+2025-08-03 11:47:30,495 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:49:52,364 - INFO - 视频分析完成
+2025-08-03 11:49:52,366 - INFO - 成功解析JSON，提取 10 条记录
+2025-08-03 11:49:52,858 - INFO - 成功插入 10 条分析结果
+2025-08-03 11:49:52,859 - INFO - 视频 中国面临大麻烦。。。 分析完成，共 10 条结果
+2025-08-03 11:50:23,112 - INFO - 开始分析视频: 牛灾！突然大跳水！！到底发生了什么？个股解读： 苹果 亚马逊...
+2025-08-03 11:50:23,112 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:52:03,104 - INFO - 视频分析完成
+2025-08-03 11:52:03,107 - INFO - 成功解析JSON，提取 14 条记录
+2025-08-03 11:52:03,784 - INFO - 成功插入 14 条分析结果
+2025-08-03 11:52:03,785 - INFO - 视频 牛灾！突然大跳水！！到底发生了什么？个股解读： 苹果 亚马逊... 分析完成，共 14 条结果
+2025-08-03 11:52:33,989 - INFO - 视频 美股： 宏观层面乌云密布！个股： 大象也能跳舞, 后续...？巨硬~微软~何时再巨硬...？！ 已分析过，跳过
+2025-08-03 11:52:33,990 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-08-03 11:52:35,138 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-08-03 11:52:35,140 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-08-03 11:52:35,140 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-08-03 11:52:35,793 - INFO - 找到 50 个视频
+2025-08-03 11:52:35,795 - INFO - 获取视频: Figma 瘋狂IPO：沒搶到怎麼辦？| 川普關稅再度來襲 | Amazon 財報暴雷 | RDDT 業績炸裂：買嗎？
+2025-08-03 11:52:35,795 - INFO - 获取视频: NVO 財測炸裂狂跌30% | META 重大利多暴漲 | GRAB 財報更新 | 嚴重低估機會？
+2025-08-03 11:52:35,796 - INFO - 过滤后取 2 个最新视频
+2025-08-03 11:52:35,818 - INFO - 视频 https://www.youtube.com/watch?v=Tom1-qxrlz0 已存在，跳过视频信息存储
+2025-08-03 11:52:35,819 - INFO - 视频已存储到数据库: Figma 瘋狂IPO：沒搶到怎麼辦？| 川普關稅再度來襲 | Amazon 財報暴雷 | RDDT 業績炸裂：買嗎？
+2025-08-03 11:52:35,830 - INFO - 视频 https://www.youtube.com/watch?v=07ZDgXZAoss 已存在，跳过视频信息存储
+2025-08-03 11:52:35,831 - INFO - 视频已存储到数据库: NVO 財測炸裂狂跌30% | META 重大利多暴漲 | GRAB 財報更新 | 嚴重低估機會？
+2025-08-03 11:52:35,831 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-08-03 11:52:35,878 - INFO - 视频 Figma 瘋狂IPO：沒搶到怎麼辦？| 川普關稅再度來襲 | Amazon 財報暴雷 | RDDT 業績炸裂：買嗎？ 已分析过，跳过
+2025-08-03 11:52:35,924 - INFO - 视频 NVO 財測炸裂狂跌30% | META 重大利多暴漲 | GRAB 財報更新 | 嚴重低估機會？ 已分析过，跳过
+2025-08-03 11:52:35,924 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-08-03 11:52:37,072 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-08-03 11:52:37,077 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-08-03 11:52:37,078 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-08-03 11:52:38,721 - INFO - 找到 50 个视频
+2025-08-03 11:52:38,721 - INFO - 获取视频: SoFi Stock Investors Must Watch! | #sofistock #sofistockanalysis #stocks #crypto #trading #news #btc
+2025-08-03 11:52:38,722 - INFO - 获取视频: Is Meta Stock a Buy Now? | #stocks #trading #crypto #news #stockmarket #bitcoin #ai #investing #meta
+2025-08-03 11:52:38,722 - INFO - 获取视频: Massive News for Novo Nordisk Stock Investors! | NVO Stock Analysis
+2025-08-03 11:52:38,722 - INFO - 获取视频: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 11:52:38,723 - INFO - 获取视频: Apple Stock Analysis: Buy or Sell?
+2025-08-03 11:52:38,723 - INFO - 获取视频: What's Going on With Microsoft Stock? | MSFT Stock Analysis
+2025-08-03 11:52:38,723 - INFO - 获取视频: SoFi Stock Investors Need to Know This! | SOFI Stock Analysis
+2025-08-03 11:52:38,723 - INFO - 获取视频: Should Investors Buy Visa Stock? | V Stock Analysis | Stablecoins | Crypto | Cryptocurrency
+2025-08-03 11:52:38,723 - INFO - 获取视频: SoFi Stock Taking Investors on Roller Coaster Ride | #stockmarket #stocks #news #trading #crypto
+2025-08-03 11:52:38,724 - INFO - 获取视频: Intel Stock Investors Get Massive News! | #stockmarket #trading #crypto #bitcoin #news #stocks #intc
+2025-08-03 11:52:38,724 - INFO - 获取视频: Shocking BigBear Stock Prediction! | #stockmarket #news #crypto #trading #bitcoin #investing #stocks
+2025-08-03 11:52:38,724 - INFO - 获取视频: Amazon Stock Analysis: Buy the Dip? | AMZN Stock Analysis
+2025-08-03 11:52:38,724 - INFO - 获取视频: Meta Stock Analysis: Buy or Sell? | Meta Earnings Review by CFA, Author, University Professor
+2025-08-03 11:52:38,724 - INFO - 获取视频: Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA
+2025-08-03 11:52:38,725 - INFO - 获取视频: Massive News for Intel Stock Investors! | INTC Stock Analysis | Undervalued AI Stocks to Buy
+2025-08-03 11:52:38,725 - INFO - 获取视频: My Shocking BigBear.ai Stock Price Prediction for 2026! | BBAI Stock Prediction | BigBear Stock News
+2025-08-03 11:52:38,725 - INFO - 获取视频: Intel Stock Investors Big News | #trading #crypto #stockmarket #bitcoin #news #stocks #intc #btc #ai
+2025-08-03 11:52:38,725 - INFO - 获取视频: SoFi Stock Investors Can Cheer This Factor! | #trading #crypto #bitcoin #news #stocks #news #sofi
+2025-08-03 11:52:38,725 - INFO - 获取视频: Buy PayPal Stock Now? #trading #crypto #cryptocurrency #bitcoin #stockmarket #stocks #news #pypl #ai
+2025-08-03 11:52:38,726 - INFO - 获取视频: Should Investors Buy United Health Stock? #trading #crypto #stockmarket #news #stocks #unh #unhstock
+2025-08-03 11:52:38,726 - INFO - 获取视频: Novo Nordisk Stock is CRASHING! Buy the Dip? | #trading #crypto #stockmarket #news #stocks #btc #nvo
+2025-08-03 11:52:38,726 - INFO - 获取视频: Buy SoundHoundAI Stock Before Earnings? | #trading #crypto #stockmarket #bitcoin #news #stocks #soun
+2025-08-03 11:52:38,726 - INFO - 获取视频: Why Did SoFi Stock Sale Announcement Cause Stock Price to Fall? | SOFI Stock Analysis
+2025-08-03 11:52:38,726 - INFO - 获取视频: Why Is Novo Nordisk Stock Crashing and is it a Buying Opportunity? | NVO Stock Analysis
+2025-08-03 11:52:38,726 - INFO - 获取视频: What's Going on With Intel Stock? | INTC Stock Analysis | Undervalued Semiconductor Stocks
+2025-08-03 11:52:38,727 - INFO - 获取视频: Great News for SoFi Stock Investors! | SOFI Stock Analysis
+2025-08-03 11:52:38,727 - INFO - 获取视频: Should Investors Buy PayPal Stock on the Dip? | PYPL Stock Analysis | Best Undervalued Growth Stocks
+2025-08-03 11:52:38,727 - INFO - 获取视频: Should You Buy SoundHound Stock Before August 7? | SOUN Stock Analysis
+2025-08-03 11:52:38,727 - INFO - 获取视频: 2 Undervalued AI Stocks to Buy! | #stocks #trading #stockmarket #crypto #stockmarket #news #ai #btc
+2025-08-03 11:52:38,727 - INFO - 获取视频: 3 Cheap Growth Stocks to Buy! | #stocks #stockmarket #investing #investment #invest #trading #news
+2025-08-03 11:52:38,727 - INFO - 获取视频: 4 Fantastic Stocks to Buy and Never Sell | #stocks #stockmarket #investing #investment #invest #news
+2025-08-03 11:52:38,728 - INFO - 获取视频: The Top Semiconductor Stock to Buy? | #stocks #news #crypto #stockmarket #trading #bitcoin #invest
+2025-08-03 11:52:38,728 - INFO - 过滤后取 32 个最新视频
+2025-08-03 11:52:38,748 - INFO - 视频已存储到数据库: SoFi Stock Investors Must Watch! | #sofistock #sofistockanalysis #stocks #crypto #trading #news #btc
+2025-08-03 11:52:38,761 - INFO - 视频已存储到数据库: Is Meta Stock a Buy Now? | #stocks #trading #crypto #news #stockmarket #bitcoin #ai #investing #meta
+2025-08-03 11:52:38,775 - INFO - 视频已存储到数据库: Massive News for Novo Nordisk Stock Investors! | NVO Stock Analysis
+2025-08-03 11:52:38,789 - INFO - 视频已存储到数据库: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 11:52:38,804 - INFO - 视频已存储到数据库: Apple Stock Analysis: Buy or Sell?
+2025-08-03 11:52:38,816 - INFO - 视频已存储到数据库: What's Going on With Microsoft Stock? | MSFT Stock Analysis
+2025-08-03 11:52:38,830 - INFO - 视频已存储到数据库: SoFi Stock Investors Need to Know This! | SOFI Stock Analysis
+2025-08-03 11:52:38,844 - INFO - 视频已存储到数据库: Should Investors Buy Visa Stock? | V Stock Analysis | Stablecoins | Crypto | Cryptocurrency
+2025-08-03 11:52:38,861 - INFO - 视频已存储到数据库: SoFi Stock Taking Investors on Roller Coaster Ride | #stockmarket #stocks #news #trading #crypto
+2025-08-03 11:52:38,875 - INFO - 视频已存储到数据库: Intel Stock Investors Get Massive News! | #stockmarket #trading #crypto #bitcoin #news #stocks #intc
+2025-08-03 11:52:38,890 - INFO - 视频已存储到数据库: Shocking BigBear Stock Prediction! | #stockmarket #news #crypto #trading #bitcoin #investing #stocks
+2025-08-03 11:52:38,903 - INFO - 视频已存储到数据库: Amazon Stock Analysis: Buy the Dip? | AMZN Stock Analysis
+2025-08-03 11:52:38,918 - INFO - 视频已存储到数据库: Meta Stock Analysis: Buy or Sell? | Meta Earnings Review by CFA, Author, University Professor
+2025-08-03 11:52:38,932 - INFO - 视频已存储到数据库: Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA
+2025-08-03 11:52:38,945 - INFO - 视频已存储到数据库: Massive News for Intel Stock Investors! | INTC Stock Analysis | Undervalued AI Stocks to Buy
+2025-08-03 11:52:38,959 - INFO - 视频已存储到数据库: My Shocking BigBear.ai Stock Price Prediction for 2026! | BBAI Stock Prediction | BigBear Stock News
+2025-08-03 11:52:38,973 - INFO - 视频已存储到数据库: Intel Stock Investors Big News | #trading #crypto #stockmarket #bitcoin #news #stocks #intc #btc #ai
+2025-08-03 11:52:38,993 - INFO - 视频已存储到数据库: SoFi Stock Investors Can Cheer This Factor! | #trading #crypto #bitcoin #news #stocks #news #sofi
+2025-08-03 11:52:39,004 - INFO - 视频 https://www.youtube.com/watch?v=bKWyGS1xnss 已存在，跳过视频信息存储
+2025-08-03 11:52:39,005 - INFO - 视频已存储到数据库: Buy PayPal Stock Now? #trading #crypto #cryptocurrency #bitcoin #stockmarket #stocks #news #pypl #ai
+2025-08-03 11:52:39,017 - INFO - 视频 https://www.youtube.com/watch?v=mDvAr0_VVLQ 已存在，跳过视频信息存储
+2025-08-03 11:52:39,018 - INFO - 视频已存储到数据库: Should Investors Buy United Health Stock? #trading #crypto #stockmarket #news #stocks #unh #unhstock
+2025-08-03 11:52:39,030 - INFO - 视频 https://www.youtube.com/watch?v=qvAaj4Xl2Y0 已存在，跳过视频信息存储
+2025-08-03 11:52:39,031 - INFO - 视频已存储到数据库: Novo Nordisk Stock is CRASHING! Buy the Dip? | #trading #crypto #stockmarket #news #stocks #btc #nvo
+2025-08-03 11:52:39,041 - INFO - 视频 https://www.youtube.com/watch?v=8FVOp71YiqA 已存在，跳过视频信息存储
+2025-08-03 11:52:39,041 - INFO - 视频已存储到数据库: Buy SoundHoundAI Stock Before Earnings? | #trading #crypto #stockmarket #bitcoin #news #stocks #soun
+2025-08-03 11:52:39,053 - INFO - 视频 https://www.youtube.com/watch?v=E5LJ1HzvV8o 已存在，跳过视频信息存储
+2025-08-03 11:52:39,055 - INFO - 视频已存储到数据库: Why Did SoFi Stock Sale Announcement Cause Stock Price to Fall? | SOFI Stock Analysis
+2025-08-03 11:52:39,066 - INFO - 视频 https://www.youtube.com/watch?v=mtR3bmlTXYc 已存在，跳过视频信息存储
+2025-08-03 11:52:39,066 - INFO - 视频已存储到数据库: Why Is Novo Nordisk Stock Crashing and is it a Buying Opportunity? | NVO Stock Analysis
+2025-08-03 11:52:39,087 - INFO - 视频 https://www.youtube.com/watch?v=fUFjVPH3TZQ 已存在，跳过视频信息存储
+2025-08-03 11:52:39,088 - INFO - 视频已存储到数据库: What's Going on With Intel Stock? | INTC Stock Analysis | Undervalued Semiconductor Stocks
+2025-08-03 11:52:39,099 - INFO - 视频 https://www.youtube.com/watch?v=F69ff1X0npQ 已存在，跳过视频信息存储
+2025-08-03 11:52:39,099 - INFO - 视频已存储到数据库: Great News for SoFi Stock Investors! | SOFI Stock Analysis
+2025-08-03 11:52:39,111 - INFO - 视频 https://www.youtube.com/watch?v=XMZ8YNFeoEI 已存在，跳过视频信息存储
+2025-08-03 11:52:39,111 - INFO - 视频已存储到数据库: Should Investors Buy PayPal Stock on the Dip? | PYPL Stock Analysis | Best Undervalued Growth Stocks
+2025-08-03 11:52:39,123 - INFO - 视频 https://www.youtube.com/watch?v=4E0ZlXZfK_s 已存在，跳过视频信息存储
+2025-08-03 11:52:39,123 - INFO - 视频已存储到数据库: Should You Buy SoundHound Stock Before August 7? | SOUN Stock Analysis
+2025-08-03 11:52:39,134 - INFO - 视频 https://www.youtube.com/watch?v=hEnwjiq_wtU 已存在，跳过视频信息存储
+2025-08-03 11:52:39,138 - INFO - 视频已存储到数据库: 2 Undervalued AI Stocks to Buy! | #stocks #trading #stockmarket #crypto #stockmarket #news #ai #btc
+2025-08-03 11:52:39,181 - INFO - 视频 https://www.youtube.com/watch?v=EKN2nkwVz6I 已存在，跳过视频信息存储
+2025-08-03 11:52:39,182 - INFO - 视频已存储到数据库: 3 Cheap Growth Stocks to Buy! | #stocks #stockmarket #investing #investment #invest #trading #news
+2025-08-03 11:52:39,194 - INFO - 视频 https://www.youtube.com/watch?v=q32_9a3GxEc 已存在，跳过视频信息存储
+2025-08-03 11:52:39,195 - INFO - 视频已存储到数据库: 4 Fantastic Stocks to Buy and Never Sell | #stocks #stockmarket #investing #investment #invest #news
+2025-08-03 11:52:39,214 - INFO - 视频 https://www.youtube.com/watch?v=noutv8LkQRo 已存在，跳过视频信息存储
+2025-08-03 11:52:39,218 - INFO - 视频已存储到数据库: The Top Semiconductor Stock to Buy? | #stocks #news #crypto #stockmarket #trading #bitcoin #invest
+2025-08-03 11:52:39,218 - INFO - 频道 @parkevtatevosiancfa9544 找到 32 个视频
+2025-08-03 11:52:39,286 - INFO - 开始分析视频: SoFi Stock Investors Must Watch! | #sofistock #sofistockanalysis #stocks #crypto #trading #news #btc
+2025-08-03 11:52:39,286 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 11:57:18,949 - INFO - 视频分析完成
+2025-08-03 11:57:18,951 - INFO - 成功解析JSON，提取 5 条记录
+2025-08-03 11:57:19,346 - INFO - 成功插入 5 条分析结果
+2025-08-03 11:57:19,347 - INFO - 视频 SoFi Stock Investors Must Watch! | #sofistock #sofistockanalysis #stocks #crypto #trading #news #btc 分析完成，共 5 条结果
+2025-08-03 12:02:01,274 - INFO - 开始分析视频: Is Meta Stock a Buy Now? | #stocks #trading #crypto #news #stockmarket #bitcoin #ai #investing #meta
+2025-08-03 12:02:01,276 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 12:02:29,452 - INFO - 视频分析完成
+2025-08-03 12:02:29,454 - INFO - 成功解析JSON，提取 6 条记录
+2025-08-03 12:02:29,818 - INFO - 成功插入 6 条分析结果
+2025-08-03 12:02:29,818 - INFO - 视频 Is Meta Stock a Buy Now? | #stocks #trading #crypto #news #stockmarket #bitcoin #ai #investing #meta 分析完成，共 6 条结果
+2025-08-03 12:19:35,927 - INFO - 开始分析视频: Massive News for Novo Nordisk Stock Investors! | NVO Stock Analysis
+2025-08-03 12:19:35,934 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 12:20:03,156 - INFO - 视频分析完成
+2025-08-03 12:20:03,158 - INFO - 成功解析JSON，提取 9 条记录
+2025-08-03 12:20:03,695 - INFO - 成功插入 9 条分析结果
+2025-08-03 12:20:03,695 - INFO - 视频 Massive News for Novo Nordisk Stock Investors! | NVO Stock Analysis 分析完成，共 9 条结果
+2025-08-03 12:20:33,971 - INFO - 开始分析视频: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 12:20:33,972 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 13:07:21,202 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 13:07:21,206 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 13:25:25,962 - INFO - 开始分析视频: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 13:25:25,970 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 14:09:35,031 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 14:09:35,036 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-03 14:43:29,666 - INFO - 开始分析视频: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 14:43:29,674 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 15:11:31,624 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 15:11:31,628 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 15:11:31,628 - WARNING - 视频 Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis 分析失败，第 1 次尝试: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 15:11:31,632 - INFO - 开始分析视频: Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis
+2025-08-03 15:11:31,633 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 15:12:01,498 - INFO - 视频分析完成
+2025-08-03 15:12:01,499 - INFO - 成功解析JSON，提取 15 条记录
+2025-08-03 15:12:02,235 - INFO - 成功插入 15 条分析结果
+2025-08-03 15:12:02,235 - INFO - 视频 Amazon Stock Investors Need to Know This Before Buying or Selling the Stock | AMZN Stock analysis 分析完成，共 15 条结果
+2025-08-03 15:12:32,401 - INFO - 开始分析视频: Apple Stock Analysis: Buy or Sell?
+2025-08-03 15:12:32,403 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 15:14:00,538 - INFO - 视频分析完成
+2025-08-03 15:14:00,541 - INFO - 成功解析JSON，提取 13 条记录
+2025-08-03 15:14:01,174 - INFO - 成功插入 13 条分析结果
+2025-08-03 15:14:01,174 - INFO - 视频 Apple Stock Analysis: Buy or Sell? 分析完成，共 13 条结果
+2025-08-03 15:14:31,424 - INFO - 开始分析视频: What's Going on With Microsoft Stock? | MSFT Stock Analysis
+2025-08-03 15:14:31,425 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 15:33:23,627 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 15:33:23,632 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 15:34:23,749 - INFO - 开始分析视频: What's Going on With Microsoft Stock? | MSFT Stock Analysis
+2025-08-03 15:34:23,752 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 16:12:19,560 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 16:12:19,566 - WARNING - 第 2 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 120.0秒后重试
+2025-08-03 16:14:19,711 - INFO - 开始分析视频: What's Going on With Microsoft Stock? | MSFT Stock Analysis
+2025-08-03 16:14:19,716 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 16:14:59,957 - INFO - 视频分析完成
+2025-08-03 16:14:59,959 - INFO - 成功解析JSON，提取 10 条记录
+2025-08-03 16:15:00,458 - INFO - 成功插入 10 条分析结果
+2025-08-03 16:15:00,459 - INFO - 视频 What's Going on With Microsoft Stock? | MSFT Stock Analysis 分析完成，共 10 条结果
+2025-08-03 16:15:30,649 - INFO - 开始分析视频: SoFi Stock Investors Need to Know This! | SOFI Stock Analysis
+2025-08-03 16:15:30,650 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 16:16:21,387 - INFO - 视频分析完成
+2025-08-03 16:16:21,390 - INFO - 成功解析JSON，提取 11 条记录
+2025-08-03 16:16:21,970 - INFO - 成功插入 11 条分析结果
+2025-08-03 16:16:21,971 - INFO - 视频 SoFi Stock Investors Need to Know This! | SOFI Stock Analysis 分析完成，共 11 条结果
+2025-08-03 16:16:52,241 - INFO - 开始分析视频: Should Investors Buy Visa Stock? | V Stock Analysis | Stablecoins | Crypto | Cryptocurrency
+2025-08-03 16:16:52,242 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 16:17:31,321 - INFO - 视频分析完成
+2025-08-03 16:17:31,323 - INFO - 成功解析JSON，提取 6 条记录
+2025-08-03 16:17:31,673 - INFO - 成功插入 6 条分析结果
+2025-08-03 16:17:31,674 - INFO - 视频 Should Investors Buy Visa Stock? | V Stock Analysis | Stablecoins | Crypto | Cryptocurrency 分析完成，共 6 条结果
+2025-08-03 16:18:01,983 - INFO - 开始分析视频: SoFi Stock Taking Investors on Roller Coaster Ride | #stockmarket #stocks #news #trading #crypto
+2025-08-03 16:18:01,984 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 16:55:17,798 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 16:55:17,805 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 17:13:40,830 - INFO - 开始分析视频: SoFi Stock Taking Investors on Roller Coaster Ride | #stockmarket #stocks #news #trading #crypto
+2025-08-03 17:13:40,841 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 17:14:02,255 - INFO - 视频分析完成
+2025-08-03 17:14:02,258 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-03 17:14:02,528 - INFO - 成功插入 2 条分析结果
+2025-08-03 17:14:02,529 - INFO - 视频 SoFi Stock Taking Investors on Roller Coaster Ride | #stockmarket #stocks #news #trading #crypto 分析完成，共 2 条结果
+2025-08-03 17:14:32,776 - INFO - 开始分析视频: Intel Stock Investors Get Massive News! | #stockmarket #trading #crypto #bitcoin #news #stocks #intc
+2025-08-03 17:14:32,778 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 17:15:24,449 - INFO - 视频分析完成
+2025-08-03 17:15:24,452 - INFO - 成功解析JSON，提取 7 条记录
+2025-08-03 17:15:24,781 - INFO - 成功插入 7 条分析结果
+2025-08-03 17:15:24,781 - INFO - 视频 Intel Stock Investors Get Massive News! | #stockmarket #trading #crypto #bitcoin #news #stocks #intc 分析完成，共 7 条结果
+2025-08-03 17:15:54,987 - INFO - 开始分析视频: Shocking BigBear Stock Prediction! | #stockmarket #news #crypto #trading #bitcoin #investing #stocks
+2025-08-03 17:15:54,988 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 17:16:39,407 - INFO - 视频分析完成
+2025-08-03 17:16:39,409 - INFO - 成功解析JSON，提取 6 条记录
+2025-08-03 17:16:39,707 - INFO - 成功插入 6 条分析结果
+2025-08-03 17:16:39,711 - INFO - 视频 Shocking BigBear Stock Prediction! | #stockmarket #news #crypto #trading #bitcoin #investing #stocks 分析完成，共 6 条结果
+2025-08-03 17:17:09,992 - INFO - 开始分析视频: Amazon Stock Analysis: Buy the Dip? | AMZN Stock Analysis
+2025-08-03 17:17:09,994 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 17:19:18,474 - INFO - 视频分析完成
+2025-08-03 17:19:18,476 - INFO - 成功解析JSON，提取 14 条记录
+2025-08-03 17:19:19,145 - INFO - 成功插入 14 条分析结果
+2025-08-03 17:19:19,146 - INFO - 视频 Amazon Stock Analysis: Buy the Dip? | AMZN Stock Analysis 分析完成，共 14 条结果
+2025-08-03 17:36:10,466 - INFO - 开始分析视频: Meta Stock Analysis: Buy or Sell? | Meta Earnings Review by CFA, Author, University Professor
+2025-08-03 17:36:10,469 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:12:23,250 - ERROR - 调用Gemini API时发生错误: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response')))
+2025-08-03 18:12:23,257 - WARNING - 第 1 次尝试失败: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Max retries exceeded with url: /v1beta/models/gemini-2.5-flash:generateContent (Caused by ProxyError('Unable to connect to proxy', RemoteDisconnected('Remote end closed connection without response'))), 60.0秒后重试
+2025-08-03 18:13:23,423 - INFO - 开始分析视频: Meta Stock Analysis: Buy or Sell? | Meta Earnings Review by CFA, Author, University Professor
+2025-08-03 18:13:23,431 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:13:56,750 - INFO - 视频分析完成
+2025-08-03 18:13:56,751 - INFO - 成功解析JSON，提取 9 条记录
+2025-08-03 18:13:57,215 - INFO - 成功插入 9 条分析结果
+2025-08-03 18:13:57,217 - INFO - 视频 Meta Stock Analysis: Buy or Sell? | Meta Earnings Review by CFA, Author, University Professor 分析完成，共 9 条结果
+2025-08-03 18:14:27,380 - INFO - 开始分析视频: Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA
+2025-08-03 18:14:27,381 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:15:40,490 - INFO - 视频分析完成
+2025-08-03 18:15:40,495 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=pg0YLopmVvo",
+        "blogger_name": "@parkevtatevosiancfa9544",
+        "video_date": "2025-08-01 13:45:05",
+        "news_event": "Micr
+2025-08-03 18:15:40,495 - WARNING - 视频 Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA JSON解析失败，第 1 次尝试，准备重新分析
+2025-08-03 18:15:40,496 - INFO - 开始分析视频: Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA
+2025-08-03 18:15:40,496 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:15:57,904 - INFO - 视频分析完成
+2025-08-03 18:15:57,904 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-03 18:15:58,466 - INFO - 成功插入 4 条分析结果
+2025-08-03 18:15:58,470 - INFO - 视频 Microsoft Stock Analysis: Buy or Sell? | MSFT Stock Analysis | Microsoft Earnings Review by CFA 分析完成，共 4 条结果
+2025-08-03 18:16:28,688 - INFO - 开始分析视频: Massive News for Intel Stock Investors! | INTC Stock Analysis | Undervalued AI Stocks to Buy
+2025-08-03 18:16:28,688 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:17:37,569 - INFO - 视频分析完成
+2025-08-03 18:17:37,572 - INFO - 成功解析JSON，提取 7 条记录
+2025-08-03 18:17:37,973 - INFO - 成功插入 7 条分析结果
+2025-08-03 18:17:37,974 - INFO - 视频 Massive News for Intel Stock Investors! | INTC Stock Analysis | Undervalued AI Stocks to Buy 分析完成，共 7 条结果
+2025-08-03 18:18:08,171 - INFO - 开始分析视频: My Shocking BigBear.ai Stock Price Prediction for 2026! | BBAI Stock Prediction | BigBear Stock News
+2025-08-03 18:18:08,172 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:19:16,829 - INFO - 视频分析完成
+2025-08-03 18:19:16,834 - INFO - 成功解析JSON，提取 8 条记录
+2025-08-03 18:19:17,195 - INFO - 成功插入 8 条分析结果
+2025-08-03 18:19:17,195 - INFO - 视频 My Shocking BigBear.ai Stock Price Prediction for 2026! | BBAI Stock Prediction | BigBear Stock News 分析完成，共 8 条结果
+2025-08-03 18:19:47,397 - INFO - 开始分析视频: Intel Stock Investors Big News | #trading #crypto #stockmarket #bitcoin #news #stocks #intc #btc #ai
+2025-08-03 18:19:47,398 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:20:24,706 - INFO - 视频分析完成
+2025-08-03 18:20:24,708 - INFO - 成功解析JSON，提取 6 条记录
+2025-08-03 18:20:25,007 - INFO - 成功插入 6 条分析结果
+2025-08-03 18:20:25,007 - INFO - 视频 Intel Stock Investors Big News | #trading #crypto #stockmarket #bitcoin #news #stocks #intc #btc #ai 分析完成，共 6 条结果
+2025-08-03 18:20:55,166 - INFO - 开始分析视频: SoFi Stock Investors Can Cheer This Factor! | #trading #crypto #bitcoin #news #stocks #news #sofi
+2025-08-03 18:20:55,167 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:21:30,176 - INFO - 视频分析完成
+2025-08-03 18:21:30,179 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-03 18:21:30,289 - INFO - 成功插入 2 条分析结果
+2025-08-03 18:21:30,290 - INFO - 视频 SoFi Stock Investors Can Cheer This Factor! | #trading #crypto #bitcoin #news #stocks #news #sofi 分析完成，共 2 条结果
+2025-08-03 18:22:00,465 - INFO - 视频 Buy PayPal Stock Now? #trading #crypto #cryptocurrency #bitcoin #stockmarket #stocks #news #pypl #ai 已分析过，跳过
+2025-08-03 18:22:00,513 - INFO - 视频 Should Investors Buy United Health Stock? #trading #crypto #stockmarket #news #stocks #unh #unhstock 已分析过，跳过
+2025-08-03 18:22:00,562 - INFO - 视频 Novo Nordisk Stock is CRASHING! Buy the Dip? | #trading #crypto #stockmarket #news #stocks #btc #nvo 已分析过，跳过
+2025-08-03 18:22:00,610 - INFO - 视频 Buy SoundHoundAI Stock Before Earnings? | #trading #crypto #stockmarket #bitcoin #news #stocks #soun 已分析过，跳过
+2025-08-03 18:22:00,656 - INFO - 视频 Why Did SoFi Stock Sale Announcement Cause Stock Price to Fall? | SOFI Stock Analysis 已分析过，跳过
+2025-08-03 18:22:00,702 - INFO - 视频 Why Is Novo Nordisk Stock Crashing and is it a Buying Opportunity? | NVO Stock Analysis 已分析过，跳过
+2025-08-03 18:22:00,749 - INFO - 视频 What's Going on With Intel Stock? | INTC Stock Analysis | Undervalued Semiconductor Stocks 已分析过，跳过
+2025-08-03 18:22:00,797 - INFO - 视频 Great News for SoFi Stock Investors! | SOFI Stock Analysis 已分析过，跳过
+2025-08-03 18:22:00,842 - INFO - 视频 Should Investors Buy PayPal Stock on the Dip? | PYPL Stock Analysis | Best Undervalued Growth Stocks 已分析过，跳过
+2025-08-03 18:22:00,888 - INFO - 视频 Should You Buy SoundHound Stock Before August 7? | SOUN Stock Analysis 已分析过，跳过
+2025-08-03 18:22:00,934 - INFO - 视频 2 Undervalued AI Stocks to Buy! | #stocks #trading #stockmarket #crypto #stockmarket #news #ai #btc 已分析过，跳过
+2025-08-03 18:22:00,982 - INFO - 视频 3 Cheap Growth Stocks to Buy! | #stocks #stockmarket #investing #investment #invest #trading #news 已分析过，跳过
+2025-08-03 18:22:01,028 - INFO - 视频 4 Fantastic Stocks to Buy and Never Sell | #stocks #stockmarket #investing #investment #invest #news 已分析过，跳过
+2025-08-03 18:22:01,079 - INFO - 视频 The Top Semiconductor Stock to Buy? | #stocks #news #crypto #stockmarket #trading #bitcoin #invest 已分析过，跳过
+2025-08-03 18:22:01,080 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 32/32 个视频
+2025-08-03 18:22:02,224 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-08-03 18:22:02,226 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-08-03 18:22:02,226 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-08-03 18:22:03,972 - INFO - 找到 50 个视频
+2025-08-03 18:22:03,974 - INFO - 获取视频: Markets Drop! But These Stocks Are Still Leading
+2025-08-03 18:22:03,974 - INFO - 获取视频: 10 Stocks That Control the Market
+2025-08-03 18:22:03,974 - INFO - 获取视频: This Hasn’t Happened at the Fed Since 1993!
+2025-08-03 18:22:03,975 - INFO - 过滤后取 3 个最新视频
+2025-08-03 18:22:03,988 - INFO - 视频已存储到数据库: Markets Drop! But These Stocks Are Still Leading
+2025-08-03 18:22:04,003 - INFO - 视频已存储到数据库: 10 Stocks That Control the Market
+2025-08-03 18:22:04,015 - INFO - 视频 https://www.youtube.com/watch?v=05Xo1cSYZAs 已存在，跳过视频信息存储
+2025-08-03 18:22:04,016 - INFO - 视频已存储到数据库: This Hasn’t Happened at the Fed Since 1993!
+2025-08-03 18:22:04,016 - INFO - 频道 @StockChartsTV 找到 3 个视频
+2025-08-03 18:22:04,078 - INFO - 开始分析视频: Markets Drop! But These Stocks Are Still Leading
+2025-08-03 18:22:04,079 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:24:48,026 - INFO - 视频分析完成
+2025-08-03 18:24:48,031 - INFO - 成功解析JSON，提取 30 条记录
+2025-08-03 18:24:49,446 - INFO - 成功插入 30 条分析结果
+2025-08-03 18:24:49,447 - INFO - 视频 Markets Drop! But These Stocks Are Still Leading 分析完成，共 30 条结果
+2025-08-03 18:25:19,674 - INFO - 开始分析视频: 10 Stocks That Control the Market
+2025-08-03 18:25:19,675 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:26:02,480 - INFO - 视频分析完成
+2025-08-03 18:26:02,482 - INFO - 成功解析JSON，提取 12 条记录
+2025-08-03 18:26:03,133 - INFO - 成功插入 12 条分析结果
+2025-08-03 18:26:03,133 - INFO - 视频 10 Stocks That Control the Market 分析完成，共 12 条结果
+2025-08-03 18:26:33,375 - INFO - 视频 This Hasn’t Happened at the Fed Since 1993! 已分析过，跳过
+2025-08-03 18:26:33,376 - INFO - 频道 @StockChartsTV 成功分析 3/3 个视频
+2025-08-03 18:26:34,512 - INFO - 处理频道: @claytrader (15/19)
+2025-08-03 18:26:34,513 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-08-03 18:26:34,513 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-08-03 18:26:35,130 - INFO - 找到 50 个视频
+2025-08-03 18:26:35,131 - INFO - 过滤后取 0 个最新视频
+2025-08-03 18:26:35,132 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-08-03 18:26:36,259 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-08-03 18:26:36,261 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-08-03 18:26:36,262 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-08-03 18:26:37,015 - INFO - 找到 50 个视频
+2025-08-03 18:26:37,017 - INFO - 获取视频: Inside The AI Job Shock: CEOs Warn Of Massive Disruption
+2025-08-03 18:26:37,017 - INFO - 获取视频: Long Overdue Break Of Key Level; Meta, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-08-03 18:26:37,017 - INFO - 获取视频: All Eyes On Palantir, Shopify And AMD As Tech Earnings Continue | Earnings Cheat Sheet | IBD
+2025-08-03 18:26:37,017 - INFO - 获取视频: Nasdaq, S&P 500 Fade After Strong Start; Meta, Ouster, Shark Ninja In Focus | Stock Market Today
+2025-08-03 18:26:37,017 - INFO - 获取视频: Nano Nuclear CEO discusses the company’s path to profitability.
+2025-08-03 18:26:37,018 - INFO - 过滤后取 5 个最新视频
+2025-08-03 18:26:37,077 - INFO - 视频已存储到数据库: Inside The AI Job Shock: CEOs Warn Of Massive Disruption
+2025-08-03 18:26:37,091 - INFO - 视频已存储到数据库: Long Overdue Break Of Key Level; Meta, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-08-03 18:26:37,105 - INFO - 视频已存储到数据库: All Eyes On Palantir, Shopify And AMD As Tech Earnings Continue | Earnings Cheat Sheet | IBD
+2025-08-03 18:26:37,116 - INFO - 视频 https://www.youtube.com/watch?v=3FnaG47zxtc 已存在，跳过视频信息存储
+2025-08-03 18:26:37,116 - INFO - 视频已存储到数据库: Nasdaq, S&P 500 Fade After Strong Start; Meta, Ouster, Shark Ninja In Focus | Stock Market Today
+2025-08-03 18:26:37,127 - INFO - 视频 https://www.youtube.com/watch?v=n6hqqy314-4 已存在，跳过视频信息存储
+2025-08-03 18:26:37,128 - INFO - 视频已存储到数据库: Nano Nuclear CEO discusses the company’s path to profitability.
+2025-08-03 18:26:37,129 - INFO - 频道 @investorsbusinessdaily 找到 5 个视频
+2025-08-03 18:26:37,174 - INFO - 开始分析视频: Inside The AI Job Shock: CEOs Warn Of Massive Disruption
+2025-08-03 18:26:37,174 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:27:56,622 - INFO - 视频分析完成
+2025-08-03 18:27:56,626 - INFO - 成功解析JSON，提取 31 条记录
+2025-08-03 18:27:58,222 - INFO - 成功插入 31 条分析结果
+2025-08-03 18:27:58,226 - INFO - 视频 Inside The AI Job Shock: CEOs Warn Of Massive Disruption 分析完成，共 31 条结果
+2025-08-03 18:28:28,429 - INFO - 开始分析视频: Long Overdue Break Of Key Level; Meta, DoorDash, Urban Outfitters In Focus | Stock Market Today
+2025-08-03 18:28:28,430 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:31:38,912 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1356679) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-08-03 18:31:38,915 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1356679) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-08-03 18:31:38,916 - ERROR - 处理视频 Long Overdue Break Of Key Level; Meta, DoorDash, Urban Outfitters In Focus | Stock Market Today 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1356679) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-08-03 18:31:39,010 - INFO - 开始分析视频: All Eyes On Palantir, Shopify And AMD As Tech Earnings Continue | Earnings Cheat Sheet | IBD
+2025-08-03 18:31:39,010 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:33:30,564 - INFO - 视频分析完成
+2025-08-03 18:33:30,568 - INFO - 成功解析JSON，提取 12 条记录
+2025-08-03 18:33:31,137 - INFO - 成功插入 12 条分析结果
+2025-08-03 18:33:31,138 - INFO - 视频 All Eyes On Palantir, Shopify And AMD As Tech Earnings Continue | Earnings Cheat Sheet | IBD 分析完成，共 12 条结果
+2025-08-03 18:34:01,360 - INFO - 视频 Nasdaq, S&P 500 Fade After Strong Start; Meta, Ouster, Shark Ninja In Focus | Stock Market Today 已分析过，跳过
+2025-08-03 18:34:01,422 - INFO - 视频 Nano Nuclear CEO discusses the company’s path to profitability. 已分析过，跳过
+2025-08-03 18:34:01,422 - INFO - 频道 @investorsbusinessdaily 成功分析 4/5 个视频
+2025-08-03 18:34:02,563 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-08-03 18:34:02,566 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-08-03 18:34:02,566 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-08-03 18:34:03,495 - INFO - 找到 50 个视频
+2025-08-03 18:34:03,496 - INFO - 获取视频: 💊 This Pharma Darling Is Flashing a $1K Setup! 🤑
+2025-08-03 18:34:03,496 - INFO - 获取视频: 🍋 Lulu’s Lost 45%…Reversal Play or Value Trap? 🫣
+2025-08-03 18:34:03,496 - INFO - 获取视频: Loading Aug. WINs 🚨 Stock Market Moves
+2025-08-03 18:34:03,497 - INFO - 获取视频: 🏹 Robin’s Not Stealing Wins Anymore…Watch This Level! 🔍
+2025-08-03 18:34:03,497 - INFO - 获取视频: 🚨 FIG IPO Traders! Watch These 2 Key Levels Closely! 🤔
+2025-08-03 18:34:03,497 - INFO - 获取视频: 🍏 Calls Are Exploding on This Tech Titan Ahead of Earnings! 📊
+2025-08-03 18:34:03,497 - INFO - 获取视频: FIG Blast OFF 🚀 Making Big Bucks #fig #aapl
+2025-08-03 18:34:03,497 - INFO - 获取视频: New IPO Just Triggered a Circle-Like Setup 📊👀
+2025-08-03 18:34:03,498 - INFO - 过滤后取 8 个最新视频
+2025-08-03 18:34:03,525 - INFO - 视频已存储到数据库: 💊 This Pharma Darling Is Flashing a $1K Setup! 🤑
+2025-08-03 18:34:03,539 - INFO - 视频已存储到数据库: 🍋 Lulu’s Lost 45%…Reversal Play or Value Trap? 🫣
+2025-08-03 18:34:03,554 - INFO - 视频已存储到数据库: Loading Aug. WINs 🚨 Stock Market Moves
+2025-08-03 18:34:03,573 - INFO - 视频已存储到数据库: 🏹 Robin’s Not Stealing Wins Anymore…Watch This Level! 🔍
+2025-08-03 18:34:03,586 - INFO - 视频已存储到数据库: 🚨 FIG IPO Traders! Watch These 2 Key Levels Closely! 🤔
+2025-08-03 18:34:03,599 - INFO - 视频 https://www.youtube.com/watch?v=egd9X_tHz6U 已存在，跳过视频信息存储
+2025-08-03 18:34:03,599 - INFO - 视频已存储到数据库: 🍏 Calls Are Exploding on This Tech Titan Ahead of Earnings! 📊
+2025-08-03 18:34:03,610 - INFO - 视频 https://www.youtube.com/watch?v=Vyp1IPoJt0Q 已存在，跳过视频信息存储
+2025-08-03 18:34:03,610 - INFO - 视频已存储到数据库: FIG Blast OFF 🚀 Making Big Bucks #fig #aapl
+2025-08-03 18:34:03,624 - INFO - 视频 https://www.youtube.com/watch?v=TJle7kuHY4c 已存在，跳过视频信息存储
+2025-08-03 18:34:03,625 - INFO - 视频已存储到数据库: New IPO Just Triggered a Circle-Like Setup 📊👀
+2025-08-03 18:34:03,625 - INFO - 频道 @StockswithJosh 找到 8 个视频
+2025-08-03 18:34:03,678 - INFO - 开始分析视频: 💊 This Pharma Darling Is Flashing a $1K Setup! 🤑
+2025-08-03 18:34:03,679 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:34:20,390 - INFO - 视频分析完成
+2025-08-03 18:34:20,392 - INFO - 成功解析JSON，提取 1 条记录
+2025-08-03 18:34:20,472 - INFO - 成功插入 1 条分析结果
+2025-08-03 18:34:20,473 - INFO - 视频 💊 This Pharma Darling Is Flashing a $1K Setup! 🤑 分析完成，共 1 条结果
+2025-08-03 18:34:50,695 - INFO - 开始分析视频: 🍋 Lulu’s Lost 45%…Reversal Play or Value Trap? 🫣
+2025-08-03 18:34:50,696 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:35:03,497 - INFO - 视频分析完成
+2025-08-03 18:35:03,499 - INFO - 成功解析JSON，提取 1 条记录
+2025-08-03 18:35:03,576 - INFO - 成功插入 1 条分析结果
+2025-08-03 18:35:03,577 - INFO - 视频 🍋 Lulu’s Lost 45%…Reversal Play or Value Trap? 🫣 分析完成，共 1 条结果
+2025-08-03 18:35:33,798 - INFO - 开始分析视频: Loading Aug. WINs 🚨 Stock Market Moves
+2025-08-03 18:35:33,799 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:36:42,062 - INFO - 视频分析完成
+2025-08-03 18:36:42,066 - INFO - 成功解析JSON，提取 18 条记录
+2025-08-03 18:36:42,899 - INFO - 成功插入 18 条分析结果
+2025-08-03 18:36:42,899 - INFO - 视频 Loading Aug. WINs 🚨 Stock Market Moves 分析完成，共 18 条结果
+2025-08-03 18:37:13,103 - INFO - 开始分析视频: 🏹 Robin’s Not Stealing Wins Anymore…Watch This Level! 🔍
+2025-08-03 18:37:13,104 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:37:41,499 - INFO - 视频分析完成
+2025-08-03 18:37:41,501 - INFO - 成功解析JSON，提取 1 条记录
+2025-08-03 18:37:41,561 - INFO - 成功插入 1 条分析结果
+2025-08-03 18:37:41,562 - INFO - 视频 🏹 Robin’s Not Stealing Wins Anymore…Watch This Level! 🔍 分析完成，共 1 条结果
+2025-08-03 18:38:11,806 - INFO - 开始分析视频: 🚨 FIG IPO Traders! Watch These 2 Key Levels Closely! 🤔
+2025-08-03 18:38:11,807 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:38:47,652 - INFO - 视频分析完成
+2025-08-03 18:38:47,654 - INFO - 成功解析JSON，提取 7 条记录
+2025-08-03 18:38:48,021 - INFO - 成功插入 7 条分析结果
+2025-08-03 18:38:48,021 - INFO - 视频 🚨 FIG IPO Traders! Watch These 2 Key Levels Closely! 🤔 分析完成，共 7 条结果
+2025-08-03 18:39:18,262 - INFO - 视频 🍏 Calls Are Exploding on This Tech Titan Ahead of Earnings! 📊 已分析过，跳过
+2025-08-03 18:39:18,309 - INFO - 视频 FIG Blast OFF 🚀 Making Big Bucks #fig #aapl 已分析过，跳过
+2025-08-03 18:39:18,355 - INFO - 视频 New IPO Just Triggered a Circle-Like Setup 📊👀 已分析过，跳过
+2025-08-03 18:39:18,356 - INFO - 频道 @StockswithJosh 成功分析 8/8 个视频
+2025-08-03 18:39:19,452 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-08-03 18:39:19,453 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-08-03 18:39:19,453 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-08-03 18:39:20,168 - INFO - 找到 50 个视频
+2025-08-03 18:39:20,169 - INFO - 获取视频: MASSIVE Earnings Reports: Rating 7 Stocks a BUY, SELL, or HOLD
+2025-08-03 18:39:20,170 - INFO - 过滤后取 1 个最新视频
+2025-08-03 18:39:20,222 - INFO - 视频已存储到数据库: MASSIVE Earnings Reports: Rating 7 Stocks a BUY, SELL, or HOLD
+2025-08-03 18:39:20,222 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-08-03 18:39:20,265 - INFO - 开始分析视频: MASSIVE Earnings Reports: Rating 7 Stocks a BUY, SELL, or HOLD
+2025-08-03 18:39:20,265 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:40:42,048 - INFO - 视频分析完成
+2025-08-03 18:40:42,051 - INFO - 成功解析JSON，提取 7 条记录
+2025-08-03 18:40:42,389 - INFO - 成功插入 7 条分析结果
+2025-08-03 18:40:42,390 - INFO - 视频 MASSIVE Earnings Reports: Rating 7 Stocks a BUY, SELL, or HOLD 分析完成，共 7 条结果
+2025-08-03 18:41:12,527 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-08-03 18:41:13,674 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-08-03 18:41:13,678 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-08-03 18:41:13,678 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-08-03 18:41:14,412 - INFO - 找到 50 个视频
+2025-08-03 18:41:14,412 - INFO - 获取视频: Selling Weekly SPY Puts vs. 20 Best Bond ETF’s I Could Find
+2025-08-03 18:41:14,413 - INFO - 过滤后取 1 个最新视频
+2025-08-03 18:41:14,439 - INFO - 视频已存储到数据库: Selling Weekly SPY Puts vs. 20 Best Bond ETF’s I Could Find
+2025-08-03 18:41:14,440 - INFO - 频道 @AverageJoeInvestor 找到 1 个视频
+2025-08-03 18:41:14,493 - INFO - 开始分析视频: Selling Weekly SPY Puts vs. 20 Best Bond ETF’s I Could Find
+2025-08-03 18:41:14,493 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-03 18:42:21,072 - INFO - 视频分析完成
+2025-08-03 18:42:21,075 - INFO - 成功解析JSON，提取 16 条记录
+2025-08-03 18:42:22,451 - INFO - 成功插入 16 条分析结果
+2025-08-03 18:42:22,452 - INFO - 视频 Selling Weekly SPY Puts vs. 20 Best Bond ETF’s I Could Find 分析完成，共 16 条结果
+2025-08-03 18:42:52,599 - INFO - 频道 @AverageJoeInvestor 成功分析 1/1 个视频
+2025-08-03 18:42:53,747 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-08-03 18:42:53,748 - INFO - YouTube视频分析完成
+2025-08-03 18:42:53,751 - INFO - 跳过主分析和结果报告生成
+2025-08-03 18:42:53,752 - INFO - 每日自动分析流程完成！

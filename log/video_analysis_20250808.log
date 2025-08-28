@@ -1,0 +1,642 @@
+2025-08-08 18:17:51,337 - INFO - 开始每日自动分析流程
+2025-08-08 18:17:51,478 - INFO - 今日 (2025-08-08) 是交易日，执行完整分析流程
+2025-08-08 18:17:51,481 - INFO - 步骤1: 开始YouTube视频分析...
+2025-08-08 18:17:51,489 - INFO - 数据库表初始化完成
+2025-08-08 18:17:51,495 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-08-08 18:17:51,501 - INFO - YouTube服务初始化成功
+2025-08-08 18:17:51,510 - INFO - Gemini客户端初始化成功
+2025-08-08 18:17:51,510 - INFO - YouTube Pipeline 初始化成功
+2025-08-08 18:17:51,593 - INFO - 开始分析时间范围: 2025-08-07 00:00:00 到 2025-08-08 04:00:00
+2025-08-08 18:17:51,593 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-08-08 18:17:51,594 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-08-08 18:17:51,595 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-08-08 18:17:52,756 - INFO - 找到 50 个视频
+2025-08-08 18:17:52,758 - INFO - 获取视频: 这个8月真能风平浪静？NaNa说美股(2025.08.07)
+2025-08-08 18:17:52,758 - INFO - 获取视频: 终于轮到果子当护盘大使了！NaNa说美股(2025.08.06)
+2025-08-08 18:17:52,758 - INFO - 过滤后取 2 个最新视频
+2025-08-08 18:17:52,890 - INFO - 视频已存储到数据库: 这个8月真能风平浪静？NaNa说美股(2025.08.07)
+2025-08-08 18:17:52,894 - INFO - 视频 https://www.youtube.com/watch?v=5IaBBaSOxwE 已存在，跳过视频信息存储
+2025-08-08 18:17:52,894 - INFO - 视频已存储到数据库: 终于轮到果子当护盘大使了！NaNa说美股(2025.08.06)
+2025-08-08 18:17:52,894 - INFO - 频道 @NaNaShuoMeiGu 找到 2 个视频
+2025-08-08 18:17:53,005 - INFO - 开始分析视频: 这个8月真能风平浪静？NaNa说美股(2025.08.07)
+2025-08-08 18:17:53,006 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:19:09,489 - INFO - 视频分析完成
+2025-08-08 18:19:09,492 - INFO - 成功解析JSON，提取 23 条记录
+2025-08-08 18:19:10,256 - INFO - 成功插入 23 条分析结果
+2025-08-08 18:19:10,256 - INFO - 视频 这个8月真能风平浪静？NaNa说美股(2025.08.07) 分析完成，共 23 条结果
+2025-08-08 18:19:40,442 - INFO - 视频 终于轮到果子当护盘大使了！NaNa说美股(2025.08.06) 已分析过，跳过
+2025-08-08 18:19:40,446 - INFO - 频道 @NaNaShuoMeiGu 成功分析 2/2 个视频
+2025-08-08 18:19:41,452 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-08-08 18:19:41,456 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-08-08 18:19:41,457 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-08-08 18:19:41,813 - INFO - 找到 50 个视频
+2025-08-08 18:19:41,814 - INFO - 获取视频: 美股的散户是不是没劲了？FIGMA还能来一波吗？【2025-08-06】
+2025-08-08 18:19:41,814 - INFO - 获取视频: 美股：机构又在唱空。【2025-08-05】
+2025-08-08 18:19:41,814 - INFO - 过滤后取 2 个最新视频
+2025-08-08 18:19:41,847 - INFO - 视频 https://www.youtube.com/watch?v=LjJLSU2AfnQ 已存在，跳过视频信息存储
+2025-08-08 18:19:41,847 - INFO - 视频已存储到数据库: 美股的散户是不是没劲了？FIGMA还能来一波吗？【2025-08-06】
+2025-08-08 18:19:41,855 - INFO - 视频 https://www.youtube.com/watch?v=xADeBbqJ444 已存在，跳过视频信息存储
+2025-08-08 18:19:41,855 - INFO - 视频已存储到数据库: 美股：机构又在唱空。【2025-08-05】
+2025-08-08 18:19:41,855 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-08-08 18:19:41,884 - INFO - 视频 美股的散户是不是没劲了？FIGMA还能来一波吗？【2025-08-06】 已分析过，跳过
+2025-08-08 18:19:41,903 - INFO - 视频 美股：机构又在唱空。【2025-08-05】 已分析过，跳过
+2025-08-08 18:19:41,904 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-08-08 18:19:42,906 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-08-08 18:19:42,909 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-08-08 18:19:42,910 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-08-08 18:19:43,310 - INFO - 找到 50 个视频
+2025-08-08 18:19:43,310 - INFO - 获取视频: 8月7日，炒美股核心：拥有正确炒股思维！美股机会解读：英伟达，苹果，DUOL，NBIS，特斯拉，HOOD，PLTR，AMD，ALAB, SHOP，UPST。 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-08-08 18:19:43,311 - INFO - 获取视频: 8月6日，走强的这几个美股机会做！美股机会解读：英伟达，苹果，特斯拉，ALAB，ZETA,SHOP，PLTR，FIG，AMD，RDDT❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股
+2025-08-08 18:19:43,311 - INFO - 获取视频: 8月5日，我说了无数遍：强者恒强，拿住PLTR！美股机会解读：英伟达，特斯拉，RGTI，QUBT，JOBY，ONDS，OKLO，MP，甲骨文 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票
+2025-08-08 18:19:43,311 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:19:43,342 - INFO - 视频已存储到数据库: 8月7日，炒美股核心：拥有正确炒股思维！美股机会解读：英伟达，苹果，DUOL，NBIS，特斯拉，HOOD，PLTR，AMD，ALAB, SHOP，UPST。 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-08-08 18:19:43,350 - INFO - 视频 https://www.youtube.com/watch?v=6DFmvMUV9Fc 已存在，跳过视频信息存储
+2025-08-08 18:19:43,350 - INFO - 视频已存储到数据库: 8月6日，走强的这几个美股机会做！美股机会解读：英伟达，苹果，特斯拉，ALAB，ZETA,SHOP，PLTR，FIG，AMD，RDDT❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股
+2025-08-08 18:19:43,356 - INFO - 视频 https://www.youtube.com/watch?v=PWknYW8S32A 已存在，跳过视频信息存储
+2025-08-08 18:19:43,356 - INFO - 视频已存储到数据库: 8月5日，我说了无数遍：强者恒强，拿住PLTR！美股机会解读：英伟达，特斯拉，RGTI，QUBT，JOBY，ONDS，OKLO，MP，甲骨文 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票
+2025-08-08 18:19:43,356 - INFO - 频道 @David_analyze_stock 找到 3 个视频
+2025-08-08 18:19:43,390 - INFO - 开始分析视频: 8月7日，炒美股核心：拥有正确炒股思维！美股机会解读：英伟达，苹果，DUOL，NBIS，特斯拉，HOOD，PLTR，AMD，ALAB, SHOP，UPST。 ❤️➡️ #美股推荐2025 #英伟达股票
+2025-08-08 18:19:43,390 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:20:43,920 - INFO - 视频分析完成
+2025-08-08 18:20:43,921 - INFO - 成功解析JSON，提取 20 条记录
+2025-08-08 18:20:44,253 - INFO - 成功插入 20 条分析结果
+2025-08-08 18:20:44,254 - INFO - 视频 8月7日，炒美股核心：拥有正确炒股思维！美股机会解读：英伟达，苹果，DUOL，NBIS，特斯拉，HOOD，PLTR，AMD，ALAB, SHOP，UPST。 ❤️➡️ #美股推荐2025 #英伟达股票 分析完成，共 20 条结果
+2025-08-08 18:21:14,347 - INFO - 视频 8月6日，走强的这几个美股机会做！美股机会解读：英伟达，苹果，特斯拉，ALAB，ZETA,SHOP，PLTR，FIG，AMD，RDDT❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股 已分析过，跳过
+2025-08-08 18:21:14,369 - INFO - 视频 8月5日，我说了无数遍：强者恒强，拿住PLTR！美股机会解读：英伟达，特斯拉，RGTI，QUBT，JOBY，ONDS，OKLO，MP，甲骨文 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 已分析过，跳过
+2025-08-08 18:21:14,369 - INFO - 频道 @David_analyze_stock 成功分析 3/3 个视频
+2025-08-08 18:21:15,374 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-08-08 18:21:15,375 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-08-08 18:21:15,375 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-08-08 18:21:15,808 - INFO - 找到 50 个视频
+2025-08-08 18:21:15,808 - INFO - 获取视频: 美股 一只待建仓暴跌到站！FTNT、PANW、CRWD！AMD回血，NVDA新高！LLY风险还是机会？ INTC动荡看机构态度！
+2025-08-08 18:21:15,809 - INFO - 获取视频: 美股 TSM半导体关税无忧！MCD、DIS、APP、UBER！ AAPL继续“承诺”美国制造！总统：马斯克是个好人！
+2025-08-08 18:21:15,809 - INFO - 获取视频: 美股 老实人AMD稳稳下跌！为何NVDA不跟？等两个信息！SMCI暴跌、PFE提醒！
+2025-08-08 18:21:15,810 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:21:15,868 - INFO - 视频已存储到数据库: 美股 一只待建仓暴跌到站！FTNT、PANW、CRWD！AMD回血，NVDA新高！LLY风险还是机会？ INTC动荡看机构态度！
+2025-08-08 18:21:15,872 - INFO - 视频 https://www.youtube.com/watch?v=mA_tay4mjxs 已存在，跳过视频信息存储
+2025-08-08 18:21:15,872 - INFO - 视频已存储到数据库: 美股 TSM半导体关税无忧！MCD、DIS、APP、UBER！ AAPL继续“承诺”美国制造！总统：马斯克是个好人！
+2025-08-08 18:21:15,878 - INFO - 视频 https://www.youtube.com/watch?v=QssCNXboC6M 已存在，跳过视频信息存储
+2025-08-08 18:21:15,879 - INFO - 视频已存储到数据库: 美股 老实人AMD稳稳下跌！为何NVDA不跟？等两个信息！SMCI暴跌、PFE提醒！
+2025-08-08 18:21:15,879 - INFO - 频道 @RhinoFinance 找到 3 个视频
+2025-08-08 18:21:15,902 - INFO - 开始分析视频: 美股 一只待建仓暴跌到站！FTNT、PANW、CRWD！AMD回血，NVDA新高！LLY风险还是机会？ INTC动荡看机构态度！
+2025-08-08 18:21:15,902 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:22:40,141 - INFO - 视频分析完成
+2025-08-08 18:22:40,142 - INFO - 成功解析JSON，提取 8 条记录
+2025-08-08 18:22:40,332 - INFO - 成功插入 8 条分析结果
+2025-08-08 18:22:40,333 - INFO - 视频 美股 一只待建仓暴跌到站！FTNT、PANW、CRWD！AMD回血，NVDA新高！LLY风险还是机会？ INTC动荡看机构态度！ 分析完成，共 8 条结果
+2025-08-08 18:23:10,504 - INFO - 视频 美股 TSM半导体关税无忧！MCD、DIS、APP、UBER！ AAPL继续“承诺”美国制造！总统：马斯克是个好人！ 已分析过，跳过
+2025-08-08 18:23:10,527 - INFO - 视频 美股 老实人AMD稳稳下跌！为何NVDA不跟？等两个信息！SMCI暴跌、PFE提醒！ 已分析过，跳过
+2025-08-08 18:23:10,527 - INFO - 频道 @RhinoFinance 成功分析 3/3 个视频
+2025-08-08 18:23:11,530 - INFO - 处理频道: @美股研究社 (5/19)
+2025-08-08 18:23:11,531 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-08-08 18:23:11,531 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-08-08 18:23:12,546 - INFO - 找到 50 个视频
+2025-08-08 18:23:12,548 - INFO - 获取视频: 多空双方暂未出终极方向，8月美股将进入横盘震荡阶段，NVDA财报才是真正变盘节点！
+2025-08-08 18:23:12,548 - INFO - 获取视频: 特朗普再一次上演TACO，AAPL单日迎来接近8%暴涨，NVDA暂时还未出方向，市场到底在等什么？
+2025-08-08 18:23:12,548 - INFO - 获取视频: 标普趋势已经接近拐点，NVDA能否成功守住175美元支撑，今晚注定将会是一场多空大战！
+2025-08-08 18:23:12,549 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:23:12,587 - INFO - 视频已存储到数据库: 多空双方暂未出终极方向，8月美股将进入横盘震荡阶段，NVDA财报才是真正变盘节点！
+2025-08-08 18:23:12,592 - INFO - 视频 https://www.youtube.com/watch?v=bqCdUbYeeRE 已存在，跳过视频信息存储
+2025-08-08 18:23:12,593 - INFO - 视频已存储到数据库: 特朗普再一次上演TACO，AAPL单日迎来接近8%暴涨，NVDA暂时还未出方向，市场到底在等什么？
+2025-08-08 18:23:12,607 - INFO - 视频 https://www.youtube.com/watch?v=0Sr4kPFkKxY 已存在，跳过视频信息存储
+2025-08-08 18:23:12,607 - INFO - 视频已存储到数据库: 标普趋势已经接近拐点，NVDA能否成功守住175美元支撑，今晚注定将会是一场多空大战！
+2025-08-08 18:23:12,607 - INFO - 频道 @美股研究社 找到 3 个视频
+2025-08-08 18:23:12,635 - INFO - 开始分析视频: 多空双方暂未出终极方向，8月美股将进入横盘震荡阶段，NVDA财报才是真正变盘节点！
+2025-08-08 18:23:12,636 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:26:22,055 - INFO - 视频分析完成
+2025-08-08 18:26:22,058 - INFO - 成功解析JSON，提取 21 条记录
+2025-08-08 18:26:22,550 - INFO - 成功插入 21 条分析结果
+2025-08-08 18:26:22,551 - INFO - 视频 多空双方暂未出终极方向，8月美股将进入横盘震荡阶段，NVDA财报才是真正变盘节点！ 分析完成，共 21 条结果
+2025-08-08 18:26:52,723 - INFO - 视频 特朗普再一次上演TACO，AAPL单日迎来接近8%暴涨，NVDA暂时还未出方向，市场到底在等什么？ 已分析过，跳过
+2025-08-08 18:26:52,745 - INFO - 视频 标普趋势已经接近拐点，NVDA能否成功守住175美元支撑，今晚注定将会是一场多空大战！ 已分析过，跳过
+2025-08-08 18:26:52,745 - INFO - 频道 @美股研究社 成功分析 3/3 个视频
+2025-08-08 18:26:53,751 - INFO - 处理频道: @TradesMax (6/19)
+2025-08-08 18:26:53,751 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-08-08 18:26:53,751 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-08-08 18:26:54,208 - INFO - 找到 50 个视频
+2025-08-08 18:26:54,209 - INFO - 获取视频: 美股｜揭秘价值千万的选股逻辑！看懂秒变高手，轻松抓住10倍、100倍潜力股 PLTR HIMS AMD NVDA TSLA
+2025-08-08 18:26:54,210 - INFO - 过滤后取 1 个最新视频
+2025-08-08 18:26:54,242 - INFO - 视频 https://www.youtube.com/watch?v=Oq4rGKAz0Oo 已存在，跳过视频信息存储
+2025-08-08 18:26:54,242 - INFO - 视频已存储到数据库: 美股｜揭秘价值千万的选股逻辑！看懂秒变高手，轻松抓住10倍、100倍潜力股 PLTR HIMS AMD NVDA TSLA
+2025-08-08 18:26:54,242 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-08-08 18:26:54,265 - INFO - 视频 美股｜揭秘价值千万的选股逻辑！看懂秒变高手，轻松抓住10倍、100倍潜力股 PLTR HIMS AMD NVDA TSLA 已分析过，跳过
+2025-08-08 18:26:54,265 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-08-08 18:26:55,266 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-08-08 18:26:55,268 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-08-08 18:26:55,268 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-08-08 18:26:55,711 - INFO - 找到 50 个视频
+2025-08-08 18:26:55,712 - INFO - 获取视频: 实盘操作：打新申购一支新股！个股点评：FIGMA, UNH, LULU
+2025-08-08 18:26:55,712 - INFO - 过滤后取 1 个最新视频
+2025-08-08 18:26:55,796 - INFO - 视频已存储到数据库: 实盘操作：打新申购一支新股！个股点评：FIGMA, UNH, LULU
+2025-08-08 18:26:55,796 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-08-08 18:26:55,910 - INFO - 开始分析视频: 实盘操作：打新申购一支新股！个股点评：FIGMA, UNH, LULU
+2025-08-08 18:26:55,911 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:27:34,579 - INFO - 视频分析完成
+2025-08-08 18:27:34,581 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-08 18:27:34,775 - INFO - 成功插入 4 条分析结果
+2025-08-08 18:27:34,775 - INFO - 视频 实盘操作：打新申购一支新股！个股点评：FIGMA, UNH, LULU 分析完成，共 4 条结果
+2025-08-08 18:28:04,781 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-08-08 18:28:05,786 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-08-08 18:28:05,789 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-08-08 18:28:05,790 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-08-08 18:28:06,228 - INFO - 找到 50 个视频
+2025-08-08 18:28:06,229 - INFO - 过滤后取 0 个最新视频
+2025-08-08 18:28:06,230 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-08-08 18:28:07,235 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-08-08 18:28:07,236 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-08-08 18:28:07,236 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-08-08 18:28:07,597 - INFO - 找到 50 个视频
+2025-08-08 18:28:07,597 - INFO - 获取视频: 下半年最大的风险！美债拍卖出问题了！苹果AI节节败退；沃勒成主席黑马，米兰接任理事，各国还在争取豁免
+2025-08-08 18:28:07,598 - INFO - 获取视频: 降息50个基点，为什么9月份美联储需要补救？鲍威尔政治化？降息反而会压低通胀！回调取消，散户的策略打乱华尔街，苹果危机，美印关税
+2025-08-08 18:28:07,598 - INFO - 获取视频: 阻断俄罗斯原油！美国和印度闹翻，背后川普实则一箭三雕；美联储官员转鸽，未来降息不止2次；AMD增长不靠GPU，凸显和英伟达的巨大差距；服务业几乎停滞，欧盟手握保险，不怕关税？
+2025-08-08 18:28:07,599 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:28:07,681 - INFO - 视频已存储到数据库: 下半年最大的风险！美债拍卖出问题了！苹果AI节节败退；沃勒成主席黑马，米兰接任理事，各国还在争取豁免
+2025-08-08 18:28:07,685 - INFO - 视频 https://www.youtube.com/watch?v=l27MmjipE-I 已存在，跳过视频信息存储
+2025-08-08 18:28:07,685 - INFO - 视频已存储到数据库: 降息50个基点，为什么9月份美联储需要补救？鲍威尔政治化？降息反而会压低通胀！回调取消，散户的策略打乱华尔街，苹果危机，美印关税
+2025-08-08 18:28:07,689 - INFO - 视频 https://www.youtube.com/watch?v=PfYQGr-pcbE 已存在，跳过视频信息存储
+2025-08-08 18:28:07,689 - INFO - 视频已存储到数据库: 阻断俄罗斯原油！美国和印度闹翻，背后川普实则一箭三雕；美联储官员转鸽，未来降息不止2次；AMD增长不靠GPU，凸显和英伟达的巨大差距；服务业几乎停滞，欧盟手握保险，不怕关税？
+2025-08-08 18:28:07,689 - INFO - 频道 @MeiTouNews 找到 3 个视频
+2025-08-08 18:28:07,711 - INFO - 开始分析视频: 下半年最大的风险！美债拍卖出问题了！苹果AI节节败退；沃勒成主席黑马，米兰接任理事，各国还在争取豁免
+2025-08-08 18:28:07,712 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:29:23,505 - INFO - 视频分析完成
+2025-08-08 18:29:23,507 - INFO - 成功解析JSON，提取 15 条记录
+2025-08-08 18:29:23,865 - INFO - 成功插入 15 条分析结果
+2025-08-08 18:29:23,866 - INFO - 视频 下半年最大的风险！美债拍卖出问题了！苹果AI节节败退；沃勒成主席黑马，米兰接任理事，各国还在争取豁免 分析完成，共 15 条结果
+2025-08-08 18:29:53,960 - INFO - 视频 降息50个基点，为什么9月份美联储需要补救？鲍威尔政治化？降息反而会压低通胀！回调取消，散户的策略打乱华尔街，苹果危机，美印关税 已分析过，跳过
+2025-08-08 18:29:53,978 - INFO - 视频 阻断俄罗斯原油！美国和印度闹翻，背后川普实则一箭三雕；美联储官员转鸽，未来降息不止2次；AMD增长不靠GPU，凸显和英伟达的巨大差距；服务业几乎停滞，欧盟手握保险，不怕关税？ 已分析过，跳过
+2025-08-08 18:29:53,979 - INFO - 频道 @MeiTouNews 成功分析 3/3 个视频
+2025-08-08 18:29:54,984 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-08-08 18:29:54,985 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-08-08 18:29:54,985 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-08-08 18:29:55,377 - INFO - 找到 50 个视频
+2025-08-08 18:29:55,377 - INFO - 获取视频: This Painting is Worth $250 MILLION
+2025-08-08 18:29:55,377 - INFO - 获取视频: Renting is CHEAPER Than Buying a House in 2025!
+2025-08-08 18:29:55,378 - INFO - 获取视频: How To Save $10,000 ASAP
+2025-08-08 18:29:55,378 - INFO - 获取视频: How To Get $30,000 Worth of Flowers For FREE
+2025-08-08 18:29:55,378 - INFO - 过滤后取 4 个最新视频
+2025-08-08 18:29:55,426 - INFO - 视频已存储到数据库: This Painting is Worth $250 MILLION
+2025-08-08 18:29:55,431 - INFO - 视频 https://www.youtube.com/watch?v=H1jHiHDE_-U 已存在，跳过视频信息存储
+2025-08-08 18:29:55,431 - INFO - 视频已存储到数据库: Renting is CHEAPER Than Buying a House in 2025!
+2025-08-08 18:29:55,437 - INFO - 视频 https://www.youtube.com/watch?v=7YOJx3D-3RQ 已存在，跳过视频信息存储
+2025-08-08 18:29:55,437 - INFO - 视频已存储到数据库: How To Save $10,000 ASAP
+2025-08-08 18:29:55,442 - INFO - 视频 https://www.youtube.com/watch?v=xwbeuMZ-Nq0 已存在，跳过视频信息存储
+2025-08-08 18:29:55,442 - INFO - 视频已存储到数据库: How To Get $30,000 Worth of Flowers For FREE
+2025-08-08 18:29:55,442 - INFO - 频道 @GrahamStephan 找到 4 个视频
+2025-08-08 18:29:55,459 - INFO - 开始分析视频: This Painting is Worth $250 MILLION
+2025-08-08 18:29:55,459 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:30:08,820 - INFO - 视频分析完成
+2025-08-08 18:30:08,821 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-08 18:30:08,897 - INFO - 成功插入 2 条分析结果
+2025-08-08 18:30:08,897 - INFO - 视频 This Painting is Worth $250 MILLION 分析完成，共 2 条结果
+2025-08-08 18:30:38,953 - INFO - 视频 Renting is CHEAPER Than Buying a House in 2025! 已分析过，跳过
+2025-08-08 18:30:38,974 - INFO - 视频 How To Save $10,000 ASAP 已分析过，跳过
+2025-08-08 18:30:38,992 - INFO - 视频 How To Get $30,000 Worth of Flowers For FREE 已分析过，跳过
+2025-08-08 18:30:38,992 - INFO - 频道 @GrahamStephan 成功分析 4/4 个视频
+2025-08-08 18:30:39,998 - INFO - 处理频道: @bellafinance (11/19)
+2025-08-08 18:30:39,998 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-08-08 18:30:39,999 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-08-08 18:30:40,420 - INFO - 找到 50 个视频
+2025-08-08 18:30:40,422 - INFO - 获取视频: 美股：“大消息”落地了...！！
+2025-08-08 18:30:40,422 - INFO - 获取视频: 美股： 大家配合演出就可以了...个股解读： Shopify ~AMD ~ Disney
+2025-08-08 18:30:40,422 - INFO - 获取视频: 天雷滚滚！别慌！ 牛还在！今天：懂王 “信息炸弹”引爆美股...!
+2025-08-08 18:30:40,423 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:30:40,461 - INFO - 视频已存储到数据库: 美股：“大消息”落地了...！！
+2025-08-08 18:30:40,469 - INFO - 视频 https://www.youtube.com/watch?v=94Sy0vfiRIc 已存在，跳过视频信息存储
+2025-08-08 18:30:40,469 - INFO - 视频已存储到数据库: 美股： 大家配合演出就可以了...个股解读： Shopify ~AMD ~ Disney
+2025-08-08 18:30:40,475 - INFO - 视频 https://www.youtube.com/watch?v=nMzRMljNG5c 已存在，跳过视频信息存储
+2025-08-08 18:30:40,475 - INFO - 视频已存储到数据库: 天雷滚滚！别慌！ 牛还在！今天：懂王 “信息炸弹”引爆美股...!
+2025-08-08 18:30:40,475 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-08-08 18:30:40,499 - INFO - 开始分析视频: 美股：“大消息”落地了...！！
+2025-08-08 18:30:40,499 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:32:12,579 - INFO - 视频分析完成
+2025-08-08 18:32:12,581 - INFO - 成功解析JSON，提取 29 条记录
+2025-08-08 18:32:13,147 - INFO - 成功插入 29 条分析结果
+2025-08-08 18:32:13,147 - INFO - 视频 美股：“大消息”落地了...！！ 分析完成，共 29 条结果
+2025-08-08 18:32:43,393 - INFO - 视频 美股： 大家配合演出就可以了...个股解读： Shopify ~AMD ~ Disney 已分析过，跳过
+2025-08-08 18:32:43,414 - INFO - 视频 天雷滚滚！别慌！ 牛还在！今天：懂王 “信息炸弹”引爆美股...! 已分析过，跳过
+2025-08-08 18:32:43,415 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-08-08 18:32:44,424 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-08-08 18:32:44,425 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-08-08 18:32:44,426 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-08-08 18:32:44,973 - INFO - 找到 50 个视频
+2025-08-08 18:32:44,975 - INFO - 获取视频: 暴漲！CELH, VITL, NBIS 財報更新：現在買太遲了嗎？| LLY vs NVO：世界第一藥王究竟是誰？
+2025-08-08 18:32:44,975 - INFO - 获取视频: 晶片關稅：台積電&蘋果利多大漲 | OSCR更新：該拿該逃？| 這支暴漲潛力股是誰？
+2025-08-08 18:32:44,975 - INFO - 获取视频: AMD財報暴跌的真相：好戲才正要開始！一股不賣，加碼買入？！
+2025-08-08 18:32:44,975 - INFO - 获取视频: PLTR 持續發瘋：這...這什麼鬼數據！| HIMS, MELI 財報暴雷：該買該賣？
+2025-08-08 18:32:44,975 - INFO - 过滤后取 4 个最新视频
+2025-08-08 18:32:45,009 - INFO - 视频已存储到数据库: 暴漲！CELH, VITL, NBIS 財報更新：現在買太遲了嗎？| LLY vs NVO：世界第一藥王究竟是誰？
+2025-08-08 18:32:45,015 - INFO - 视频已存储到数据库: 晶片關稅：台積電&蘋果利多大漲 | OSCR更新：該拿該逃？| 這支暴漲潛力股是誰？
+2025-08-08 18:32:45,022 - INFO - 视频 https://www.youtube.com/watch?v=kQ12HZIkceQ 已存在，跳过视频信息存储
+2025-08-08 18:32:45,022 - INFO - 视频已存储到数据库: AMD財報暴跌的真相：好戲才正要開始！一股不賣，加碼買入？！
+2025-08-08 18:32:45,027 - INFO - 视频 https://www.youtube.com/watch?v=OjkiSeeaPGg 已存在，跳过视频信息存储
+2025-08-08 18:32:45,028 - INFO - 视频已存储到数据库: PLTR 持續發瘋：這...這什麼鬼數據！| HIMS, MELI 財報暴雷：該買該賣？
+2025-08-08 18:32:45,028 - INFO - 频道 @nick_valueinvesting 找到 4 个视频
+2025-08-08 18:32:45,051 - INFO - 开始分析视频: 暴漲！CELH, VITL, NBIS 財報更新：現在買太遲了嗎？| LLY vs NVO：世界第一藥王究竟是誰？
+2025-08-08 18:32:45,052 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:33:06,996 - INFO - 视频分析完成
+2025-08-08 18:33:06,998 - INFO - 成功解析JSON，提取 6 条记录
+2025-08-08 18:33:07,136 - INFO - 成功插入 6 条分析结果
+2025-08-08 18:33:07,136 - INFO - 视频 暴漲！CELH, VITL, NBIS 財報更新：現在買太遲了嗎？| LLY vs NVO：世界第一藥王究竟是誰？ 分析完成，共 6 条结果
+2025-08-08 18:33:37,219 - INFO - 开始分析视频: 晶片關稅：台積電&蘋果利多大漲 | OSCR更新：該拿該逃？| 這支暴漲潛力股是誰？
+2025-08-08 18:33:37,220 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:35:02,113 - INFO - 视频分析完成
+2025-08-08 18:35:02,114 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-08 18:35:02,323 - INFO - 成功插入 4 条分析结果
+2025-08-08 18:35:02,323 - INFO - 视频 晶片關稅：台積電&蘋果利多大漲 | OSCR更新：該拿該逃？| 這支暴漲潛力股是誰？ 分析完成，共 4 条结果
+2025-08-08 18:35:32,502 - INFO - 视频 AMD財報暴跌的真相：好戲才正要開始！一股不賣，加碼買入？！ 已分析过，跳过
+2025-08-08 18:35:32,524 - INFO - 视频 PLTR 持續發瘋：這...這什麼鬼數據！| HIMS, MELI 財報暴雷：該買該賣？ 已分析过，跳过
+2025-08-08 18:35:32,524 - INFO - 频道 @nick_valueinvesting 成功分析 4/4 个视频
+2025-08-08 18:35:33,534 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-08-08 18:35:33,535 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-08-08 18:35:33,535 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-08-08 18:35:34,936 - INFO - 找到 50 个视频
+2025-08-08 18:35:34,937 - INFO - 获取视频: Amazon Stock Has Investors Buzzing! | #amzn #amznstock #amazon #amazonstock #investing #stocks #ai
+2025-08-08 18:35:34,937 - INFO - 获取视频: Novo Nordisk Stock Investors Must WATCH! | #stocks #nvo #nvostock #novonordisk #trading #crypto #btc
+2025-08-08 18:35:34,937 - INFO - 获取视频: UnitedHealth Stock Is Trading Near 52-Week Low | #stocks #unh #unhstock #undervaluedstocks #trading
+2025-08-08 18:35:34,937 - INFO - 获取视频: Why Is Opendoor Stock Crashing, and is it a Buying Opportunity? | OPEN Stock Analysis
+2025-08-08 18:35:34,937 - INFO - 获取视频: Uber Still The Best Stock to Buy Now? | Best Stocks to Buy | Undervalued Growth Stocks
+2025-08-08 18:35:34,938 - INFO - 获取视频: Great News for Alphabet Stock Investors! | GOOG Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: What's Going on With Amazon Stock? | AMZN Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: What's Going on With Palantir Stock? | PLTR Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: Is Reddit Stock a Good Investment? | #stocks #crypto #cryptocurrency #trading #bitcoin #stockmarket
+2025-08-08 18:35:34,938 - INFO - 获取视频: Amazon Stock Investors Buy the Dip? | #amzn #amznstock #amazon #amazonstock #stocks #crypto #news
+2025-08-08 18:35:34,938 - INFO - 获取视频: UnitedHealth Stock Crashing to 52-Week Low! | #stocks #unh #unhstock #unitedhealthstock #trading #ai
+2025-08-08 18:35:34,938 - INFO - 获取视频: Novo Nordisk Stock Buy the Dip? | #nvo #novonordisk #novonordiskstock #stocks #trading #crypto #news
+2025-08-08 18:35:34,938 - INFO - 获取视频: Should You Buy Hims & Hers Stock on the Dip? | HIMS Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: Should You Buy AMD Stock on the Dip? | AMD Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: Why Is Everyone Talking About Amazon Stock? | AMZN Stock Analysis
+2025-08-08 18:35:34,938 - INFO - 获取视频: Novo Nordisk Stock Investors Need to Know This! | NVO Stock Analysis
+2025-08-08 18:35:34,939 - INFO - 获取视频: Why Is Everyone Talking About UnitedHealth Stock? | UNH Stock Analysis
+2025-08-08 18:35:34,939 - INFO - 获取视频: Buy Palantir Stock Now? | #pltr #pltrstock #palantirstock #palantir #stocks #trading #crypto #invest
+2025-08-08 18:35:34,939 - INFO - 获取视频: 1 of the Best Stocks to Buy Now! | #goog #googstock #stocks #investing #trading #crypto #investment
+2025-08-08 18:35:34,939 - INFO - 获取视频: Why Is Novo Nordisk Stock Falling? | #nvostock #nvo #novonordisk #stocks #crypto #trading #investing
+2025-08-08 18:35:34,939 - INFO - 获取视频: UnitedHealth Stock Investors Must Watch! | #unhstock #unitedhealth #trading #crypto #invest #news
+2025-08-08 18:35:34,939 - INFO - 获取视频: Is Alphabet One of The Best Stocks to Buy Right Now? | GOOG Stock Analysis | GOOGL Stock Update
+2025-08-08 18:35:34,939 - INFO - 获取视频: UnitedHealth Stock Investors: You Need to Know This Before Buying or Selling This Stock | UNH Stock
+2025-08-08 18:35:34,939 - INFO - 获取视频: Why Is Everyone Talking About Novo Nordisk Stock? | NVO Stock Analysis
+2025-08-08 18:35:34,939 - INFO - 获取视频: Should Investors Buy Palantir Stock? | PLTR Stock Analysis
+2025-08-08 18:35:34,940 - INFO - 获取视频: Reddit Stock Analysis: Buy or Sell? | RDDT Stock Analysis | Undervalued Growth Stocks to Buy
+2025-08-08 18:35:34,940 - INFO - 获取视频: The 8 Best Stocks to Buy Now in 2025! | #stocks #investing #investment #trading #crypto #nvda #goog
+2025-08-08 18:35:34,940 - INFO - 获取视频: Novo Nordisk Investors Need to Watch! | #nvostock #novonordisk #stocks #investing #investment #btc
+2025-08-08 18:35:34,940 - INFO - 过滤后取 28 个最新视频
+2025-08-08 18:35:34,976 - INFO - 视频已存储到数据库: Amazon Stock Has Investors Buzzing! | #amzn #amznstock #amazon #amazonstock #investing #stocks #ai
+2025-08-08 18:35:34,982 - INFO - 视频已存储到数据库: Novo Nordisk Stock Investors Must WATCH! | #stocks #nvo #nvostock #novonordisk #trading #crypto #btc
+2025-08-08 18:35:34,989 - INFO - 视频已存储到数据库: UnitedHealth Stock Is Trading Near 52-Week Low | #stocks #unh #unhstock #undervaluedstocks #trading
+2025-08-08 18:35:34,994 - INFO - 视频已存储到数据库: Why Is Opendoor Stock Crashing, and is it a Buying Opportunity? | OPEN Stock Analysis
+2025-08-08 18:35:35,000 - INFO - 视频已存储到数据库: Uber Still The Best Stock to Buy Now? | Best Stocks to Buy | Undervalued Growth Stocks
+2025-08-08 18:35:35,007 - INFO - 视频已存储到数据库: Great News for Alphabet Stock Investors! | GOOG Stock Analysis
+2025-08-08 18:35:35,012 - INFO - 视频已存储到数据库: What's Going on With Amazon Stock? | AMZN Stock Analysis
+2025-08-08 18:35:35,017 - INFO - 视频已存储到数据库: What's Going on With Palantir Stock? | PLTR Stock Analysis
+2025-08-08 18:35:35,020 - INFO - 视频 https://www.youtube.com/watch?v=pSstquyoq-Y 已存在，跳过视频信息存储
+2025-08-08 18:35:35,020 - INFO - 视频已存储到数据库: Is Reddit Stock a Good Investment? | #stocks #crypto #cryptocurrency #trading #bitcoin #stockmarket
+2025-08-08 18:35:35,024 - INFO - 视频 https://www.youtube.com/watch?v=4Ojtppr4a54 已存在，跳过视频信息存储
+2025-08-08 18:35:35,024 - INFO - 视频已存储到数据库: Amazon Stock Investors Buy the Dip? | #amzn #amznstock #amazon #amazonstock #stocks #crypto #news
+2025-08-08 18:35:35,028 - INFO - 视频 https://www.youtube.com/watch?v=SGjarJuapfY 已存在，跳过视频信息存储
+2025-08-08 18:35:35,028 - INFO - 视频已存储到数据库: UnitedHealth Stock Crashing to 52-Week Low! | #stocks #unh #unhstock #unitedhealthstock #trading #ai
+2025-08-08 18:35:35,032 - INFO - 视频 https://www.youtube.com/watch?v=opIASs4pQYI 已存在，跳过视频信息存储
+2025-08-08 18:35:35,032 - INFO - 视频已存储到数据库: Novo Nordisk Stock Buy the Dip? | #nvo #novonordisk #novonordiskstock #stocks #trading #crypto #news
+2025-08-08 18:35:35,036 - INFO - 视频 https://www.youtube.com/watch?v=Ea8QDk0IadA 已存在，跳过视频信息存储
+2025-08-08 18:35:35,036 - INFO - 视频已存储到数据库: Should You Buy Hims & Hers Stock on the Dip? | HIMS Stock Analysis
+2025-08-08 18:35:35,040 - INFO - 视频 https://www.youtube.com/watch?v=K5pXmPTpxqc 已存在，跳过视频信息存储
+2025-08-08 18:35:35,040 - INFO - 视频已存储到数据库: Should You Buy AMD Stock on the Dip? | AMD Stock Analysis
+2025-08-08 18:35:35,044 - INFO - 视频 https://www.youtube.com/watch?v=cIHy2MNre7s 已存在，跳过视频信息存储
+2025-08-08 18:35:35,045 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Amazon Stock? | AMZN Stock Analysis
+2025-08-08 18:35:35,049 - INFO - 视频 https://www.youtube.com/watch?v=5mvm_chheNE 已存在，跳过视频信息存储
+2025-08-08 18:35:35,050 - INFO - 视频已存储到数据库: Novo Nordisk Stock Investors Need to Know This! | NVO Stock Analysis
+2025-08-08 18:35:35,053 - INFO - 视频 https://www.youtube.com/watch?v=iPZNf8QRlwg 已存在，跳过视频信息存储
+2025-08-08 18:35:35,053 - INFO - 视频已存储到数据库: Why Is Everyone Talking About UnitedHealth Stock? | UNH Stock Analysis
+2025-08-08 18:35:35,056 - INFO - 视频 https://www.youtube.com/watch?v=HO2mP2YTeYw 已存在，跳过视频信息存储
+2025-08-08 18:35:35,057 - INFO - 视频已存储到数据库: Buy Palantir Stock Now? | #pltr #pltrstock #palantirstock #palantir #stocks #trading #crypto #invest
+2025-08-08 18:35:35,060 - INFO - 视频 https://www.youtube.com/watch?v=sxNckTpTtHE 已存在，跳过视频信息存储
+2025-08-08 18:35:35,060 - INFO - 视频已存储到数据库: 1 of the Best Stocks to Buy Now! | #goog #googstock #stocks #investing #trading #crypto #investment
+2025-08-08 18:35:35,064 - INFO - 视频 https://www.youtube.com/watch?v=LlgTBCwsQc4 已存在，跳过视频信息存储
+2025-08-08 18:35:35,064 - INFO - 视频已存储到数据库: Why Is Novo Nordisk Stock Falling? | #nvostock #nvo #novonordisk #stocks #crypto #trading #investing
+2025-08-08 18:35:35,071 - INFO - 视频 https://www.youtube.com/watch?v=HV3sOrdGGtQ 已存在，跳过视频信息存储
+2025-08-08 18:35:35,071 - INFO - 视频已存储到数据库: UnitedHealth Stock Investors Must Watch! | #unhstock #unitedhealth #trading #crypto #invest #news
+2025-08-08 18:35:35,076 - INFO - 视频 https://www.youtube.com/watch?v=34FHRisJXec 已存在，跳过视频信息存储
+2025-08-08 18:35:35,077 - INFO - 视频已存储到数据库: Is Alphabet One of The Best Stocks to Buy Right Now? | GOOG Stock Analysis | GOOGL Stock Update
+2025-08-08 18:35:35,081 - INFO - 视频 https://www.youtube.com/watch?v=YleK1M821Ns 已存在，跳过视频信息存储
+2025-08-08 18:35:35,081 - INFO - 视频已存储到数据库: UnitedHealth Stock Investors: You Need to Know This Before Buying or Selling This Stock | UNH Stock
+2025-08-08 18:35:35,085 - INFO - 视频 https://www.youtube.com/watch?v=abTjrhfJNP8 已存在，跳过视频信息存储
+2025-08-08 18:35:35,085 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Novo Nordisk Stock? | NVO Stock Analysis
+2025-08-08 18:35:35,088 - INFO - 视频 https://www.youtube.com/watch?v=HnsuFQeY4Vo 已存在，跳过视频信息存储
+2025-08-08 18:35:35,088 - INFO - 视频已存储到数据库: Should Investors Buy Palantir Stock? | PLTR Stock Analysis
+2025-08-08 18:35:35,092 - INFO - 视频 https://www.youtube.com/watch?v=VVBZWBrNV7c 已存在，跳过视频信息存储
+2025-08-08 18:35:35,092 - INFO - 视频已存储到数据库: Reddit Stock Analysis: Buy or Sell? | RDDT Stock Analysis | Undervalued Growth Stocks to Buy
+2025-08-08 18:35:35,095 - INFO - 视频 https://www.youtube.com/watch?v=n8e4rcUdi5g 已存在，跳过视频信息存储
+2025-08-08 18:35:35,095 - INFO - 视频已存储到数据库: The 8 Best Stocks to Buy Now in 2025! | #stocks #investing #investment #trading #crypto #nvda #goog
+2025-08-08 18:35:35,099 - INFO - 视频 https://www.youtube.com/watch?v=C-Jfy6zb3r4 已存在，跳过视频信息存储
+2025-08-08 18:35:35,099 - INFO - 视频已存储到数据库: Novo Nordisk Investors Need to Watch! | #nvostock #novonordisk #stocks #investing #investment #btc
+2025-08-08 18:35:35,099 - INFO - 频道 @parkevtatevosiancfa9544 找到 28 个视频
+2025-08-08 18:35:35,114 - INFO - 开始分析视频: Amazon Stock Has Investors Buzzing! | #amzn #amznstock #amazon #amazonstock #investing #stocks #ai
+2025-08-08 18:35:35,114 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:36:28,367 - INFO - 视频分析完成
+2025-08-08 18:36:28,370 - INFO - 成功解析JSON，提取 3 条记录
+2025-08-08 18:36:28,431 - INFO - 成功插入 3 条分析结果
+2025-08-08 18:36:28,431 - INFO - 视频 Amazon Stock Has Investors Buzzing! | #amzn #amznstock #amazon #amazonstock #investing #stocks #ai 分析完成，共 3 条结果
+2025-08-08 18:36:58,545 - INFO - 开始分析视频: Novo Nordisk Stock Investors Must WATCH! | #stocks #nvo #nvostock #novonordisk #trading #crypto #btc
+2025-08-08 18:36:58,546 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:37:19,809 - INFO - 视频分析完成
+2025-08-08 18:37:19,810 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-08 18:37:20,019 - INFO - 成功插入 4 条分析结果
+2025-08-08 18:37:20,019 - INFO - 视频 Novo Nordisk Stock Investors Must WATCH! | #stocks #nvo #nvostock #novonordisk #trading #crypto #btc 分析完成，共 4 条结果
+2025-08-08 18:37:50,120 - INFO - 开始分析视频: UnitedHealth Stock Is Trading Near 52-Week Low | #stocks #unh #unhstock #undervaluedstocks #trading
+2025-08-08 18:37:50,121 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:38:13,991 - INFO - 视频分析完成
+2025-08-08 18:38:13,991 - INFO - 成功解析JSON，提取 5 条记录
+2025-08-08 18:38:14,129 - INFO - 成功插入 5 条分析结果
+2025-08-08 18:38:14,129 - INFO - 视频 UnitedHealth Stock Is Trading Near 52-Week Low | #stocks #unh #unhstock #undervaluedstocks #trading 分析完成，共 5 条结果
+2025-08-08 18:38:44,183 - INFO - 开始分析视频: Why Is Opendoor Stock Crashing, and is it a Buying Opportunity? | OPEN Stock Analysis
+2025-08-08 18:38:44,184 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:39:15,883 - INFO - 视频分析完成
+2025-08-08 18:39:15,886 - INFO - 成功解析JSON，提取 5 条记录
+2025-08-08 18:39:16,102 - INFO - 成功插入 5 条分析结果
+2025-08-08 18:39:16,103 - INFO - 视频 Why Is Opendoor Stock Crashing, and is it a Buying Opportunity? | OPEN Stock Analysis 分析完成，共 5 条结果
+2025-08-08 18:39:46,191 - INFO - 开始分析视频: Uber Still The Best Stock to Buy Now? | Best Stocks to Buy | Undervalued Growth Stocks
+2025-08-08 18:39:46,191 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:40:20,987 - INFO - 视频分析完成
+2025-08-08 18:40:20,997 - INFO - 成功解析JSON，提取 15 条记录
+2025-08-08 18:40:21,274 - INFO - 成功插入 15 条分析结果
+2025-08-08 18:40:21,274 - INFO - 视频 Uber Still The Best Stock to Buy Now? | Best Stocks to Buy | Undervalued Growth Stocks 分析完成，共 15 条结果
+2025-08-08 18:40:51,326 - INFO - 开始分析视频: Great News for Alphabet Stock Investors! | GOOG Stock Analysis
+2025-08-08 18:40:51,328 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:41:31,726 - INFO - 视频分析完成
+2025-08-08 18:41:31,728 - INFO - 成功解析JSON，提取 8 条记录
+2025-08-08 18:41:31,882 - INFO - 成功插入 8 条分析结果
+2025-08-08 18:41:31,882 - INFO - 视频 Great News for Alphabet Stock Investors! | GOOG Stock Analysis 分析完成，共 8 条结果
+2025-08-08 18:42:01,988 - INFO - 开始分析视频: What's Going on With Amazon Stock? | AMZN Stock Analysis
+2025-08-08 18:42:01,997 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:42:48,125 - INFO - 视频分析完成
+2025-08-08 18:42:48,126 - INFO - 成功解析JSON，提取 17 条记录
+2025-08-08 18:42:48,495 - INFO - 成功插入 17 条分析结果
+2025-08-08 18:42:48,496 - INFO - 视频 What's Going on With Amazon Stock? | AMZN Stock Analysis 分析完成，共 17 条结果
+2025-08-08 18:43:18,553 - INFO - 开始分析视频: What's Going on With Palantir Stock? | PLTR Stock Analysis
+2025-08-08 18:43:18,554 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:43:43,740 - INFO - 视频分析完成
+2025-08-08 18:43:43,742 - INFO - 成功解析JSON，提取 7 条记录
+2025-08-08 18:43:43,888 - INFO - 成功插入 7 条分析结果
+2025-08-08 18:43:43,888 - INFO - 视频 What's Going on With Palantir Stock? | PLTR Stock Analysis 分析完成，共 7 条结果
+2025-08-08 18:44:13,990 - INFO - 视频 Is Reddit Stock a Good Investment? | #stocks #crypto #cryptocurrency #trading #bitcoin #stockmarket 已分析过，跳过
+2025-08-08 18:44:14,010 - INFO - 视频 Amazon Stock Investors Buy the Dip? | #amzn #amznstock #amazon #amazonstock #stocks #crypto #news 已分析过，跳过
+2025-08-08 18:44:14,024 - INFO - 视频 UnitedHealth Stock Crashing to 52-Week Low! | #stocks #unh #unhstock #unitedhealthstock #trading #ai 已分析过，跳过
+2025-08-08 18:44:14,038 - INFO - 视频 Novo Nordisk Stock Buy the Dip? | #nvo #novonordisk #novonordiskstock #stocks #trading #crypto #news 已分析过，跳过
+2025-08-08 18:44:14,054 - INFO - 视频 Should You Buy Hims & Hers Stock on the Dip? | HIMS Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,068 - INFO - 视频 Should You Buy AMD Stock on the Dip? | AMD Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,081 - INFO - 视频 Why Is Everyone Talking About Amazon Stock? | AMZN Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,095 - INFO - 视频 Novo Nordisk Stock Investors Need to Know This! | NVO Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,109 - INFO - 视频 Why Is Everyone Talking About UnitedHealth Stock? | UNH Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,122 - INFO - 视频 Buy Palantir Stock Now? | #pltr #pltrstock #palantirstock #palantir #stocks #trading #crypto #invest 已分析过，跳过
+2025-08-08 18:44:14,137 - INFO - 视频 1 of the Best Stocks to Buy Now! | #goog #googstock #stocks #investing #trading #crypto #investment 已分析过，跳过
+2025-08-08 18:44:14,150 - INFO - 视频 Why Is Novo Nordisk Stock Falling? | #nvostock #nvo #novonordisk #stocks #crypto #trading #investing 已分析过，跳过
+2025-08-08 18:44:14,164 - INFO - 视频 UnitedHealth Stock Investors Must Watch! | #unhstock #unitedhealth #trading #crypto #invest #news 已分析过，跳过
+2025-08-08 18:44:14,182 - INFO - 视频 Is Alphabet One of The Best Stocks to Buy Right Now? | GOOG Stock Analysis | GOOGL Stock Update 已分析过，跳过
+2025-08-08 18:44:14,196 - INFO - 视频 UnitedHealth Stock Investors: You Need to Know This Before Buying or Selling This Stock | UNH Stock 已分析过，跳过
+2025-08-08 18:44:14,210 - INFO - 视频 Why Is Everyone Talking About Novo Nordisk Stock? | NVO Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,224 - INFO - 视频 Should Investors Buy Palantir Stock? | PLTR Stock Analysis 已分析过，跳过
+2025-08-08 18:44:14,237 - INFO - 视频 Reddit Stock Analysis: Buy or Sell? | RDDT Stock Analysis | Undervalued Growth Stocks to Buy 已分析过，跳过
+2025-08-08 18:44:14,251 - INFO - 视频 The 8 Best Stocks to Buy Now in 2025! | #stocks #investing #investment #trading #crypto #nvda #goog 已分析过，跳过
+2025-08-08 18:44:14,265 - INFO - 视频 Novo Nordisk Investors Need to Watch! | #nvostock #novonordisk #stocks #investing #investment #btc 已分析过，跳过
+2025-08-08 18:44:14,265 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 28/28 个视频
+2025-08-08 18:44:15,266 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-08-08 18:44:15,272 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-08-08 18:44:15,276 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-08-08 18:44:16,077 - INFO - 找到 50 个视频
+2025-08-08 18:44:16,079 - INFO - 获取视频: My Go-To ADX Scan for Finding Breakout Stocks
+2025-08-08 18:44:16,079 - INFO - 获取视频: Top 10 Charts to Watch August 2025!
+2025-08-08 18:44:16,079 - INFO - 获取视频: Top 10 Stock Charts for August 2025 You Need to Watch Now
+2025-08-08 18:44:16,080 - INFO - 过滤后取 3 个最新视频
+2025-08-08 18:44:16,127 - INFO - 视频 https://www.youtube.com/watch?v=miy7hT2F9bc 已存在，跳过视频信息存储
+2025-08-08 18:44:16,128 - INFO - 视频已存储到数据库: My Go-To ADX Scan for Finding Breakout Stocks
+2025-08-08 18:44:16,133 - INFO - 视频 https://www.youtube.com/watch?v=y_nc7A4q7pk 已存在，跳过视频信息存储
+2025-08-08 18:44:16,133 - INFO - 视频已存储到数据库: Top 10 Charts to Watch August 2025!
+2025-08-08 18:44:16,138 - INFO - 视频 https://www.youtube.com/watch?v=w2IOAXl-Xf4 已存在，跳过视频信息存储
+2025-08-08 18:44:16,138 - INFO - 视频已存储到数据库: Top 10 Stock Charts for August 2025 You Need to Watch Now
+2025-08-08 18:44:16,138 - INFO - 频道 @StockChartsTV 找到 3 个视频
+2025-08-08 18:44:16,155 - INFO - 视频 My Go-To ADX Scan for Finding Breakout Stocks 已分析过，跳过
+2025-08-08 18:44:16,170 - INFO - 视频 Top 10 Charts to Watch August 2025! 已分析过，跳过
+2025-08-08 18:44:16,184 - INFO - 视频 Top 10 Stock Charts for August 2025 You Need to Watch Now 已分析过，跳过
+2025-08-08 18:44:16,184 - INFO - 频道 @StockChartsTV 成功分析 3/3 个视频
+2025-08-08 18:44:17,194 - INFO - 处理频道: @claytrader (15/19)
+2025-08-08 18:44:17,196 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-08-08 18:44:17,196 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-08-08 18:44:18,723 - INFO - 找到 50 个视频
+2025-08-08 18:44:18,725 - INFO - 过滤后取 0 个最新视频
+2025-08-08 18:44:18,725 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-08-08 18:44:19,732 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-08-08 18:44:19,735 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-08-08 18:44:19,735 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-08-08 18:44:20,607 - INFO - 找到 50 个视频
+2025-08-08 18:44:20,608 - INFO - 获取视频: Nasdaq Fades After Strong Start: Lam Research, Applovin, FIX In Focus | Stock Market Today
+2025-08-08 18:44:20,608 - INFO - 获取视频: Tesla faces growing pressure in China’s EV market.
+2025-08-08 18:44:20,608 - INFO - 获取视频: Nasdaq Jumps 1% As Tech Earnings Impress: Arista, Walmart, CSCO In Focus | Stock Market Today
+2025-08-08 18:44:20,609 - INFO - 获取视频: Here are five top stocks to add to your watchlist today.
+2025-08-08 18:44:20,609 - INFO - 获取视频: Weak Economic Data Weighs On Indexes; Google, Affirm, MercadoLibre In Focus | Stock Market Today
+2025-08-08 18:44:20,609 - INFO - 获取视频: SwingTrader Status Update: Aug 12, 2025
+2025-08-08 18:44:20,610 - INFO - 过滤后取 6 个最新视频
+2025-08-08 18:44:20,636 - INFO - 视频已存储到数据库: Nasdaq Fades After Strong Start: Lam Research, Applovin, FIX In Focus | Stock Market Today
+2025-08-08 18:44:20,643 - INFO - 视频已存储到数据库: Tesla faces growing pressure in China’s EV market.
+2025-08-08 18:44:20,649 - INFO - 视频 https://www.youtube.com/watch?v=otxLt24uBZ0 已存在，跳过视频信息存储
+2025-08-08 18:44:20,649 - INFO - 视频已存储到数据库: Nasdaq Jumps 1% As Tech Earnings Impress: Arista, Walmart, CSCO In Focus | Stock Market Today
+2025-08-08 18:44:20,655 - INFO - 视频 https://www.youtube.com/watch?v=rH9hACjiHP4 已存在，跳过视频信息存储
+2025-08-08 18:44:20,655 - INFO - 视频已存储到数据库: Here are five top stocks to add to your watchlist today.
+2025-08-08 18:44:20,660 - INFO - 视频 https://www.youtube.com/watch?v=cw9dMZdfCpQ 已存在，跳过视频信息存储
+2025-08-08 18:44:20,661 - INFO - 视频已存储到数据库: Weak Economic Data Weighs On Indexes; Google, Affirm, MercadoLibre In Focus | Stock Market Today
+2025-08-08 18:44:20,666 - INFO - 视频 https://www.youtube.com/watch?v=oIubxnfSOPg 已存在，跳过视频信息存储
+2025-08-08 18:44:20,666 - INFO - 视频已存储到数据库: SwingTrader Status Update: Aug 12, 2025
+2025-08-08 18:44:20,666 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-08-08 18:44:20,692 - INFO - 开始分析视频: Nasdaq Fades After Strong Start: Lam Research, Applovin, FIX In Focus | Stock Market Today
+2025-08-08 18:44:20,692 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:45:37,601 - INFO - 视频分析完成
+2025-08-08 18:45:37,604 - INFO - 成功解析JSON，提取 15 条记录
+2025-08-08 18:45:37,878 - INFO - 成功插入 15 条分析结果
+2025-08-08 18:45:37,878 - INFO - 视频 Nasdaq Fades After Strong Start: Lam Research, Applovin, FIX In Focus | Stock Market Today 分析完成，共 15 条结果
+2025-08-08 18:46:07,983 - INFO - 开始分析视频: Tesla faces growing pressure in China’s EV market.
+2025-08-08 18:46:07,984 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:46:40,153 - INFO - 视频分析完成
+2025-08-08 18:46:40,153 - INFO - 成功解析JSON，提取 4 条记录
+2025-08-08 18:46:40,325 - INFO - 成功插入 4 条分析结果
+2025-08-08 18:46:40,325 - INFO - 视频 Tesla faces growing pressure in China’s EV market. 分析完成，共 4 条结果
+2025-08-08 18:47:10,516 - INFO - 视频 Nasdaq Jumps 1% As Tech Earnings Impress: Arista, Walmart, CSCO In Focus | Stock Market Today 已分析过，跳过
+2025-08-08 18:47:10,538 - INFO - 视频 Here are five top stocks to add to your watchlist today. 已分析过，跳过
+2025-08-08 18:47:10,552 - INFO - 视频 Weak Economic Data Weighs On Indexes; Google, Affirm, MercadoLibre In Focus | Stock Market Today 已分析过，跳过
+2025-08-08 18:47:10,567 - INFO - 视频 SwingTrader Status Update: Aug 12, 2025 已分析过，跳过
+2025-08-08 18:47:10,567 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-08-08 18:47:11,578 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-08-08 18:47:11,578 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-08-08 18:47:11,578 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-08-08 18:47:12,459 - INFO - 找到 50 个视频
+2025-08-08 18:47:12,460 - INFO - 获取视频: ONE FINAL PUSH 🚨 Get Ready #btc #altcoins
+2025-08-08 18:47:12,460 - INFO - 获取视频: Sell the Rip Season Is Here — Be Ready
+2025-08-08 18:47:12,460 - INFO - 获取视频: 🔥SPY's Make or Break Moment...SPY Bulls Beware! ⚠️
+2025-08-08 18:47:12,460 - INFO - 获取视频: 🍎 Sell the Rip on Apple? Watch This Level Closely! 👀
+2025-08-08 18:47:12,460 - INFO - 获取视频: 🎯 Nailed Tesla to the Penny — 312 to 303 Bounce! 🤑
+2025-08-08 18:47:12,460 - INFO - 获取视频: The Hidden Trigger That Could Tank Stocks in August #spy #tsla #aapl
+2025-08-08 18:47:12,460 - INFO - 获取视频: ⚠️ SPY Pullback First, Then Moon? Here’s The Plan 🔥
+2025-08-08 18:47:12,460 - INFO - 获取视频: 🔥 AMPX Paid Me in July… August Looks Even Better! 💰
+2025-08-08 18:47:12,461 - INFO - 获取视频: 🚀 You’re Gonna Regret Sleeping on This AI Beast! 🤖
+2025-08-08 18:47:12,461 - INFO - 过滤后取 9 个最新视频
+2025-08-08 18:47:12,510 - INFO - 视频已存储到数据库: ONE FINAL PUSH 🚨 Get Ready #btc #altcoins
+2025-08-08 18:47:12,516 - INFO - 视频已存储到数据库: Sell the Rip Season Is Here — Be Ready
+2025-08-08 18:47:12,522 - INFO - 视频已存储到数据库: 🔥SPY's Make or Break Moment...SPY Bulls Beware! ⚠️
+2025-08-08 18:47:12,527 - INFO - 视频已存储到数据库: 🍎 Sell the Rip on Apple? Watch This Level Closely! 👀
+2025-08-08 18:47:12,531 - INFO - 视频 https://www.youtube.com/watch?v=GEBmcy430FY 已存在，跳过视频信息存储
+2025-08-08 18:47:12,531 - INFO - 视频已存储到数据库: 🎯 Nailed Tesla to the Penny — 312 to 303 Bounce! 🤑
+2025-08-08 18:47:12,535 - INFO - 视频 https://www.youtube.com/watch?v=t-ftMAuTt1Q 已存在，跳过视频信息存储
+2025-08-08 18:47:12,535 - INFO - 视频已存储到数据库: The Hidden Trigger That Could Tank Stocks in August #spy #tsla #aapl
+2025-08-08 18:47:12,542 - INFO - 视频 https://www.youtube.com/watch?v=gbyh7QWqU4U 已存在，跳过视频信息存储
+2025-08-08 18:47:12,543 - INFO - 视频已存储到数据库: ⚠️ SPY Pullback First, Then Moon? Here’s The Plan 🔥
+2025-08-08 18:47:12,546 - INFO - 视频 https://www.youtube.com/watch?v=BhOrc_MQ3Rg 已存在，跳过视频信息存储
+2025-08-08 18:47:12,546 - INFO - 视频已存储到数据库: 🔥 AMPX Paid Me in July… August Looks Even Better! 💰
+2025-08-08 18:47:12,550 - INFO - 视频 https://www.youtube.com/watch?v=czL3C94QgOA 已存在，跳过视频信息存储
+2025-08-08 18:47:12,550 - INFO - 视频已存储到数据库: 🚀 You’re Gonna Regret Sleeping on This AI Beast! 🤖
+2025-08-08 18:47:12,550 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-08-08 18:47:12,567 - INFO - 开始分析视频: ONE FINAL PUSH 🚨 Get Ready #btc #altcoins
+2025-08-08 18:47:12,568 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:48:18,503 - INFO - 视频分析完成
+2025-08-08 18:48:18,505 - INFO - 成功解析JSON，提取 12 条记录
+2025-08-08 18:48:18,712 - INFO - 成功插入 12 条分析结果
+2025-08-08 18:48:18,712 - INFO - 视频 ONE FINAL PUSH 🚨 Get Ready #btc #altcoins 分析完成，共 12 条结果
+2025-08-08 18:48:48,799 - INFO - 开始分析视频: Sell the Rip Season Is Here — Be Ready
+2025-08-08 18:48:48,805 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:49:04,509 - INFO - 视频分析完成
+2025-08-08 18:49:04,511 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-08 18:49:04,598 - INFO - 成功插入 2 条分析结果
+2025-08-08 18:49:04,598 - INFO - 视频 Sell the Rip Season Is Here — Be Ready 分析完成，共 2 条结果
+2025-08-08 18:49:34,699 - INFO - 开始分析视频: 🔥SPY's Make or Break Moment...SPY Bulls Beware! ⚠️
+2025-08-08 18:49:34,700 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:50:03,154 - INFO - 视频分析完成
+2025-08-08 18:50:03,156 - INFO - 成功解析JSON，提取 5 条记录
+2025-08-08 18:50:03,282 - INFO - 成功插入 5 条分析结果
+2025-08-08 18:50:03,282 - INFO - 视频 🔥SPY's Make or Break Moment...SPY Bulls Beware! ⚠️ 分析完成，共 5 条结果
+2025-08-08 18:50:33,333 - INFO - 开始分析视频: 🍎 Sell the Rip on Apple? Watch This Level Closely! 👀
+2025-08-08 18:50:33,335 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:50:47,365 - INFO - 视频分析完成
+2025-08-08 18:50:47,366 - INFO - 成功解析JSON，提取 2 条记录
+2025-08-08 18:50:47,425 - INFO - 成功插入 2 条分析结果
+2025-08-08 18:50:47,425 - INFO - 视频 🍎 Sell the Rip on Apple? Watch This Level Closely! 👀 分析完成，共 2 条结果
+2025-08-08 18:51:17,516 - INFO - 视频 🎯 Nailed Tesla to the Penny — 312 to 303 Bounce! 🤑 已分析过，跳过
+2025-08-08 18:51:17,538 - INFO - 视频 The Hidden Trigger That Could Tank Stocks in August #spy #tsla #aapl 已分析过，跳过
+2025-08-08 18:51:17,553 - INFO - 视频 ⚠️ SPY Pullback First, Then Moon? Here’s The Plan 🔥 已分析过，跳过
+2025-08-08 18:51:17,567 - INFO - 视频 🔥 AMPX Paid Me in July… August Looks Even Better! 💰 已分析过，跳过
+2025-08-08 18:51:17,580 - INFO - 视频 🚀 You’re Gonna Regret Sleeping on This AI Beast! 🤖 已分析过，跳过
+2025-08-08 18:51:17,581 - INFO - 频道 @StockswithJosh 成功分析 9/9 个视频
+2025-08-08 18:51:18,591 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-08-08 18:51:18,592 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-08-08 18:51:18,592 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-08-08 18:51:19,376 - INFO - 找到 50 个视频
+2025-08-08 18:51:19,377 - INFO - 获取视频: 3 Growth Stocks to BUY That Could DOUBLE Your Money
+2025-08-08 18:51:19,378 - INFO - 过滤后取 1 个最新视频
+2025-08-08 18:51:19,419 - INFO - 视频 https://www.youtube.com/watch?v=WIDUkFGjgso 已存在，跳过视频信息存储
+2025-08-08 18:51:19,419 - INFO - 视频已存储到数据库: 3 Growth Stocks to BUY That Could DOUBLE Your Money
+2025-08-08 18:51:19,419 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-08-08 18:51:19,439 - INFO - 视频 3 Growth Stocks to BUY That Could DOUBLE Your Money 已分析过，跳过
+2025-08-08 18:51:19,439 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-08-08 18:51:20,450 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-08-08 18:51:20,452 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-08-08 18:51:20,452 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-08-08 18:51:21,049 - INFO - 找到 50 个视频
+2025-08-08 18:51:21,050 - INFO - 获取视频: I Tested the 60/40 Retirement Portfolio AND Made it Better!
+2025-08-08 18:51:21,051 - INFO - 过滤后取 1 个最新视频
+2025-08-08 18:51:21,060 - INFO - 视频 https://www.youtube.com/watch?v=mUQ5fX91lkc 已存在，跳过视频信息存储
+2025-08-08 18:51:21,060 - INFO - 视频已存储到数据库: I Tested the 60/40 Retirement Portfolio AND Made it Better!
+2025-08-08 18:51:21,061 - INFO - 频道 @AverageJoeInvestor 找到 1 个视频
+2025-08-08 18:51:21,090 - INFO - 视频 I Tested the 60/40 Retirement Portfolio AND Made it Better! 已分析过，跳过
+2025-08-08 18:51:21,090 - INFO - 频道 @AverageJoeInvestor 成功分析 1/1 个视频
+2025-08-08 18:51:22,096 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-08-08 18:51:22,097 - INFO - YouTube视频分析完成
+2025-08-08 18:51:22,097 - INFO - 步骤2: 开始主分析...
+2025-08-08 18:51:22,101 - INFO - 数据库表初始化完成
+2025-08-08 18:51:22,105 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,105 - INFO - 主分析器初始化成功
+2025-08-08 18:51:22,231 - INFO - 开始主分析
+2025-08-08 18:51:22,231 - INFO - 时间范围: 2025-08-07 00:00:00 到 2025-08-08 04:00:00
+2025-08-08 18:51:22,231 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-08-08 18:51:22,253 - INFO - 获取到 136 条原始数据
+2025-08-08 18:51:22,253 - INFO - 开始并行分析 9 个股票，使用 9 个线程
+2025-08-08 18:51:22,255 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,256 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,256 - INFO - 开始分析股票 AAPL 的主数据
+2025-08-08 18:51:22,256 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,256 - INFO - 开始分析股票 AMZN 的主数据
+2025-08-08 18:51:22,256 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,257 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,257 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,257 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,257 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,257 - INFO - 开始分析股票 GOOGL 的主数据
+2025-08-08 18:51:22,257 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,257 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,257 - INFO - Gemini客户端初始化成功
+2025-08-08 18:51:22,258 - INFO - 开始分析股票 META 的主数据
+2025-08-08 18:51:22,258 - INFO - 开始分析股票 MSFT 的主数据
+2025-08-08 18:51:22,261 - INFO - 开始分析股票 NVDA 的主数据
+2025-08-08 18:51:22,261 - INFO - 开始分析股票 QQQ 的主数据
+2025-08-08 18:51:22,261 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,262 - INFO - 开始分析股票 SPY 的主数据
+2025-08-08 18:51:22,263 - INFO - 开始分析股票 TSLA 的主数据
+2025-08-08 18:51:22,263 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:22,264 - INFO - AFC is enabled with max remote calls: 10.
+2025-08-08 18:51:40,209 - INFO - 主分析JSON解析成功
+2025-08-08 18:51:40,210 - INFO - 股票 MSFT 主分析完成
+2025-08-08 18:51:40,351 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-08-08 18:51:40,351 - INFO - 股票 MSFT 分析完成，总分: 0.320
+2025-08-08 18:51:40,352 - INFO - 股票 MSFT 处理成功
+2025-08-08 18:51:46,207 - INFO - 主分析JSON解析成功
+2025-08-08 18:51:46,207 - INFO - 股票 GOOGL 主分析完成
+2025-08-08 18:51:46,249 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-08-08 18:51:46,250 - INFO - 股票 GOOGL 分析完成，总分: 0.160
+2025-08-08 18:51:46,250 - INFO - 股票 GOOGL 处理成功
+2025-08-08 18:51:47,760 - INFO - 主分析JSON解析成功
+2025-08-08 18:51:47,760 - INFO - 股票 META 主分析完成
+2025-08-08 18:51:47,864 - INFO - 成功插入股票 META 的主分析结果
+2025-08-08 18:51:47,865 - INFO - 股票 META 分析完成，总分: 0.214
+2025-08-08 18:51:47,865 - INFO - 股票 META 处理成功
+2025-08-08 18:51:54,858 - INFO - 主分析JSON解析成功
+2025-08-08 18:51:54,859 - INFO - 股票 NVDA 主分析完成
+2025-08-08 18:51:54,930 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-08-08 18:51:54,931 - INFO - 股票 NVDA 分析完成，总分: 0.580
+2025-08-08 18:51:54,931 - INFO - 股票 NVDA 处理成功
+2025-08-08 18:51:57,747 - INFO - 主分析JSON解析成功
+2025-08-08 18:51:57,747 - INFO - 股票 TSLA 主分析完成
+2025-08-08 18:51:57,847 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-08-08 18:51:57,848 - INFO - 股票 TSLA 分析完成，总分: -0.200
+2025-08-08 18:51:57,848 - INFO - 股票 TSLA 处理成功
+2025-08-08 18:52:04,289 - INFO - 主分析JSON解析成功
+2025-08-08 18:52:04,289 - INFO - 股票 AMZN 主分析完成
+2025-08-08 18:52:04,385 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-08-08 18:52:04,386 - INFO - 股票 AMZN 分析完成，总分: 0.200
+2025-08-08 18:52:04,386 - INFO - 股票 AMZN 处理成功
+2025-08-08 18:52:04,900 - INFO - 主分析JSON解析成功
+2025-08-08 18:52:04,901 - INFO - 股票 AAPL 主分析完成
+2025-08-08 18:52:04,923 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-08-08 18:52:04,923 - INFO - 股票 AAPL 分析完成，总分: 0.425
+2025-08-08 18:52:04,923 - INFO - 股票 AAPL 处理成功
+2025-08-08 18:52:08,055 - INFO - 主分析JSON解析成功
+2025-08-08 18:52:08,055 - INFO - 股票 QQQ 主分析完成
+2025-08-08 18:52:08,093 - INFO - 成功插入股票 QQQ 的主分析结果
+2025-08-08 18:52:08,094 - INFO - 股票 QQQ 分析完成，总分: 0.180
+2025-08-08 18:52:08,094 - INFO - 股票 QQQ 处理成功
+2025-08-08 18:52:40,652 - INFO - 主分析JSON解析成功
+2025-08-08 18:52:40,653 - INFO - 股票 SPY 主分析完成
+2025-08-08 18:52:40,678 - INFO - 成功插入股票 SPY 的主分析结果
+2025-08-08 18:52:40,679 - INFO - 股票 SPY 分析完成，总分: -0.076
+2025-08-08 18:52:40,679 - INFO - 股票 SPY 处理成功
+2025-08-08 18:52:40,680 - INFO - 分析完成: 9/9 个股票成功处理
+2025-08-08 18:52:40,680 - INFO - 主分析完成！成功分析 9/9 个股票
+2025-08-08 18:52:40,680 - INFO - 主分析完成
+2025-08-08 18:52:40,680 - INFO - 步骤3: 生成结果报告...
+2025-08-08 18:52:40,717 - INFO - 结果已导出到文件: results/result_2025-08-08.txt
+2025-08-08 18:52:40,717 - INFO - 结果报告生成完成
+2025-08-08 18:52:40,717 - INFO - 步骤4: 发送飞书通知...
+2025-08-08 18:52:40,734 - INFO - 找到结果文件: /Users/wangzihan/Desktop/quant-agent/results/result_2025-08-08.txt
+2025-08-08 18:52:41,353 - INFO - 获取飞书企业应用访问令牌成功
+2025-08-08 18:52:42,172 - INFO - 上传文件响应: {'code': 0, 'data': {'file_key': 'file_v3_00ov_775975f9-f298-4453-8ed9-8998685d95fg'}, 'msg': 'success'}
+2025-08-08 18:52:42,172 - INFO - 文件上传成功，file_key: file_v3_00ov_775975f9-f298-4453-8ed9-8998685d95fg
+2025-08-08 18:52:43,999 - INFO - 飞书文件消息发送成功
+2025-08-08 18:52:44,000 - INFO - 已发送分析报告文件到飞书
+2025-08-08 18:52:44,001 - INFO - 飞书通知发送完成
+2025-08-08 18:52:44,001 - INFO - 每日自动分析流程完成！
