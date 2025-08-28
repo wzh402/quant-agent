@@ -94,6 +94,24 @@ class Config:
         load_dotenv()
         return os.environ.get("FEISHU_WEBHOOK_URL")
 
+    @property
+    def feishu_app_id(self) -> Optional[str]:
+        """获取飞书企业应用 App ID"""
+        load_dotenv()
+        return os.environ.get("FEISHU_APP_ID")
+
+    @property
+    def feishu_app_secret(self) -> Optional[str]:
+        """获取飞书企业应用 App Secret"""
+        load_dotenv()
+        return os.environ.get("FEISHU_APP_SECRET")
+
+    @property
+    def feishu_receive_id(self) -> Optional[str]:
+        """获取飞书接收消息的用户ID"""
+        load_dotenv()
+        return os.environ.get("FEISHU_RECEIVE_ID")
+
     def get_date_range(self, mode: str = "daily") -> Tuple[datetime, datetime]:
         """
         获取日期范围

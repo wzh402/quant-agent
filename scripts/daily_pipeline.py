@@ -19,6 +19,7 @@ from core.database import DatabaseManager
 from services.feishu_notifier import FeishuService
 from utils.logger_config import setup_logger
 from utils.date_utils import DateUtils
+from utils.file_utils import FileUtils
 
 logger = setup_logger(__name__)
 
@@ -32,8 +33,12 @@ def parse_arguments():
     parser.add_argument(
         "--skip-master", action="store_true", help="跳过主分析和结果报告生成"
     )
+    parser.add_argument("--skip-feishu", action="store_true", help="跳过飞书通知")
     parser.add_argument(
-        "--skip-feishu", action="store_true", help="发送分析结果卡片到飞书群"
+        "--feishu-mode",
+        choices=["card", "file", "both"],
+        default="file",
+        help="飞书通知模式：card(仅卡片), file(仅文件), both(卡片+文件，默认)",
     )
     parser.add_argument(
         "--force-run", action="store_true", help="强制运行，忽略交易日检查"
@@ -123,9 +128,9 @@ def print_execution_summary(args) -> None:
         print("⏭️ 结果报告生成 - 已跳过")
 
     if not args.skip_feishu:
-        print("✅ 飞书通知（卡片模式） - 完成")
+        print(f"✅ 飞书通知（{args.feishu_mode}模式） - 完成")
     else:
-        print("⏭️ 飞书通知（卡片模式） - 已跳过")
+        print(f"⏭️ 飞书通知（{args.feishu_mode}模式） - 已跳过")
 
     print("=" * 80)
 
@@ -185,22 +190,65 @@ def _send_feishu_notification(config: Config, args) -> bool:
     try:
         # 获取今日分析结果
         results = _get_today_analysis_results()
-        if not results:
-            logger.warning("没有今日分析结果，无法发送飞书通知")
-            return False
 
-        # 检查配置
-        webhook_url = config.feishu_webhook_url
-        if not webhook_url:
-            logger.error("未配置飞书Webhook URL")
-            return False
+        # 根据模式决定是否需要结果数据
+        if args.feishu_mode in ["card", "both"] and not results:
+            logger.warning("没有今日分析结果，无法发送飞书卡片")
+            if args.feishu_mode == "card":
+                return False
 
-        # 创建飞书服务并发送卡片
-        feishu_service = FeishuService(webhook_url)
-        success = feishu_service.send_analysis_card(results)
+        # 创建飞书服务
+        feishu_service = FeishuService(
+            webhook_url=config.feishu_webhook_url,
+            app_id=config.feishu_app_id,
+            app_secret=config.feishu_app_secret,
+            receive_id=config.feishu_receive_id,
+        )
 
-        if success:
-            logger.info("已发送分析报告卡片到飞书")
+        success = False
+
+        # 发送卡片
+        if args.feishu_mode in ["card", "both"]:
+            if not config.feishu_webhook_url:
+                logger.error("未配置飞书Webhook URL，无法发送卡片")
+                if args.feishu_mode == "card":
+                    return False
+            elif results:
+                if feishu_service.send_analysis_card(results):
+                    logger.info("已发送分析报告卡片到飞书")
+                    success = True
+                else:
+                    logger.warning("分析报告卡片发送失败")
+
+        # 发送文件
+        if args.feishu_mode in ["file", "both"]:
+            if not all(
+                [
+                    config.feishu_app_id,
+                    config.feishu_app_secret,
+                    config.feishu_receive_id,
+                ]
+            ):
+                logger.error("未配置飞书企业应用信息，无法发送文件")
+                if args.feishu_mode == "file":
+                    return False
+            else:
+                # 获取今日结果文件
+                current_date = DateUtils.format_date(
+                    DateUtils.get_current_eastern_time()
+                )
+                result_file = FileUtils.get_latest_result_file(target_date=current_date)
+
+                if result_file:
+                    if feishu_service.send_analysis_file(result_file, results):
+                        logger.info("已发送分析报告文件到飞书")
+                        success = True
+                    else:
+                        logger.warning("分析报告文件发送失败")
+                else:
+                    logger.warning(f"没有找到今日({current_date})的结果文件")
+                    if args.feishu_mode == "file":
+                        return False
 
         return success
 
