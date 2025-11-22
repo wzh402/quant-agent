@@ -1,0 +1,499 @@
+2025-10-09 13:00:09,500 - INFO - 开始每日自动分析流程
+2025-10-09 13:00:09,713 - INFO - 今日 (2025-10-09) 是交易日，执行完整分析流程
+2025-10-09 13:00:09,716 - INFO - 步骤1: 开始YouTube视频分析...
+2025-10-09 13:00:09,719 - INFO - 数据库表初始化完成
+2025-10-09 13:00:09,722 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-09 13:00:09,727 - INFO - YouTube服务初始化成功
+2025-10-09 13:00:09,728 - INFO - Gemini客户端初始化成功
+2025-10-09 13:00:09,728 - INFO - YouTube Pipeline 初始化成功
+2025-10-09 13:00:09,934 - INFO - 开始分析时间范围: 2025-10-08 00:00:00 到 2025-10-09 04:00:00
+2025-10-09 13:00:09,934 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-10-09 13:00:09,936 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-10-09 13:00:09,937 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 13:00:14,961 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:14,961 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:25,106 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 13:00:30,117 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:30,118 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:50,261 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 13:00:55,272 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:55,273 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:55,273 - ERROR - 处理频道 @NaNaShuoMeiGu 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:00:56,422 - INFO - 处理频道: @SUNNYFINANCE (1/19)
+2025-10-09 13:00:56,426 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-10-09 13:00:56,426 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 13:01:01,434 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:01,435 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:11,583 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 13:01:16,595 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:16,595 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:36,717 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 13:01:41,727 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:41,728 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:41,728 - ERROR - 处理频道 @SUNNYFINANCE 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:42,868 - INFO - 处理频道: @David_analyze_stock (1/19)
+2025-10-09 13:01:42,872 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-10-09 13:01:42,872 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 13:01:47,882 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:47,882 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:01:58,026 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 13:02:03,036 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:03,036 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:23,155 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 13:02:28,163 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:28,164 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:28,164 - ERROR - 处理频道 @David_analyze_stock 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:29,304 - INFO - 处理频道: @RhinoFinance (1/19)
+2025-10-09 13:02:29,307 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-10-09 13:02:29,307 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 13:02:34,317 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:34,317 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:44,467 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 13:02:49,478 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:02:49,479 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:09,531 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 13:03:14,543 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:14,543 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:14,544 - ERROR - 处理频道 @RhinoFinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:15,694 - INFO - 处理频道: @美股研究社 (1/19)
+2025-10-09 13:03:15,697 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-10-09 13:03:15,698 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 13:03:20,708 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:20,709 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:30,834 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 13:03:35,844 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:35,844 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:03:55,990 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 13:04:01,002 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:01,003 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:01,003 - ERROR - 处理频道 @美股研究社 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:02,145 - INFO - 处理频道: @TradesMax (1/19)
+2025-10-09 13:04:02,150 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-10-09 13:04:02,150 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 13:04:07,162 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:07,163 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:17,288 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 13:04:22,300 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:22,300 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:42,419 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 13:04:47,430 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:47,431 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:47,431 - ERROR - 处理频道 @TradesMax 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:48,574 - INFO - 处理频道: @老李玩钱 (1/19)
+2025-10-09 13:04:48,605 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-10-09 13:04:48,606 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 13:04:53,623 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:04:53,624 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:03,750 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 13:05:08,758 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:08,759 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:28,902 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 13:05:33,913 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:33,914 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:33,915 - ERROR - 处理频道 @老李玩钱 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:35,059 - INFO - 处理频道: @MeiTouJun (1/19)
+2025-10-09 13:05:35,063 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-10-09 13:05:35,064 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 13:05:40,073 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:40,074 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:50,222 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 13:05:55,232 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:05:55,232 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:15,335 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 13:06:20,345 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:20,346 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:20,346 - ERROR - 处理频道 @MeiTouJun 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:21,494 - INFO - 处理频道: @MeiTouNews (1/19)
+2025-10-09 13:06:21,498 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-10-09 13:06:21,498 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 13:06:26,508 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:26,509 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:36,659 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 13:06:41,670 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:06:41,671 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:01,819 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 13:07:06,831 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:06,832 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:06,832 - ERROR - 处理频道 @MeiTouNews 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:07,867 - INFO - 处理频道: @GrahamStephan (1/19)
+2025-10-09 13:07:07,870 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-10-09 13:07:07,871 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 13:07:12,879 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:12,880 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:23,026 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 13:07:28,036 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:28,036 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:48,183 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 13:07:53,197 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:53,198 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:53,198 - ERROR - 处理频道 @GrahamStephan 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:54,348 - INFO - 处理频道: @bellafinance (1/19)
+2025-10-09 13:07:54,352 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-10-09 13:07:54,352 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 13:07:59,363 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:07:59,364 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:09,502 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 13:08:14,515 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:14,515 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:34,659 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 13:08:39,670 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:39,670 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:39,670 - ERROR - 处理频道 @bellafinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:40,818 - INFO - 处理频道: @nick_valueinvesting (1/19)
+2025-10-09 13:08:40,823 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-10-09 13:08:40,823 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 13:08:45,833 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:45,834 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:08:55,936 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 13:09:00,948 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:00,949 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:21,068 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 13:09:26,080 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:26,081 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:26,081 - ERROR - 处理频道 @nick_valueinvesting 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:27,182 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/19)
+2025-10-09 13:09:27,185 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-10-09 13:09:27,185 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 13:09:32,193 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:32,195 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:42,323 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 13:09:47,332 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:09:47,333 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:07,426 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 13:10:12,439 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:12,439 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:12,440 - ERROR - 处理频道 @parkevtatevosiancfa9544 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:13,541 - INFO - 处理频道: @StockChartsTV (1/19)
+2025-10-09 13:10:13,546 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-10-09 13:10:13,546 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 13:10:18,557 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:18,558 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:28,706 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 13:10:33,718 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:33,718 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:53,858 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 13:10:58,870 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:58,870 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:10:58,870 - ERROR - 处理频道 @StockChartsTV 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:00,017 - INFO - 处理频道: @claytrader (1/19)
+2025-10-09 13:11:00,020 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-10-09 13:11:00,021 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 13:11:05,029 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:05,029 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:15,163 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 13:11:20,173 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:20,173 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:40,318 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 13:11:45,327 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:45,327 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:45,328 - ERROR - 处理频道 @claytrader 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:46,475 - INFO - 处理频道: @investorsbusinessdaily (1/19)
+2025-10-09 13:11:46,478 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-10-09 13:11:46,478 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 13:11:51,487 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:11:51,487 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:01,621 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 13:12:06,631 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:06,632 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:26,781 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 13:12:31,793 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:31,794 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:31,794 - ERROR - 处理频道 @investorsbusinessdaily 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:32,922 - INFO - 处理频道: @StockswithJosh (1/19)
+2025-10-09 13:12:32,926 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-10-09 13:12:32,926 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 13:12:37,936 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:37,936 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:48,066 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 13:12:53,077 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:12:53,078 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:13,207 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 13:13:18,217 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:18,218 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:18,218 - ERROR - 处理频道 @StockswithJosh 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:19,357 - INFO - 处理频道: @MarkRoussinCPA (1/19)
+2025-10-09 13:13:19,360 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-10-09 13:13:19,360 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 13:13:24,369 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:24,370 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:34,492 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 13:13:39,501 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:39,503 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:13:59,645 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 13:14:04,656 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:04,656 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:04,657 - ERROR - 处理频道 @MarkRoussinCPA 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:05,774 - INFO - 处理频道: @AverageJoeInvestor (1/19)
+2025-10-09 13:14:05,791 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-10-09 13:14:05,791 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 13:14:10,799 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:10,799 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:20,940 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 13:14:25,954 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:25,955 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:46,075 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 13:14:51,082 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:51,083 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:51,083 - ERROR - 处理频道 @AverageJoeInvestor 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 13:14:52,233 - INFO - 管道运行完成！成功处理 0/19 个频道
+2025-10-09 13:14:52,234 - ERROR - YouTube Pipeline运行失败
+2025-10-09 16:00:03,758 - INFO - 开始每日自动分析流程
+2025-10-09 16:00:03,971 - INFO - 今日 (2025-10-09) 是交易日，执行完整分析流程
+2025-10-09 16:00:03,973 - INFO - 步骤1: 开始YouTube视频分析...
+2025-10-09 16:00:03,981 - INFO - 数据库表初始化完成
+2025-10-09 16:00:03,985 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-09 16:00:03,990 - INFO - YouTube服务初始化成功
+2025-10-09 16:00:03,991 - INFO - Gemini客户端初始化成功
+2025-10-09 16:00:03,991 - INFO - YouTube Pipeline 初始化成功
+2025-10-09 16:00:04,198 - INFO - 开始分析时间范围: 2025-10-08 00:00:00 到 2025-10-09 04:00:00
+2025-10-09 16:00:04,198 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-10-09 16:00:04,200 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-10-09 16:00:04,200 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 16:00:09,225 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:09,226 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:19,324 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 16:00:24,337 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:24,337 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:44,487 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-09 16:00:49,499 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:49,500 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:49,500 - ERROR - 处理频道 @NaNaShuoMeiGu 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:50,647 - INFO - 处理频道: @SUNNYFINANCE (1/19)
+2025-10-09 16:00:50,651 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-10-09 16:00:50,651 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 16:00:55,661 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:00:55,662 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:05,810 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 16:01:10,823 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:10,823 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:30,966 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-09 16:01:35,979 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:35,979 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:35,979 - ERROR - 处理频道 @SUNNYFINANCE 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:37,109 - INFO - 处理频道: @David_analyze_stock (1/19)
+2025-10-09 16:01:37,111 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-10-09 16:01:37,111 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 16:01:42,120 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:42,120 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:52,248 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 16:01:57,256 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:01:57,257 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:17,403 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-09 16:02:22,415 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:22,415 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:22,416 - ERROR - 处理频道 @David_analyze_stock 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:23,558 - INFO - 处理频道: @RhinoFinance (1/19)
+2025-10-09 16:02:23,563 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-10-09 16:02:23,563 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 16:02:28,573 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:28,573 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:38,719 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 16:02:43,732 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:02:43,732 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:03,847 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-09 16:03:08,859 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:08,860 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:08,860 - ERROR - 处理频道 @RhinoFinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:10,003 - INFO - 处理频道: @美股研究社 (1/19)
+2025-10-09 16:03:10,008 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-10-09 16:03:10,008 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 16:03:15,017 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:15,022 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:25,143 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 16:03:30,153 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:30,154 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:50,302 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-09 16:03:55,313 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:55,314 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:55,314 - ERROR - 处理频道 @美股研究社 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:03:56,409 - INFO - 处理频道: @TradesMax (1/19)
+2025-10-09 16:03:56,412 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-10-09 16:03:56,412 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 16:04:01,424 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:01,424 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:11,572 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 16:04:16,583 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:16,583 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:36,722 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-09 16:04:41,733 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:41,734 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:41,734 - ERROR - 处理频道 @TradesMax 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:42,828 - INFO - 处理频道: @老李玩钱 (1/19)
+2025-10-09 16:04:42,831 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-10-09 16:04:42,831 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 16:04:47,840 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:47,840 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:04:57,978 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 16:05:02,989 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:02,991 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:23,134 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-09 16:05:28,146 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:28,147 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:28,147 - ERROR - 处理频道 @老李玩钱 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:29,296 - INFO - 处理频道: @MeiTouJun (1/19)
+2025-10-09 16:05:29,300 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-10-09 16:05:29,300 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 16:05:34,309 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:34,309 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:44,454 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 16:05:49,466 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:05:49,467 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:09,578 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-09 16:06:14,587 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:14,587 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:14,588 - ERROR - 处理频道 @MeiTouJun 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:15,662 - INFO - 处理频道: @MeiTouNews (1/19)
+2025-10-09 16:06:15,664 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-10-09 16:06:15,664 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 16:06:20,674 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:20,674 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:30,816 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 16:06:35,827 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:35,828 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:06:55,965 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-09 16:07:00,975 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:00,976 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:00,976 - ERROR - 处理频道 @MeiTouNews 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:02,068 - INFO - 处理频道: @GrahamStephan (1/19)
+2025-10-09 16:07:02,071 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-10-09 16:07:02,071 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 16:07:07,082 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:07,083 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:17,232 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 16:07:22,244 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:22,245 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:42,377 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-09 16:07:47,389 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:47,390 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:47,390 - ERROR - 处理频道 @GrahamStephan 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:48,400 - INFO - 处理频道: @bellafinance (1/19)
+2025-10-09 16:07:48,404 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-10-09 16:07:48,404 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 16:07:53,413 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:07:53,414 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:03,466 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 16:08:08,477 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:08,478 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:28,611 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-09 16:08:33,623 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:33,623 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:33,623 - ERROR - 处理频道 @bellafinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:34,758 - INFO - 处理频道: @nick_valueinvesting (1/19)
+2025-10-09 16:08:34,760 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-10-09 16:08:34,760 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 16:08:39,767 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:39,768 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:49,889 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 16:08:54,900 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:08:54,901 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:15,044 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-09 16:09:20,058 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:20,058 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:20,058 - ERROR - 处理频道 @nick_valueinvesting 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:21,169 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/19)
+2025-10-09 16:09:21,172 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-10-09 16:09:21,172 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 16:09:26,183 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:26,184 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:36,317 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 16:09:41,329 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:09:41,330 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:01,454 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-09 16:10:06,465 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:06,466 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:06,466 - ERROR - 处理频道 @parkevtatevosiancfa9544 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:07,594 - INFO - 处理频道: @StockChartsTV (1/19)
+2025-10-09 16:10:07,598 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-10-09 16:10:07,599 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 16:10:12,606 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:12,607 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:22,613 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 16:10:27,624 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:27,624 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:47,772 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-09 16:10:52,783 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:52,784 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:52,784 - ERROR - 处理频道 @StockChartsTV 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:53,831 - INFO - 处理频道: @claytrader (1/19)
+2025-10-09 16:10:53,834 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-10-09 16:10:53,834 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 16:10:58,842 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:10:58,843 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:08,964 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 16:11:13,973 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:13,973 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:34,076 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-09 16:11:39,088 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:39,088 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:39,089 - ERROR - 处理频道 @claytrader 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:40,237 - INFO - 处理频道: @investorsbusinessdaily (1/19)
+2025-10-09 16:11:40,240 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-10-09 16:11:40,241 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 16:11:45,248 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:45,249 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:11:55,397 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 16:12:00,410 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:00,411 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:20,551 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-09 16:12:25,562 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:25,563 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:25,563 - ERROR - 处理频道 @investorsbusinessdaily 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:26,707 - INFO - 处理频道: @StockswithJosh (1/19)
+2025-10-09 16:12:26,711 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-10-09 16:12:26,711 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 16:12:31,720 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:31,721 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:41,864 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 16:12:46,875 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:12:46,877 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:07,023 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-09 16:13:12,035 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:12,036 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:12,037 - ERROR - 处理频道 @StockswithJosh 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:13,181 - INFO - 处理频道: @MarkRoussinCPA (1/19)
+2025-10-09 16:13:13,184 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-10-09 16:13:13,184 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 16:13:18,191 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:18,191 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:28,340 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 16:13:33,352 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:33,353 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:53,468 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-09 16:13:58,479 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:58,479 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:58,480 - ERROR - 处理频道 @MarkRoussinCPA 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:13:59,627 - INFO - 处理频道: @AverageJoeInvestor (1/19)
+2025-10-09 16:13:59,630 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-10-09 16:13:59,630 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 16:14:04,639 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:04,639 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:14,777 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 16:14:19,788 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:19,789 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:39,875 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-09 16:14:44,887 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:44,888 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:44,889 - ERROR - 处理频道 @AverageJoeInvestor 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-09 16:14:45,933 - INFO - 管道运行完成！成功处理 0/19 个频道
+2025-10-09 16:14:45,934 - ERROR - YouTube Pipeline运行失败
+2025-10-09 17:30:03,664 - INFO - 开始每日自动分析流程
+2025-10-09 17:30:03,880 - INFO - 今日 (2025-10-09) 是交易日，执行完整分析流程
+2025-10-09 17:30:03,882 - INFO - 跳过YouTube视频分析步骤
+2025-10-09 17:30:03,882 - INFO - 步骤2: 开始主分析...
+2025-10-09 17:30:03,886 - INFO - 数据库表初始化完成
+2025-10-09 17:30:03,887 - INFO - Gemini客户端初始化成功
+2025-10-09 17:30:03,887 - INFO - 主分析器初始化成功
+2025-10-09 17:30:04,106 - INFO - 开始主分析
+2025-10-09 17:30:04,106 - INFO - 时间范围: 2025-10-08 00:00:00 到 2025-10-09 04:00:00
+2025-10-09 17:30:04,106 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-10-09 17:30:04,501 - WARNING - 未找到符合条件的分析数据
+2025-10-09 17:30:04,501 - ERROR - 主分析运行失败
+2025-10-09 18:00:03,675 - INFO - 开始每日自动分析流程
+2025-10-09 18:00:03,889 - INFO - 今日 (2025-10-09) 是交易日，执行完整分析流程
+2025-10-09 18:00:03,892 - INFO - 跳过YouTube视频分析步骤
+2025-10-09 18:00:03,892 - INFO - 跳过主分析和结果报告生成
+2025-10-09 18:00:03,892 - INFO - 步骤4: 发送飞书通知...
+2025-10-09 18:00:04,191 - WARNING - 没有找到日期为 2025-10-09 的结果文件
+2025-10-09 18:00:04,191 - WARNING - 没有找到今日(2025-10-09)的结果文件
+2025-10-09 18:00:04,191 - WARNING - 飞书通知发送失败
+2025-10-09 18:00:04,191 - INFO - 每日自动分析流程完成！

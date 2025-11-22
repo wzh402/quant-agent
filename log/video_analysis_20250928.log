@@ -1,0 +1,760 @@
+2025-09-28 13:00:04,590 - INFO - 开始每日自动分析流程
+2025-09-28 13:00:04,802 - INFO - 今日 (2025-09-28) 不是交易日，自动跳过主分析和飞书通知
+2025-09-28 13:00:04,805 - INFO - 步骤1: 开始YouTube视频分析...
+2025-09-28 13:00:04,811 - INFO - 数据库表初始化完成
+2025-09-28 13:00:04,814 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-28 13:00:04,820 - INFO - YouTube服务初始化成功
+2025-09-28 13:00:04,820 - INFO - Gemini客户端初始化成功
+2025-09-28 13:00:04,821 - INFO - YouTube Pipeline 初始化成功
+2025-09-28 13:00:05,028 - INFO - 开始分析时间范围: 2025-09-26 00:00:00 到 2025-09-28 04:00:00
+2025-09-28 13:00:05,028 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-09-28 13:00:05,030 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-09-28 13:00:05,030 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-09-28 13:00:05,955 - INFO - 找到 50 个视频
+2025-09-28 13:00:05,956 - INFO - 获取视频: 又要ATH了吗? NaNa说美股(2025.09.26)
+2025-09-28 13:00:05,956 - INFO - 获取视频: 抄底大军又进村了！NaNa说美股(2025.09.25)
+2025-09-28 13:00:05,958 - INFO - 过滤后取 2 个最新视频
+2025-09-28 13:00:06,240 - INFO - 视频 https://www.youtube.com/watch?v=riiLkTp7qMo 已存在，跳过视频信息存储
+2025-09-28 13:00:06,241 - INFO - 视频已存储到数据库: 又要ATH了吗? NaNa说美股(2025.09.26)
+2025-09-28 13:00:06,261 - INFO - 视频 https://www.youtube.com/watch?v=6F4VAAvZAhM 已存在，跳过视频信息存储
+2025-09-28 13:00:06,262 - INFO - 视频已存储到数据库: 抄底大军又进村了！NaNa说美股(2025.09.25)
+2025-09-28 13:00:06,262 - INFO - 频道 @NaNaShuoMeiGu 找到 2 个视频
+2025-09-28 13:00:06,457 - INFO - 视频 又要ATH了吗? NaNa说美股(2025.09.26) 已分析过，跳过
+2025-09-28 13:00:06,509 - INFO - 视频 抄底大军又进村了！NaNa说美股(2025.09.25) 已分析过，跳过
+2025-09-28 13:00:06,510 - INFO - 频道 @NaNaShuoMeiGu 成功分析 2/2 个视频
+2025-09-28 13:00:07,585 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-09-28 13:00:07,588 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-09-28 13:00:07,588 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-09-28 13:00:07,904 - INFO - 找到 50 个视频
+2025-09-28 13:00:07,905 - INFO - 获取视频: 美股：一只打了折的好股票，是否买入。【2025-09-26】
+2025-09-28 13:00:07,905 - INFO - 获取视频: 美股下跌，节奏开始乱。【2025-09-25】
+2025-09-28 13:00:07,905 - INFO - 过滤后取 2 个最新视频
+2025-09-28 13:00:07,918 - INFO - 视频 https://www.youtube.com/watch?v=Yea6Hwaskhs 已存在，跳过视频信息存储
+2025-09-28 13:00:07,919 - INFO - 视频已存储到数据库: 美股：一只打了折的好股票，是否买入。【2025-09-26】
+2025-09-28 13:00:07,931 - INFO - 视频 https://www.youtube.com/watch?v=3F1EbUccRy4 已存在，跳过视频信息存储
+2025-09-28 13:00:07,932 - INFO - 视频已存储到数据库: 美股下跌，节奏开始乱。【2025-09-25】
+2025-09-28 13:00:07,932 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-09-28 13:00:07,982 - INFO - 视频 美股：一只打了折的好股票，是否买入。【2025-09-26】 已分析过，跳过
+2025-09-28 13:00:08,033 - INFO - 视频 美股下跌，节奏开始乱。【2025-09-25】 已分析过，跳过
+2025-09-28 13:00:08,033 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-09-28 13:00:09,109 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-09-28 13:00:09,110 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-09-28 13:00:09,111 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-09-28 13:00:09,540 - INFO - 找到 50 个视频
+2025-09-28 13:00:09,541 - INFO - 获取视频: 🔥9月26日，点赞了这个美股解读视频的，年底赚10倍！【开光账号的解读视频，点赞得好运】 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #美股大跌 #美股期权  #美股解读
+2025-09-28 13:00:09,541 - INFO - 获取视频: 9月25日，美国出动战机拦截俄罗斯轰炸机！美股走势解读：特斯拉，CRWV，英特尔，阿里巴巴，open，UNH，CLSK，MP，ONDS ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股
+2025-09-28 13:00:09,543 - INFO - 过滤后取 2 个最新视频
+2025-09-28 13:00:09,562 - INFO - 视频 https://www.youtube.com/watch?v=L6uQ0u9CzKk 已存在，跳过视频信息存储
+2025-09-28 13:00:09,562 - INFO - 视频已存储到数据库: 🔥9月26日，点赞了这个美股解读视频的，年底赚10倍！【开光账号的解读视频，点赞得好运】 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #美股大跌 #美股期权  #美股解读
+2025-09-28 13:00:09,576 - INFO - 视频 https://www.youtube.com/watch?v=xVstSTcrALY 已存在，跳过视频信息存储
+2025-09-28 13:00:09,576 - INFO - 视频已存储到数据库: 9月25日，美国出动战机拦截俄罗斯轰炸机！美股走势解读：特斯拉，CRWV，英特尔，阿里巴巴，open，UNH，CLSK，MP，ONDS ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股
+2025-09-28 13:00:09,577 - INFO - 频道 @David_analyze_stock 找到 2 个视频
+2025-09-28 13:00:09,627 - INFO - 视频 🔥9月26日，点赞了这个美股解读视频的，年底赚10倍！【开光账号的解读视频，点赞得好运】 ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股大涨 #美股大跌 #美股期权  #美股解读 已分析过，跳过
+2025-09-28 13:00:09,677 - INFO - 视频 9月25日，美国出动战机拦截俄罗斯轰炸机！美股走势解读：特斯拉，CRWV，英特尔，阿里巴巴，open，UNH，CLSK，MP，ONDS ❤️➡️ #美股推荐2025 #英伟达股票 #特斯拉股票 #美股 已分析过，跳过
+2025-09-28 13:00:09,677 - INFO - 频道 @David_analyze_stock 成功分析 2/2 个视频
+2025-09-28 13:00:10,826 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-09-28 13:00:10,828 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-09-28 13:00:10,828 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-09-28 13:00:11,235 - INFO - 找到 50 个视频
+2025-09-28 13:00:11,236 - INFO - 获取视频: 美股 大盘三连跌，盘中过山车！NVDA多观察一天！COST同店增长连续不及预期！META、GOOG、TSLA！
+2025-09-28 13:00:11,237 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:00:11,255 - INFO - 视频 https://www.youtube.com/watch?v=rCMDiXf6cmc 已存在，跳过视频信息存储
+2025-09-28 13:00:11,256 - INFO - 视频已存储到数据库: 美股 大盘三连跌，盘中过山车！NVDA多观察一天！COST同店增长连续不及预期！META、GOOG、TSLA！
+2025-09-28 13:00:11,256 - INFO - 频道 @RhinoFinance 找到 1 个视频
+2025-09-28 13:00:11,306 - INFO - 视频 美股 大盘三连跌，盘中过山车！NVDA多观察一天！COST同店增长连续不及预期！META、GOOG、TSLA！ 已分析过，跳过
+2025-09-28 13:00:11,307 - INFO - 频道 @RhinoFinance 成功分析 1/1 个视频
+2025-09-28 13:00:12,453 - INFO - 处理频道: @美股研究社 (5/19)
+2025-09-28 13:00:12,455 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-09-28 13:00:12,455 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-09-28 13:00:13,145 - INFO - 找到 50 个视频
+2025-09-28 13:00:13,146 - INFO - 获取视频: 美联储降息预期大降，市场迎来三连跌，但为何只是牛市里的一次回调？
+2025-09-28 13:00:13,147 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:00:13,166 - INFO - 视频 https://www.youtube.com/watch?v=Vsz-3VY5FG4 已存在，跳过视频信息存储
+2025-09-28 13:00:13,167 - INFO - 视频已存储到数据库: 美联储降息预期大降，市场迎来三连跌，但为何只是牛市里的一次回调？
+2025-09-28 13:00:13,167 - INFO - 频道 @美股研究社 找到 1 个视频
+2025-09-28 13:00:13,222 - INFO - 视频 美联储降息预期大降，市场迎来三连跌，但为何只是牛市里的一次回调？ 已分析过，跳过
+2025-09-28 13:00:13,222 - INFO - 频道 @美股研究社 成功分析 1/1 个视频
+2025-09-28 13:00:14,252 - INFO - 处理频道: @TradesMax (6/19)
+2025-09-28 13:00:14,255 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-09-28 13:00:14,255 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-09-28 13:00:14,729 - INFO - 找到 50 个视频
+2025-09-28 13:00:14,729 - INFO - 获取视频: 美股 英伟达变身AI“央行”！1000亿背后谁将是下一波大赢家？NVDA ORCL
+2025-09-28 13:00:14,731 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:00:14,748 - INFO - 视频 https://www.youtube.com/watch?v=wvCWF6zz_Bc 已存在，跳过视频信息存储
+2025-09-28 13:00:14,749 - INFO - 视频已存储到数据库: 美股 英伟达变身AI“央行”！1000亿背后谁将是下一波大赢家？NVDA ORCL
+2025-09-28 13:00:14,749 - INFO - 频道 @TradesMax 找到 1 个视频
+2025-09-28 13:00:14,800 - INFO - 视频 美股 英伟达变身AI“央行”！1000亿背后谁将是下一波大赢家？NVDA ORCL 已分析过，跳过
+2025-09-28 13:00:14,801 - INFO - 频道 @TradesMax 成功分析 1/1 个视频
+2025-09-28 13:00:15,826 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-09-28 13:00:15,829 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-09-28 13:00:15,829 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-09-28 13:00:16,249 - INFO - 找到 50 个视频
+2025-09-28 13:00:16,250 - INFO - 获取视频: 美股回调，大胆买入！我来告诉你为什么
+2025-09-28 13:00:16,251 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:00:16,268 - INFO - 视频 https://www.youtube.com/watch?v=4z_5UdFArHg 已存在，跳过视频信息存储
+2025-09-28 13:00:16,269 - INFO - 视频已存储到数据库: 美股回调，大胆买入！我来告诉你为什么
+2025-09-28 13:00:16,269 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-09-28 13:00:16,319 - INFO - 视频 美股回调，大胆买入！我来告诉你为什么 已分析过，跳过
+2025-09-28 13:00:16,319 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-09-28 13:00:17,434 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-09-28 13:00:17,436 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-09-28 13:00:17,436 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-09-28 13:00:17,824 - INFO - 找到 50 个视频
+2025-09-28 13:00:17,825 - INFO - 获取视频: 普通人最难掌握的投资之道：查理芒格的投资哲学
+2025-09-28 13:00:17,826 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:00:17,847 - INFO - 视频已存储到数据库: 普通人最难掌握的投资之道：查理芒格的投资哲学
+2025-09-28 13:00:17,848 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-09-28 13:00:17,904 - INFO - 开始分析视频: 普通人最难掌握的投资之道：查理芒格的投资哲学
+2025-09-28 13:00:17,904 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:02:35,304 - INFO - 视频分析完成
+2025-09-28 13:02:35,306 - INFO - 成功解析JSON，提取 15 条记录
+2025-09-28 13:02:36,639 - INFO - 成功插入 15 条分析结果
+2025-09-28 13:02:36,640 - INFO - 视频 普通人最难掌握的投资之道：查理芒格的投资哲学 分析完成，共 15 条结果
+2025-09-28 13:03:06,758 - INFO - 频道 @MeiTouJun 成功分析 1/1 个视频
+2025-09-28 13:03:07,873 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-09-28 13:03:07,875 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-09-28 13:03:07,876 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-09-28 13:03:08,285 - INFO - 找到 50 个视频
+2025-09-28 13:03:08,285 - INFO - 获取视频: 最矛盾的通胀数据！数据出现反转了？市场介意吗？英伟达十万亿板上钉钉？黄仁勋又透露OpenAI的什么秘密？一种颠覆认知的投资策略？美银大佬献出一计？普通投资者该学习吗？
+2025-09-28 13:03:08,286 - INFO - 获取视频: GDP飙涨，经济腾飞成最大威胁？星巴克还能逆袭吗？政府停摆？这次不一样？凭什么估值50倍？Costco在测试市场的耐心！元老联手力保库克？几乎免费的xAI？去微软化的CoreWeave？
+2025-09-28 13:03:08,287 - INFO - 过滤后取 2 个最新视频
+2025-09-28 13:03:08,343 - INFO - 视频 https://www.youtube.com/watch?v=DqxfS66n1jg 已存在，跳过视频信息存储
+2025-09-28 13:03:08,344 - INFO - 视频已存储到数据库: 最矛盾的通胀数据！数据出现反转了？市场介意吗？英伟达十万亿板上钉钉？黄仁勋又透露OpenAI的什么秘密？一种颠覆认知的投资策略？美银大佬献出一计？普通投资者该学习吗？
+2025-09-28 13:03:08,359 - INFO - 视频 https://www.youtube.com/watch?v=XDKaftPzra0 已存在，跳过视频信息存储
+2025-09-28 13:03:08,360 - INFO - 视频已存储到数据库: GDP飙涨，经济腾飞成最大威胁？星巴克还能逆袭吗？政府停摆？这次不一样？凭什么估值50倍？Costco在测试市场的耐心！元老联手力保库克？几乎免费的xAI？去微软化的CoreWeave？
+2025-09-28 13:03:08,360 - INFO - 频道 @MeiTouNews 找到 2 个视频
+2025-09-28 13:03:08,606 - INFO - 视频 最矛盾的通胀数据！数据出现反转了？市场介意吗？英伟达十万亿板上钉钉？黄仁勋又透露OpenAI的什么秘密？一种颠覆认知的投资策略？美银大佬献出一计？普通投资者该学习吗？ 已分析过，跳过
+2025-09-28 13:03:08,663 - INFO - 视频 GDP飙涨，经济腾飞成最大威胁？星巴克还能逆袭吗？政府停摆？这次不一样？凭什么估值50倍？Costco在测试市场的耐心！元老联手力保库克？几乎免费的xAI？去微软化的CoreWeave？ 已分析过，跳过
+2025-09-28 13:03:08,664 - INFO - 频道 @MeiTouNews 成功分析 2/2 个视频
+2025-09-28 13:03:09,739 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-09-28 13:03:09,742 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-09-28 13:03:09,742 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-09-28 13:03:10,126 - INFO - 找到 50 个视频
+2025-09-28 13:03:10,127 - INFO - 获取视频: The Rent Control Problem in Los Angeles
+2025-09-28 13:03:10,127 - INFO - 获取视频: Why Vegas is Better Than California
+2025-09-28 13:03:10,127 - INFO - 获取视频: This Guy Bought a Laundromat For $400,000
+2025-09-28 13:03:10,128 - INFO - 过滤后取 3 个最新视频
+2025-09-28 13:03:10,260 - INFO - 视频已存储到数据库: The Rent Control Problem in Los Angeles
+2025-09-28 13:03:10,275 - INFO - 视频 https://www.youtube.com/watch?v=dEein_hWWK4 已存在，跳过视频信息存储
+2025-09-28 13:03:10,275 - INFO - 视频已存储到数据库: Why Vegas is Better Than California
+2025-09-28 13:03:10,288 - INFO - 视频 https://www.youtube.com/watch?v=qg-tUsyH7ik 已存在，跳过视频信息存储
+2025-09-28 13:03:10,289 - INFO - 视频已存储到数据库: This Guy Bought a Laundromat For $400,000
+2025-09-28 13:03:10,289 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-09-28 13:03:10,344 - INFO - 开始分析视频: The Rent Control Problem in Los Angeles
+2025-09-28 13:03:10,353 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:03:11,019 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 48.899965544s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}
+2025-09-28 13:03:11,021 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 48.899965544s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '48s'}]}}, 60.0秒后重试
+2025-09-28 13:04:11,166 - INFO - 开始分析视频: The Rent Control Problem in Los Angeles
+2025-09-28 13:04:11,167 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:04:23,146 - INFO - 视频分析完成
+2025-09-28 13:04:23,147 - INFO - 成功解析JSON，提取 1 条记录
+2025-09-28 13:04:23,490 - INFO - 成功插入 1 条分析结果
+2025-09-28 13:04:23,491 - INFO - 视频 The Rent Control Problem in Los Angeles 分析完成，共 1 条结果
+2025-09-28 13:04:53,654 - INFO - 视频 Why Vegas is Better Than California 已分析过，跳过
+2025-09-28 13:04:53,705 - INFO - 视频 This Guy Bought a Laundromat For $400,000 已分析过，跳过
+2025-09-28 13:04:53,705 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-09-28 13:04:54,847 - INFO - 处理频道: @bellafinance (11/19)
+2025-09-28 13:04:54,849 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-09-28 13:04:54,849 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-09-28 13:04:55,206 - INFO - 找到 50 个视频
+2025-09-28 13:04:55,207 - INFO - 获取视频: 平地惊雷一声起...！黑云压城城欲摧，山雨欲来风满楼...
+2025-09-28 13:04:55,207 - INFO - 获取视频: 终于！ 来利好了！注意！风浪越大鱼越贵！
+2025-09-28 13:04:55,207 - INFO - 获取视频: 茶壶里的风暴！突发！ 2大“幺蛾子”同现！
+2025-09-28 13:04:55,209 - INFO - 过滤后取 3 个最新视频
+2025-09-28 13:04:55,378 - INFO - 视频已存储到数据库: 平地惊雷一声起...！黑云压城城欲摧，山雨欲来风满楼...
+2025-09-28 13:04:55,392 - INFO - 视频 https://www.youtube.com/watch?v=APpyq7dIItI 已存在，跳过视频信息存储
+2025-09-28 13:04:55,393 - INFO - 视频已存储到数据库: 终于！ 来利好了！注意！风浪越大鱼越贵！
+2025-09-28 13:04:55,406 - INFO - 视频 https://www.youtube.com/watch?v=npc7YQ6PNyU 已存在，跳过视频信息存储
+2025-09-28 13:04:55,407 - INFO - 视频已存储到数据库: 茶壶里的风暴！突发！ 2大“幺蛾子”同现！
+2025-09-28 13:04:55,407 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-09-28 13:04:55,457 - INFO - 开始分析视频: 平地惊雷一声起...！黑云压城城欲摧，山雨欲来风满楼...
+2025-09-28 13:04:55,457 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:06:34,682 - INFO - 视频分析完成
+2025-09-28 13:06:34,683 - INFO - 成功解析JSON，提取 24 条记录
+2025-09-28 13:06:36,032 - INFO - 成功插入 24 条分析结果
+2025-09-28 13:06:36,033 - INFO - 视频 平地惊雷一声起...！黑云压城城欲摧，山雨欲来风满楼... 分析完成，共 24 条结果
+2025-09-28 13:07:06,275 - INFO - 视频 终于！ 来利好了！注意！风浪越大鱼越贵！ 已分析过，跳过
+2025-09-28 13:07:06,327 - INFO - 视频 茶壶里的风暴！突发！ 2大“幺蛾子”同现！ 已分析过，跳过
+2025-09-28 13:07:06,327 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-09-28 13:07:07,474 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-09-28 13:07:07,477 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-09-28 13:07:07,477 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-09-28 13:07:08,001 - INFO - 找到 50 个视频
+2025-09-28 13:07:08,001 - INFO - 获取视频: 大尾投資人警示：「網路泡沫」將在美股重演？！到底要不要賣股票？| Costco, PayPal 即時更新
+2025-09-28 13:07:08,002 - INFO - 获取视频: 投資人為何搶著買進「這家」公司：下一個百倍股是它？！
+2025-09-28 13:07:08,003 - INFO - 过滤后取 2 个最新视频
+2025-09-28 13:07:08,046 - INFO - 视频 https://www.youtube.com/watch?v=7pVFNfk19Z0 已存在，跳过视频信息存储
+2025-09-28 13:07:08,047 - INFO - 视频已存储到数据库: 大尾投資人警示：「網路泡沫」將在美股重演？！到底要不要賣股票？| Costco, PayPal 即時更新
+2025-09-28 13:07:08,062 - INFO - 视频 https://www.youtube.com/watch?v=dKmpasAR2xo 已存在，跳过视频信息存储
+2025-09-28 13:07:08,063 - INFO - 视频已存储到数据库: 投資人為何搶著買進「這家」公司：下一個百倍股是它？！
+2025-09-28 13:07:08,063 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-09-28 13:07:08,113 - INFO - 视频 大尾投資人警示：「網路泡沫」將在美股重演？！到底要不要賣股票？| Costco, PayPal 即時更新 已分析过，跳过
+2025-09-28 13:07:08,165 - INFO - 视频 投資人為何搶著買進「這家」公司：下一個百倍股是它？！ 已分析过，跳过
+2025-09-28 13:07:08,165 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-09-28 13:07:09,264 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-09-28 13:07:09,265 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-09-28 13:07:09,266 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-09-28 13:07:10,638 - INFO - 找到 50 个视频
+2025-09-28 13:07:10,639 - INFO - 获取视频: Should Investors Buy Disney Stock? | #disney #disstock #disneystock #stocks #trading #investing
+2025-09-28 13:07:10,639 - INFO - 获取视频: Micron Stock Analysis: Semiconductor Stocks to Buy | #micronstock #mustock #semiconductorstocks
+2025-09-28 13:07:10,639 - INFO - 获取视频: All Stock Market Investors Need to See Micron's Results! | MU Stock Analysis | Micron Stock
+2025-09-28 13:07:10,640 - INFO - 获取视频: Disney Stock Analysis: Buy or Sell? | DIS Stock Analysis
+2025-09-28 13:07:10,640 - INFO - 获取视频: Alphabet Stock is Soaring on the Back of Several Positive Developments | GOOG Stock Analysis
+2025-09-28 13:07:10,640 - INFO - 获取视频: Why is SoundHoundAI Stock Soaring, and is it Too Late to Buy? | SOUN Stock Analysis
+2025-09-28 13:07:10,641 - INFO - 获取视频: Why is Pinterest Stock Falling, and is it a Buying Opportunity? | PINS Stock Analysis
+2025-09-28 13:07:10,641 - INFO - 获取视频: Why is Novo Nordisk Stock Down in 2025, and is it a Buying Opportunity? | NVO Stock Analysis
+2025-09-28 13:07:10,641 - INFO - 获取视频: My Lululemon Stock Prediction for 2026! | #lulu #lululemonstock #growthstocks #stocks #trading #btc
+2025-09-28 13:07:10,642 - INFO - 获取视频: My UnitedHealth Stock Price Target for 2026! | #unh #unhstock #undervaluedstocks #healthcarestocks
+2025-09-28 13:07:10,642 - INFO - 获取视频: You Won't Believe This Shocking Nvidia Stock Prediction! | #nvdastock #nvidiastock #nvda #nvdanews
+2025-09-28 13:07:10,642 - INFO - 获取视频: Costco's Earnings Results Have Implications for All Stock Market Investors! | COST Stock Analysis
+2025-09-28 13:07:10,642 - INFO - 获取视频: Should Stock Market Investors Buy Starbucks Stock as it Lays Off Workers and Closes Stores?
+2025-09-28 13:07:10,643 - INFO - 获取视频: Unfortunate News for Tesla Stock Investors! | TESLA Stock Analysis | TSLA Stock Analysis
+2025-09-28 13:07:10,643 - INFO - 获取视频: SoFi Stock Investors! Is it Time to Sell? | #sofistock #sofistockanalysis #sofistockprediction #sofi
+2025-09-28 13:07:10,643 - INFO - 获取视频: Micron's Management Team Reveals Critical Insights into Semiconductor Industry Trends | MU Stock
+2025-09-28 13:07:10,644 - INFO - 获取视频: Up 85% in 2025, Is it Time to Sell SoFi Stock? | SOFI Stock Analysis
+2025-09-28 13:07:10,644 - INFO - 获取视频: My Lululemon Stock Price Prediction for 2026! | LULU Stock Prediction
+2025-09-28 13:07:10,644 - INFO - 获取视频: Where Will Nvidia Stock Be in 1 Year? | NVDA Stock Prediction | Nvidia Stock Prediction
+2025-09-28 13:07:10,644 - INFO - 获取视频: My UnitedHealth Stock Price Prediction for 2026! | UNH Stock Prediction
+2025-09-28 13:07:10,645 - INFO - 获取视频: Should Stock Market Investors Buy Nike Stock Before Earnings? | #nke #nike #nikestock #nikeshoes
+2025-09-28 13:07:10,645 - INFO - 获取视频: 1 Undervalued Fintech Stock to Buy Now! | #stocks #trading #undervaluedstocks #fintech #investing
+2025-09-28 13:07:10,645 - INFO - 获取视频: BigBear.ai Stock Investors! Buy or Sell? | #bbai #bbaistock #bigbearai #aistocks #stocks #trading
+2025-09-28 13:07:10,645 - INFO - 获取视频: Should Investors Buy Nike Stock Before the Huge Announcement on September 30? | NKE Stock Analysis
+2025-09-28 13:07:10,646 - INFO - 获取视频: What's Going on With Wolfspeed Stock? | #wolf #wolfspeed #stocks #trading #invest #stockmarket #ai
+2025-09-28 13:07:10,646 - INFO - 获取视频: Block Stock Analysis: Buy or Sell?
+2025-09-28 13:07:10,646 - INFO - 获取视频: Shocking Salesforce Stock Price Target for 2026! | #crmstock #crmstockprediction #salesforce #stocks
+2025-09-28 13:07:10,646 - INFO - 获取视频: Should You Buy AMD Stock Right Now? | #amdstock #amd #nvda #intcstock #nvdastock #stocks #trading
+2025-09-28 13:07:10,646 - INFO - 获取视频: You Won't Believe My Salesforce Stock Prediction for 2026! | CRM Stock Prediction
+2025-09-28 13:07:10,647 - INFO - 获取视频: Wolfspeed Stock Analysis: Buy or Sell? | WOLF Stock Analysis
+2025-09-28 13:07:10,647 - INFO - 获取视频: Is BigBear.ai Stock Undervalued or Overvalued? | BBAI Stock Analysis
+2025-09-28 13:07:10,647 - INFO - 获取视频: Should You Buy AMD Stock After the Intel and Nvidia Deal? | AMD Stock Analysis
+2025-09-28 13:07:10,647 - INFO - 获取视频: This Dividend Stock is too Expensive Right Now! | #stocks #dpz #dividendstocks #dividendinvesting
+2025-09-28 13:07:10,648 - INFO - 获取视频: Carnival Cruise Stock Investors Have Rare Opportunity! | #cclstock #carnivalcruise #stocks #trading
+2025-09-28 13:07:10,648 - INFO - 过滤后取 34 个最新视频
+2025-09-28 13:07:10,791 - INFO - 视频已存储到数据库: Should Investors Buy Disney Stock? | #disney #disstock #disneystock #stocks #trading #investing
+2025-09-28 13:07:10,808 - INFO - 视频已存储到数据库: Micron Stock Analysis: Semiconductor Stocks to Buy | #micronstock #mustock #semiconductorstocks
+2025-09-28 13:07:10,823 - INFO - 视频已存储到数据库: All Stock Market Investors Need to See Micron's Results! | MU Stock Analysis | Micron Stock
+2025-09-28 13:07:10,840 - INFO - 视频已存储到数据库: Disney Stock Analysis: Buy or Sell? | DIS Stock Analysis
+2025-09-28 13:07:10,855 - INFO - 视频已存储到数据库: Alphabet Stock is Soaring on the Back of Several Positive Developments | GOOG Stock Analysis
+2025-09-28 13:07:10,872 - INFO - 视频已存储到数据库: Why is SoundHoundAI Stock Soaring, and is it Too Late to Buy? | SOUN Stock Analysis
+2025-09-28 13:07:10,888 - INFO - 视频已存储到数据库: Why is Pinterest Stock Falling, and is it a Buying Opportunity? | PINS Stock Analysis
+2025-09-28 13:07:10,904 - INFO - 视频已存储到数据库: Why is Novo Nordisk Stock Down in 2025, and is it a Buying Opportunity? | NVO Stock Analysis
+2025-09-28 13:07:10,917 - INFO - 视频 https://www.youtube.com/watch?v=Vx_a5jsVFLI 已存在，跳过视频信息存储
+2025-09-28 13:07:10,921 - INFO - 视频已存储到数据库: My Lululemon Stock Prediction for 2026! | #lulu #lululemonstock #growthstocks #stocks #trading #btc
+2025-09-28 13:07:10,935 - INFO - 视频 https://www.youtube.com/watch?v=wKkNFrKsaX4 已存在，跳过视频信息存储
+2025-09-28 13:07:10,957 - INFO - 视频已存储到数据库: My UnitedHealth Stock Price Target for 2026! | #unh #unhstock #undervaluedstocks #healthcarestocks
+2025-09-28 13:07:10,977 - INFO - 视频 https://www.youtube.com/watch?v=1R_rbhhmUsI 已存在，跳过视频信息存储
+2025-09-28 13:07:10,978 - INFO - 视频已存储到数据库: You Won't Believe This Shocking Nvidia Stock Prediction! | #nvdastock #nvidiastock #nvda #nvdanews
+2025-09-28 13:07:10,990 - INFO - 视频 https://www.youtube.com/watch?v=PFcbb2mDc-o 已存在，跳过视频信息存储
+2025-09-28 13:07:10,991 - INFO - 视频已存储到数据库: Costco's Earnings Results Have Implications for All Stock Market Investors! | COST Stock Analysis
+2025-09-28 13:07:11,004 - INFO - 视频 https://www.youtube.com/watch?v=utNpmEyKEw4 已存在，跳过视频信息存储
+2025-09-28 13:07:11,004 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Starbucks Stock as it Lays Off Workers and Closes Stores?
+2025-09-28 13:07:11,018 - INFO - 视频 https://www.youtube.com/watch?v=HlBuYXHgBH4 已存在，跳过视频信息存储
+2025-09-28 13:07:11,019 - INFO - 视频已存储到数据库: Unfortunate News for Tesla Stock Investors! | TESLA Stock Analysis | TSLA Stock Analysis
+2025-09-28 13:07:11,032 - INFO - 视频 https://www.youtube.com/watch?v=RADYrMAQqQU 已存在，跳过视频信息存储
+2025-09-28 13:07:11,033 - INFO - 视频已存储到数据库: SoFi Stock Investors! Is it Time to Sell? | #sofistock #sofistockanalysis #sofistockprediction #sofi
+2025-09-28 13:07:11,046 - INFO - 视频 https://www.youtube.com/watch?v=8dU6LxztkgQ 已存在，跳过视频信息存储
+2025-09-28 13:07:11,046 - INFO - 视频已存储到数据库: Micron's Management Team Reveals Critical Insights into Semiconductor Industry Trends | MU Stock
+2025-09-28 13:07:11,059 - INFO - 视频 https://www.youtube.com/watch?v=4tn3oV0Bdfo 已存在，跳过视频信息存储
+2025-09-28 13:07:11,060 - INFO - 视频已存储到数据库: Up 85% in 2025, Is it Time to Sell SoFi Stock? | SOFI Stock Analysis
+2025-09-28 13:07:11,074 - INFO - 视频 https://www.youtube.com/watch?v=y9mhUYGq5CI 已存在，跳过视频信息存储
+2025-09-28 13:07:11,074 - INFO - 视频已存储到数据库: My Lululemon Stock Price Prediction for 2026! | LULU Stock Prediction
+2025-09-28 13:07:11,089 - INFO - 视频 https://www.youtube.com/watch?v=znWZ4zjIgrc 已存在，跳过视频信息存储
+2025-09-28 13:07:11,090 - INFO - 视频已存储到数据库: Where Will Nvidia Stock Be in 1 Year? | NVDA Stock Prediction | Nvidia Stock Prediction
+2025-09-28 13:07:11,102 - INFO - 视频 https://www.youtube.com/watch?v=gxzEOPRk1a4 已存在，跳过视频信息存储
+2025-09-28 13:07:11,103 - INFO - 视频已存储到数据库: My UnitedHealth Stock Price Prediction for 2026! | UNH Stock Prediction
+2025-09-28 13:07:11,115 - INFO - 视频 https://www.youtube.com/watch?v=2sk7zOq7dGA 已存在，跳过视频信息存储
+2025-09-28 13:07:11,116 - INFO - 视频已存储到数据库: Should Stock Market Investors Buy Nike Stock Before Earnings? | #nke #nike #nikestock #nikeshoes
+2025-09-28 13:07:11,128 - INFO - 视频 https://www.youtube.com/watch?v=AED2v-jHS2M 已存在，跳过视频信息存储
+2025-09-28 13:07:11,129 - INFO - 视频已存储到数据库: 1 Undervalued Fintech Stock to Buy Now! | #stocks #trading #undervaluedstocks #fintech #investing
+2025-09-28 13:07:11,141 - INFO - 视频 https://www.youtube.com/watch?v=vM6wBi_WJns 已存在，跳过视频信息存储
+2025-09-28 13:07:11,141 - INFO - 视频已存储到数据库: BigBear.ai Stock Investors! Buy or Sell? | #bbai #bbaistock #bigbearai #aistocks #stocks #trading
+2025-09-28 13:07:11,154 - INFO - 视频 https://www.youtube.com/watch?v=hQU1ffy6GGM 已存在，跳过视频信息存储
+2025-09-28 13:07:11,154 - INFO - 视频已存储到数据库: Should Investors Buy Nike Stock Before the Huge Announcement on September 30? | NKE Stock Analysis
+2025-09-28 13:07:11,167 - INFO - 视频 https://www.youtube.com/watch?v=6NxkcNBlYeU 已存在，跳过视频信息存储
+2025-09-28 13:07:11,168 - INFO - 视频已存储到数据库: What's Going on With Wolfspeed Stock? | #wolf #wolfspeed #stocks #trading #invest #stockmarket #ai
+2025-09-28 13:07:11,182 - INFO - 视频 https://www.youtube.com/watch?v=WAdWK5gYZu4 已存在，跳过视频信息存储
+2025-09-28 13:07:11,183 - INFO - 视频已存储到数据库: Block Stock Analysis: Buy or Sell?
+2025-09-28 13:07:11,195 - INFO - 视频 https://www.youtube.com/watch?v=vXT0TAgYHb0 已存在，跳过视频信息存储
+2025-09-28 13:07:11,196 - INFO - 视频已存储到数据库: Shocking Salesforce Stock Price Target for 2026! | #crmstock #crmstockprediction #salesforce #stocks
+2025-09-28 13:07:11,209 - INFO - 视频 https://www.youtube.com/watch?v=dAPad2pwlNY 已存在，跳过视频信息存储
+2025-09-28 13:07:11,209 - INFO - 视频已存储到数据库: Should You Buy AMD Stock Right Now? | #amdstock #amd #nvda #intcstock #nvdastock #stocks #trading
+2025-09-28 13:07:11,222 - INFO - 视频 https://www.youtube.com/watch?v=v2PH_lItAos 已存在，跳过视频信息存储
+2025-09-28 13:07:11,223 - INFO - 视频已存储到数据库: You Won't Believe My Salesforce Stock Prediction for 2026! | CRM Stock Prediction
+2025-09-28 13:07:11,235 - INFO - 视频 https://www.youtube.com/watch?v=uyv4lJSULEA 已存在，跳过视频信息存储
+2025-09-28 13:07:11,236 - INFO - 视频已存储到数据库: Wolfspeed Stock Analysis: Buy or Sell? | WOLF Stock Analysis
+2025-09-28 13:07:11,248 - INFO - 视频 https://www.youtube.com/watch?v=dH6qurM85Xg 已存在，跳过视频信息存储
+2025-09-28 13:07:11,249 - INFO - 视频已存储到数据库: Is BigBear.ai Stock Undervalued or Overvalued? | BBAI Stock Analysis
+2025-09-28 13:07:11,261 - INFO - 视频 https://www.youtube.com/watch?v=1PebmymikUU 已存在，跳过视频信息存储
+2025-09-28 13:07:11,262 - INFO - 视频已存储到数据库: Should You Buy AMD Stock After the Intel and Nvidia Deal? | AMD Stock Analysis
+2025-09-28 13:07:11,274 - INFO - 视频 https://www.youtube.com/watch?v=8QBKSlrIVWo 已存在，跳过视频信息存储
+2025-09-28 13:07:11,275 - INFO - 视频已存储到数据库: This Dividend Stock is too Expensive Right Now! | #stocks #dpz #dividendstocks #dividendinvesting
+2025-09-28 13:07:11,288 - INFO - 视频 https://www.youtube.com/watch?v=XlIuLy7Nzqg 已存在，跳过视频信息存储
+2025-09-28 13:07:11,289 - INFO - 视频已存储到数据库: Carnival Cruise Stock Investors Have Rare Opportunity! | #cclstock #carnivalcruise #stocks #trading
+2025-09-28 13:07:11,289 - INFO - 频道 @parkevtatevosiancfa9544 找到 34 个视频
+2025-09-28 13:07:11,339 - INFO - 开始分析视频: Should Investors Buy Disney Stock? | #disney #disstock #disneystock #stocks #trading #investing
+2025-09-28 13:07:11,339 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:07:12,054 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 47.951209119s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}
+2025-09-28 13:07:12,055 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 47.951209119s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'model': 'gemini-2.5-flash', 'location': 'global'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}, 60.0秒后重试
+2025-09-28 13:08:12,144 - INFO - 开始分析视频: Should Investors Buy Disney Stock? | #disney #disstock #disneystock #stocks #trading #investing
+2025-09-28 13:08:12,146 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:08:45,036 - INFO - 视频分析完成
+2025-09-28 13:08:45,037 - INFO - 成功解析JSON，提取 6 条记录
+2025-09-28 13:08:45,564 - INFO - 成功插入 6 条分析结果
+2025-09-28 13:08:45,565 - INFO - 视频 Should Investors Buy Disney Stock? | #disney #disstock #disneystock #stocks #trading #investing 分析完成，共 6 条结果
+2025-09-28 13:09:15,747 - INFO - 开始分析视频: Micron Stock Analysis: Semiconductor Stocks to Buy | #micronstock #mustock #semiconductorstocks
+2025-09-28 13:09:15,748 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:10:19,448 - INFO - 视频分析完成
+2025-09-28 13:10:19,449 - INFO - 成功解析JSON，提取 5 条记录
+2025-09-28 13:10:19,837 - INFO - 成功插入 5 条分析结果
+2025-09-28 13:10:19,838 - INFO - 视频 Micron Stock Analysis: Semiconductor Stocks to Buy | #micronstock #mustock #semiconductorstocks 分析完成，共 5 条结果
+2025-09-28 13:10:49,907 - INFO - 开始分析视频: All Stock Market Investors Need to See Micron's Results! | MU Stock Analysis | Micron Stock
+2025-09-28 13:10:49,907 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:11:32,153 - INFO - 视频分析完成
+2025-09-28 13:11:32,154 - INFO - 成功解析JSON，提取 18 条记录
+2025-09-28 13:11:33,164 - INFO - 成功插入 18 条分析结果
+2025-09-28 13:11:33,164 - INFO - 视频 All Stock Market Investors Need to See Micron's Results! | MU Stock Analysis | Micron Stock 分析完成，共 18 条结果
+2025-09-28 13:12:03,427 - INFO - 开始分析视频: Disney Stock Analysis: Buy or Sell? | DIS Stock Analysis
+2025-09-28 13:12:03,428 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:13:11,277 - INFO - 视频分析完成
+2025-09-28 13:13:11,278 - INFO - 成功解析JSON，提取 6 条记录
+2025-09-28 13:13:11,714 - INFO - 成功插入 6 条分析结果
+2025-09-28 13:13:11,715 - INFO - 视频 Disney Stock Analysis: Buy or Sell? | DIS Stock Analysis 分析完成，共 6 条结果
+2025-09-28 13:13:41,981 - INFO - 开始分析视频: Alphabet Stock is Soaring on the Back of Several Positive Developments | GOOG Stock Analysis
+2025-09-28 13:13:41,982 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:14:20,806 - INFO - 视频分析完成
+2025-09-28 13:14:20,807 - INFO - 成功解析JSON，提取 13 条记录
+2025-09-28 13:14:21,569 - INFO - 成功插入 13 条分析结果
+2025-09-28 13:14:21,570 - INFO - 视频 Alphabet Stock is Soaring on the Back of Several Positive Developments | GOOG Stock Analysis 分析完成，共 13 条结果
+2025-09-28 13:14:51,837 - INFO - 开始分析视频: Why is SoundHoundAI Stock Soaring, and is it Too Late to Buy? | SOUN Stock Analysis
+2025-09-28 13:14:51,838 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:15:47,645 - INFO - 视频分析完成
+2025-09-28 13:15:47,647 - INFO - 成功解析JSON，提取 5 条记录
+2025-09-28 13:15:48,375 - INFO - 成功插入 5 条分析结果
+2025-09-28 13:15:48,376 - INFO - 视频 Why is SoundHoundAI Stock Soaring, and is it Too Late to Buy? | SOUN Stock Analysis 分析完成，共 5 条结果
+2025-09-28 13:16:18,707 - INFO - 开始分析视频: Why is Pinterest Stock Falling, and is it a Buying Opportunity? | PINS Stock Analysis
+2025-09-28 13:16:18,709 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:16:57,122 - INFO - 视频分析完成
+2025-09-28 13:16:57,123 - INFO - 成功解析JSON，提取 6 条记录
+2025-09-28 13:16:57,545 - INFO - 成功插入 6 条分析结果
+2025-09-28 13:16:57,546 - INFO - 视频 Why is Pinterest Stock Falling, and is it a Buying Opportunity? | PINS Stock Analysis 分析完成，共 6 条结果
+2025-09-28 13:17:27,885 - INFO - 开始分析视频: Why is Novo Nordisk Stock Down in 2025, and is it a Buying Opportunity? | NVO Stock Analysis
+2025-09-28 13:17:27,886 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:18:28,619 - INFO - 视频分析完成
+2025-09-28 13:18:28,621 - INFO - 成功解析JSON，提取 8 条记录
+2025-09-28 13:18:29,155 - INFO - 成功插入 8 条分析结果
+2025-09-28 13:18:29,156 - INFO - 视频 Why is Novo Nordisk Stock Down in 2025, and is it a Buying Opportunity? | NVO Stock Analysis 分析完成，共 8 条结果
+2025-09-28 13:18:59,479 - INFO - 视频 My Lululemon Stock Prediction for 2026! | #lulu #lululemonstock #growthstocks #stocks #trading #btc 已分析过，跳过
+2025-09-28 13:18:59,533 - INFO - 视频 My UnitedHealth Stock Price Target for 2026! | #unh #unhstock #undervaluedstocks #healthcarestocks 已分析过，跳过
+2025-09-28 13:18:59,583 - INFO - 视频 You Won't Believe This Shocking Nvidia Stock Prediction! | #nvdastock #nvidiastock #nvda #nvdanews 已分析过，跳过
+2025-09-28 13:18:59,634 - INFO - 视频 Costco's Earnings Results Have Implications for All Stock Market Investors! | COST Stock Analysis 已分析过，跳过
+2025-09-28 13:18:59,684 - INFO - 视频 Should Stock Market Investors Buy Starbucks Stock as it Lays Off Workers and Closes Stores? 已分析过，跳过
+2025-09-28 13:18:59,734 - INFO - 视频 Unfortunate News for Tesla Stock Investors! | TESLA Stock Analysis | TSLA Stock Analysis 已分析过，跳过
+2025-09-28 13:18:59,784 - INFO - 视频 SoFi Stock Investors! Is it Time to Sell? | #sofistock #sofistockanalysis #sofistockprediction #sofi 已分析过，跳过
+2025-09-28 13:18:59,834 - INFO - 视频 Micron's Management Team Reveals Critical Insights into Semiconductor Industry Trends | MU Stock 已分析过，跳过
+2025-09-28 13:18:59,884 - INFO - 视频 Up 85% in 2025, Is it Time to Sell SoFi Stock? | SOFI Stock Analysis 已分析过，跳过
+2025-09-28 13:18:59,934 - INFO - 视频 My Lululemon Stock Price Prediction for 2026! | LULU Stock Prediction 已分析过，跳过
+2025-09-28 13:18:59,983 - INFO - 视频 Where Will Nvidia Stock Be in 1 Year? | NVDA Stock Prediction | Nvidia Stock Prediction 已分析过，跳过
+2025-09-28 13:19:00,038 - INFO - 视频 My UnitedHealth Stock Price Prediction for 2026! | UNH Stock Prediction 已分析过，跳过
+2025-09-28 13:19:00,089 - INFO - 视频 Should Stock Market Investors Buy Nike Stock Before Earnings? | #nke #nike #nikestock #nikeshoes 已分析过，跳过
+2025-09-28 13:19:00,138 - INFO - 视频 1 Undervalued Fintech Stock to Buy Now! | #stocks #trading #undervaluedstocks #fintech #investing 已分析过，跳过
+2025-09-28 13:19:00,182 - INFO - 视频 BigBear.ai Stock Investors! Buy or Sell? | #bbai #bbaistock #bigbearai #aistocks #stocks #trading 已分析过，跳过
+2025-09-28 13:19:00,228 - INFO - 视频 Should Investors Buy Nike Stock Before the Huge Announcement on September 30? | NKE Stock Analysis 已分析过，跳过
+2025-09-28 13:19:00,276 - INFO - 视频 What's Going on With Wolfspeed Stock? | #wolf #wolfspeed #stocks #trading #invest #stockmarket #ai 已分析过，跳过
+2025-09-28 13:19:00,328 - INFO - 视频 Block Stock Analysis: Buy or Sell? 已分析过，跳过
+2025-09-28 13:19:00,379 - INFO - 视频 Shocking Salesforce Stock Price Target for 2026! | #crmstock #crmstockprediction #salesforce #stocks 已分析过，跳过
+2025-09-28 13:19:00,430 - INFO - 视频 Should You Buy AMD Stock Right Now? | #amdstock #amd #nvda #intcstock #nvdastock #stocks #trading 已分析过，跳过
+2025-09-28 13:19:00,481 - INFO - 视频 You Won't Believe My Salesforce Stock Prediction for 2026! | CRM Stock Prediction 已分析过，跳过
+2025-09-28 13:19:00,531 - INFO - 视频 Wolfspeed Stock Analysis: Buy or Sell? | WOLF Stock Analysis 已分析过，跳过
+2025-09-28 13:19:00,582 - INFO - 视频 Is BigBear.ai Stock Undervalued or Overvalued? | BBAI Stock Analysis 已分析过，跳过
+2025-09-28 13:19:00,632 - INFO - 视频 Should You Buy AMD Stock After the Intel and Nvidia Deal? | AMD Stock Analysis 已分析过，跳过
+2025-09-28 13:19:00,682 - INFO - 视频 This Dividend Stock is too Expensive Right Now! | #stocks #dpz #dividendstocks #dividendinvesting 已分析过，跳过
+2025-09-28 13:19:00,734 - INFO - 视频 Carnival Cruise Stock Investors Have Rare Opportunity! | #cclstock #carnivalcruise #stocks #trading 已分析过，跳过
+2025-09-28 13:19:00,734 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 34/34 个视频
+2025-09-28 13:19:01,840 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-09-28 13:19:01,843 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-09-28 13:19:01,843 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-09-28 13:19:04,282 - INFO - 找到 50 个视频
+2025-09-28 13:19:04,283 - INFO - 获取视频: New Market Leaders Are Emerging – Don’t Miss This Rotation!
+2025-09-28 13:19:04,284 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:19:04,362 - INFO - 视频 https://www.youtube.com/watch?v=lXjIOhNHf4k 已存在，跳过视频信息存储
+2025-09-28 13:19:04,362 - INFO - 视频已存储到数据库: New Market Leaders Are Emerging – Don’t Miss This Rotation!
+2025-09-28 13:19:04,363 - INFO - 频道 @StockChartsTV 找到 1 个视频
+2025-09-28 13:19:04,413 - INFO - 视频 New Market Leaders Are Emerging – Don’t Miss This Rotation! 已分析过，跳过
+2025-09-28 13:19:04,414 - INFO - 频道 @StockChartsTV 成功分析 1/1 个视频
+2025-09-28 13:19:05,433 - INFO - 处理频道: @claytrader (15/19)
+2025-09-28 13:19:05,435 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-09-28 13:19:05,435 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-09-28 13:19:06,500 - INFO - 找到 50 个视频
+2025-09-28 13:19:06,502 - INFO - 过滤后取 0 个最新视频
+2025-09-28 13:19:06,502 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-09-28 13:19:07,646 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-09-28 13:19:07,649 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-09-28 13:19:07,649 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-09-28 13:19:08,031 - INFO - 找到 50 个视频
+2025-09-28 13:19:08,032 - INFO - 获取视频: Just A Pullback Or Something More? DoorDash, BWX Tech, Howmet Aero In Focus. | Stock Market Today
+2025-09-28 13:19:08,032 - INFO - 获取视频: What Is The Blockchain?
+2025-09-28 13:19:08,032 - INFO - 获取视频: Indexes Fall But Hold Support. MP Materials, Futu Holdings, Palantir In Focus. | Stock Market Today
+2025-09-28 13:19:08,033 - INFO - 过滤后取 3 个最新视频
+2025-09-28 13:19:08,051 - INFO - 视频 https://www.youtube.com/watch?v=z9J4DUlNalI 已存在，跳过视频信息存储
+2025-09-28 13:19:08,052 - INFO - 视频已存储到数据库: Just A Pullback Or Something More? DoorDash, BWX Tech, Howmet Aero In Focus. | Stock Market Today
+2025-09-28 13:19:08,066 - INFO - 视频 https://www.youtube.com/watch?v=CVbtBnzMRFk 已存在，跳过视频信息存储
+2025-09-28 13:19:08,067 - INFO - 视频已存储到数据库: What Is The Blockchain?
+2025-09-28 13:19:08,080 - INFO - 视频 https://www.youtube.com/watch?v=X0rwgZPYXOk 已存在，跳过视频信息存储
+2025-09-28 13:19:08,081 - INFO - 视频已存储到数据库: Indexes Fall But Hold Support. MP Materials, Futu Holdings, Palantir In Focus. | Stock Market Today
+2025-09-28 13:19:08,081 - INFO - 频道 @investorsbusinessdaily 找到 3 个视频
+2025-09-28 13:19:08,130 - INFO - 开始分析视频: Just A Pullback Or Something More? DoorDash, BWX Tech, Howmet Aero In Focus. | Stock Market Today
+2025-09-28 13:19:08,131 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:19:47,489 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1318301) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-09-28 13:19:47,489 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1318301) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-09-28 13:19:47,490 - ERROR - 处理视频 Just A Pullback Or Something More? DoorDash, BWX Tech, Howmet Aero In Focus. | Stock Market Today 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count (1318301) exceeds the maximum number of tokens allowed (1048576).', 'status': 'INVALID_ARGUMENT'}}
+2025-09-28 13:19:47,549 - INFO - 视频 What Is The Blockchain? 已分析过，跳过
+2025-09-28 13:19:47,599 - INFO - 视频 Indexes Fall But Hold Support. MP Materials, Futu Holdings, Palantir In Focus. | Stock Market Today 已分析过，跳过
+2025-09-28 13:19:47,600 - INFO - 频道 @investorsbusinessdaily 成功分析 2/3 个视频
+2025-09-28 13:19:48,687 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-09-28 13:19:48,689 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-09-28 13:19:48,690 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-09-28 13:19:49,395 - INFO - 找到 50 个视频
+2025-09-28 13:19:49,396 - INFO - 获取视频: Another Tech Giant I’m Watching for October 👀
+2025-09-28 13:19:49,396 - INFO - 获取视频: One Big Tech Stock I’m Eyeing for October 👀
+2025-09-28 13:19:49,397 - INFO - 获取视频: 2 Big Tech Stocks on Watch for OCT — One’s Breaking Out NOW 🚀
+2025-09-28 13:19:49,397 - INFO - 获取视频: I Watched Josh Since Day 1… Now I Trade Beside Him 🙌
+2025-09-28 13:19:49,397 - INFO - 获取视频: Nike Stock on the Edge: $62 Free Fall Ahead? 📉
+2025-09-28 13:19:49,397 - INFO - 获取视频: Tesla at a Frothy Zone… 📉📈
+2025-09-28 13:19:49,398 - INFO - 获取视频: Volatility Incoming… 🚨 I’m Locked in on These Hot Stocks
+2025-09-28 13:19:49,398 - INFO - 获取视频: From Shorts to Longs: My Fresh Bitcoin Update!🔥
+2025-09-28 13:19:49,398 - INFO - 获取视频: From Shorts to Longs: My Fresh Bitcoin Update!🔥
+2025-09-28 13:19:49,399 - INFO - 过滤后取 9 个最新视频
+2025-09-28 13:19:49,552 - INFO - 视频已存储到数据库: Another Tech Giant I’m Watching for October 👀
+2025-09-28 13:19:49,569 - INFO - 视频已存储到数据库: One Big Tech Stock I’m Eyeing for October 👀
+2025-09-28 13:19:49,584 - INFO - 视频 https://www.youtube.com/watch?v=gXB5dICsvUA 已存在，跳过视频信息存储
+2025-09-28 13:19:49,585 - INFO - 视频已存储到数据库: 2 Big Tech Stocks on Watch for OCT — One’s Breaking Out NOW 🚀
+2025-09-28 13:19:49,599 - INFO - 视频 https://www.youtube.com/watch?v=MlMoyg25ZE4 已存在，跳过视频信息存储
+2025-09-28 13:19:49,599 - INFO - 视频已存储到数据库: I Watched Josh Since Day 1… Now I Trade Beside Him 🙌
+2025-09-28 13:19:49,612 - INFO - 视频 https://www.youtube.com/watch?v=SSzsoMQIEMc 已存在，跳过视频信息存储
+2025-09-28 13:19:49,613 - INFO - 视频已存储到数据库: Nike Stock on the Edge: $62 Free Fall Ahead? 📉
+2025-09-28 13:19:49,626 - INFO - 视频 https://www.youtube.com/watch?v=HxfBlQw_V_8 已存在，跳过视频信息存储
+2025-09-28 13:19:49,626 - INFO - 视频已存储到数据库: Tesla at a Frothy Zone… 📉📈
+2025-09-28 13:19:49,639 - INFO - 视频 https://www.youtube.com/watch?v=RU6O0QgzfEQ 已存在，跳过视频信息存储
+2025-09-28 13:19:49,640 - INFO - 视频已存储到数据库: Volatility Incoming… 🚨 I’m Locked in on These Hot Stocks
+2025-09-28 13:19:49,651 - INFO - 视频 https://www.youtube.com/watch?v=LeUVzFWr4ho 已存在，跳过视频信息存储
+2025-09-28 13:19:49,652 - INFO - 视频已存储到数据库: From Shorts to Longs: My Fresh Bitcoin Update!🔥
+2025-09-28 13:19:49,665 - INFO - 视频 https://www.youtube.com/watch?v=H3B9LkGf64E 已存在，跳过视频信息存储
+2025-09-28 13:19:49,666 - INFO - 视频已存储到数据库: From Shorts to Longs: My Fresh Bitcoin Update!🔥
+2025-09-28 13:19:49,666 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-09-28 13:19:49,715 - INFO - 开始分析视频: Another Tech Giant I’m Watching for October 👀
+2025-09-28 13:19:49,715 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:20:13,193 - INFO - 视频分析完成
+2025-09-28 13:20:13,194 - INFO - 成功解析JSON，提取 1 条记录
+2025-09-28 13:20:13,412 - INFO - 成功插入 1 条分析结果
+2025-09-28 13:20:13,412 - INFO - 视频 Another Tech Giant I’m Watching for October 👀 分析完成，共 1 条结果
+2025-09-28 13:20:43,615 - INFO - 开始分析视频: One Big Tech Stock I’m Eyeing for October 👀
+2025-09-28 13:20:43,615 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:21:53,364 - INFO - 视频分析完成
+2025-09-28 13:21:53,364 - INFO - 成功解析JSON，提取 5 条记录
+2025-09-28 13:21:53,765 - INFO - 成功插入 5 条分析结果
+2025-09-28 13:21:53,766 - INFO - 视频 One Big Tech Stock I’m Eyeing for October 👀 分析完成，共 5 条结果
+2025-09-28 13:22:23,989 - INFO - 视频 2 Big Tech Stocks on Watch for OCT — One’s Breaking Out NOW 🚀 已分析过，跳过
+2025-09-28 13:22:24,042 - INFO - 开始分析视频: I Watched Josh Since Day 1… Now I Trade Beside Him 🙌
+2025-09-28 13:22:24,042 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:22:56,036 - INFO - 视频分析完成
+2025-09-28 13:22:56,037 - INFO - 成功解析JSON，提取 0 条记录
+2025-09-28 13:22:56,037 - WARNING - 解析结果为空列表
+2025-09-28 13:22:56,038 - WARNING - 视频 I Watched Josh Since Day 1… Now I Trade Beside Him 🙌 没有有效的分析结果
+2025-09-28 13:22:56,038 - WARNING - 视频 I Watched Josh Since Day 1… Now I Trade Beside Him 🙌 没有有效的分析结果
+2025-09-28 13:22:56,095 - INFO - 视频 Nike Stock on the Edge: $62 Free Fall Ahead? 📉 已分析过，跳过
+2025-09-28 13:22:56,147 - INFO - 视频 Tesla at a Frothy Zone… 📉📈 已分析过，跳过
+2025-09-28 13:22:56,197 - INFO - 视频 Volatility Incoming… 🚨 I’m Locked in on These Hot Stocks 已分析过，跳过
+2025-09-28 13:22:56,249 - INFO - 视频 From Shorts to Longs: My Fresh Bitcoin Update!🔥 已分析过，跳过
+2025-09-28 13:22:56,299 - INFO - 视频 From Shorts to Longs: My Fresh Bitcoin Update!🔥 已分析过，跳过
+2025-09-28 13:22:56,300 - INFO - 频道 @StockswithJosh 成功分析 8/9 个视频
+2025-09-28 13:22:57,422 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-09-28 13:22:57,424 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-09-28 13:22:57,425 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-09-28 13:22:58,166 - INFO - 找到 50 个视频
+2025-09-28 13:22:58,166 - INFO - 获取视频: 5 of the BEST Stocks to BUY in October
+2025-09-28 13:22:58,168 - INFO - 过滤后取 1 个最新视频
+2025-09-28 13:22:58,357 - INFO - 视频已存储到数据库: 5 of the BEST Stocks to BUY in October
+2025-09-28 13:22:58,357 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-09-28 13:22:58,408 - INFO - 开始分析视频: 5 of the BEST Stocks to BUY in October
+2025-09-28 13:22:58,409 - INFO - AFC is enabled with max remote calls: 10.
+2025-09-28 13:24:34,038 - INFO - 视频分析完成
+2025-09-28 13:24:34,041 - INFO - 成功解析JSON，提取 54 条记录
+2025-09-28 13:24:36,883 - INFO - 成功插入 54 条分析结果
+2025-09-28 13:24:36,884 - INFO - 视频 5 of the BEST Stocks to BUY in October 分析完成，共 54 条结果
+2025-09-28 13:25:07,021 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-09-28 13:25:08,169 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-09-28 13:25:08,172 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-09-28 13:25:08,172 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-09-28 13:25:09,061 - INFO - 找到 50 个视频
+2025-09-28 13:25:09,062 - INFO - 获取视频: JEPQ Dividends for Life  #optionstrading #investing #jepq
+2025-09-28 13:25:09,062 - INFO - 获取视频: The JEPQ Retirement Dream -- Is It Possible? #investing #jepq #optionstrading
+2025-09-28 13:25:09,062 - INFO - 获取视频: Retire on JEPQ Dividends?  #investing #JEPQ #retirementincome
+2025-09-28 13:25:09,062 - INFO - 获取视频: Can JEPQ's 10% Yield Actually Support Your Retirement?
+2025-09-28 13:25:09,063 - INFO - 过滤后取 4 个最新视频
+2025-09-28 13:25:09,137 - INFO - 视频 https://www.youtube.com/watch?v=D9_PkMLGGnw 已存在，跳过视频信息存储
+2025-09-28 13:25:09,138 - INFO - 视频已存储到数据库: JEPQ Dividends for Life  #optionstrading #investing #jepq
+2025-09-28 13:25:09,149 - INFO - 视频 https://www.youtube.com/watch?v=VL_cmlnYzhk 已存在，跳过视频信息存储
+2025-09-28 13:25:09,149 - INFO - 视频已存储到数据库: The JEPQ Retirement Dream -- Is It Possible? #investing #jepq #optionstrading
+2025-09-28 13:25:09,161 - INFO - 视频 https://www.youtube.com/watch?v=bN0qJwIdkPA 已存在，跳过视频信息存储
+2025-09-28 13:25:09,162 - INFO - 视频已存储到数据库: Retire on JEPQ Dividends?  #investing #JEPQ #retirementincome
+2025-09-28 13:25:09,178 - INFO - 视频 https://www.youtube.com/watch?v=ncAYohKi8bo 已存在，跳过视频信息存储
+2025-09-28 13:25:09,204 - INFO - 视频已存储到数据库: Can JEPQ's 10% Yield Actually Support Your Retirement?
+2025-09-28 13:25:09,205 - INFO - 频道 @AverageJoeInvestor 找到 4 个视频
+2025-09-28 13:25:09,279 - INFO - 视频 JEPQ Dividends for Life  #optionstrading #investing #jepq 已分析过，跳过
+2025-09-28 13:25:09,333 - INFO - 视频 The JEPQ Retirement Dream -- Is It Possible? #investing #jepq #optionstrading 已分析过，跳过
+2025-09-28 13:25:09,384 - INFO - 视频 Retire on JEPQ Dividends?  #investing #JEPQ #retirementincome 已分析过，跳过
+2025-09-28 13:25:09,435 - INFO - 视频 Can JEPQ's 10% Yield Actually Support Your Retirement? 已分析过，跳过
+2025-09-28 13:25:09,435 - INFO - 频道 @AverageJoeInvestor 成功分析 4/4 个视频
+2025-09-28 13:25:10,526 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-09-28 13:25:10,527 - INFO - YouTube视频分析完成
+2025-09-28 13:25:10,527 - INFO - 跳过主分析和结果报告生成
+2025-09-28 13:25:10,527 - INFO - 每日自动分析流程完成！
+2025-09-28 16:00:03,189 - INFO - 开始每日自动分析流程
+2025-09-28 16:00:03,398 - INFO - 今日 (2025-09-28) 不是交易日，自动跳过主分析和飞书通知
+2025-09-28 16:00:03,400 - INFO - 步骤1: 开始YouTube视频分析...
+2025-09-28 16:00:03,404 - INFO - 数据库表初始化完成
+2025-09-28 16:00:03,408 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-09-28 16:00:03,413 - INFO - YouTube服务初始化成功
+2025-09-28 16:00:03,414 - INFO - Gemini客户端初始化成功
+2025-09-28 16:00:03,414 - INFO - YouTube Pipeline 初始化成功
+2025-09-28 16:00:03,620 - INFO - 开始分析时间范围: 2025-09-26 00:00:00 到 2025-09-28 04:00:00
+2025-09-28 16:00:03,620 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-09-28 16:00:03,622 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-09-28 16:00:03,622 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-09-28 16:00:08,648 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:08,649 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:18,783 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-09-28 16:00:23,795 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:23,796 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:43,945 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-09-28 16:00:48,957 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:48,957 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:48,958 - ERROR - 处理频道 @NaNaShuoMeiGu 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:50,096 - INFO - 处理频道: @SUNNYFINANCE (1/19)
+2025-09-28 16:00:50,098 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-09-28 16:00:50,099 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-09-28 16:00:55,109 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:00:55,109 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:05,237 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-09-28 16:01:10,248 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:10,249 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:30,395 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-09-28 16:01:35,405 - ERROR - 获取最新视频时发生错误: [Errno 54] Connection reset by peer
+2025-09-28 16:01:35,405 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 54] Connection reset by peer
+2025-09-28 16:01:35,405 - ERROR - 处理频道 @SUNNYFINANCE 时发生错误: [Errno 54] Connection reset by peer
+2025-09-28 16:01:36,548 - INFO - 处理频道: @David_analyze_stock (1/19)
+2025-09-28 16:01:36,552 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-09-28 16:01:36,552 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-09-28 16:01:41,561 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:41,562 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:51,706 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-09-28 16:01:56,719 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:01:56,719 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:16,723 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-09-28 16:02:21,735 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:21,736 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:21,736 - ERROR - 处理频道 @David_analyze_stock 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:22,869 - INFO - 处理频道: @RhinoFinance (1/19)
+2025-09-28 16:02:22,873 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-09-28 16:02:22,873 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-09-28 16:02:27,880 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:27,880 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:38,017 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-09-28 16:02:43,027 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:02:43,028 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:03,139 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-09-28 16:03:08,146 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:08,147 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:08,147 - ERROR - 处理频道 @RhinoFinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:09,173 - INFO - 处理频道: @美股研究社 (1/19)
+2025-09-28 16:03:09,177 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-09-28 16:03:09,177 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-09-28 16:03:14,186 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:14,187 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:24,220 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-09-28 16:03:29,229 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:29,230 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:49,363 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-09-28 16:03:54,374 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:54,375 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:54,375 - ERROR - 处理频道 @美股研究社 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:03:55,487 - INFO - 处理频道: @TradesMax (1/19)
+2025-09-28 16:03:55,489 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-09-28 16:03:55,489 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-09-28 16:04:00,501 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:00,501 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:10,650 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-09-28 16:04:15,661 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:15,661 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:35,712 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-09-28 16:04:40,723 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:40,724 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:40,724 - ERROR - 处理频道 @TradesMax 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:41,859 - INFO - 处理频道: @老李玩钱 (1/19)
+2025-09-28 16:04:41,861 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-09-28 16:04:41,862 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-09-28 16:04:46,872 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:46,872 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:04:56,975 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-09-28 16:05:01,987 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:01,987 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:22,015 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-09-28 16:05:27,028 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:27,029 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:27,029 - ERROR - 处理频道 @老李玩钱 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:28,175 - INFO - 处理频道: @MeiTouJun (1/19)
+2025-09-28 16:05:28,177 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-09-28 16:05:28,177 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-09-28 16:05:33,186 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:33,187 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:43,322 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-09-28 16:05:48,333 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:05:48,333 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:08,463 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-09-28 16:06:13,474 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:13,475 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:13,475 - ERROR - 处理频道 @MeiTouJun 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:14,620 - INFO - 处理频道: @MeiTouNews (1/19)
+2025-09-28 16:06:14,622 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-09-28 16:06:14,622 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-09-28 16:06:19,632 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:19,633 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:29,715 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-09-28 16:06:34,725 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:34,725 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:54,870 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-09-28 16:06:59,881 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:59,881 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:06:59,882 - ERROR - 处理频道 @MeiTouNews 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:01,007 - INFO - 处理频道: @GrahamStephan (1/19)
+2025-09-28 16:07:01,009 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-09-28 16:07:01,009 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-09-28 16:07:06,020 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:06,020 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:16,123 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-09-28 16:07:21,134 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:21,134 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:41,272 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-09-28 16:07:46,284 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:46,285 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:46,285 - ERROR - 处理频道 @GrahamStephan 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:47,432 - INFO - 处理频道: @bellafinance (1/19)
+2025-09-28 16:07:47,435 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-09-28 16:07:47,436 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-09-28 16:07:52,446 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:07:52,446 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:02,549 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-09-28 16:08:07,560 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:07,561 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:27,704 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-09-28 16:08:32,713 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:32,714 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:32,714 - ERROR - 处理频道 @bellafinance 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:33,832 - INFO - 处理频道: @nick_valueinvesting (1/19)
+2025-09-28 16:08:33,834 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-09-28 16:08:33,835 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-09-28 16:08:38,844 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:38,845 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:48,991 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-09-28 16:08:54,001 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:08:54,002 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:14,092 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-09-28 16:09:19,103 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:19,103 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:19,103 - ERROR - 处理频道 @nick_valueinvesting 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:20,247 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/19)
+2025-09-28 16:09:20,249 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-09-28 16:09:20,249 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-09-28 16:09:25,260 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:25,261 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:35,407 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-09-28 16:09:40,418 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:09:40,419 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:00,550 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-09-28 16:10:05,562 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:05,562 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:05,563 - ERROR - 处理频道 @parkevtatevosiancfa9544 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:06,646 - INFO - 处理频道: @StockChartsTV (1/19)
+2025-09-28 16:10:06,648 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-09-28 16:10:06,648 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-09-28 16:10:11,656 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:11,658 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:21,740 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-09-28 16:10:26,751 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:26,752 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:46,888 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-09-28 16:10:51,897 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:51,898 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:51,898 - ERROR - 处理频道 @StockChartsTV 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:53,005 - INFO - 处理频道: @claytrader (1/19)
+2025-09-28 16:10:53,007 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-09-28 16:10:53,007 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-09-28 16:10:58,017 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:10:58,018 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:08,167 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-09-28 16:11:13,177 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:13,177 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:33,321 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-09-28 16:11:38,332 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:38,332 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:38,333 - ERROR - 处理频道 @claytrader 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:39,461 - INFO - 处理频道: @investorsbusinessdaily (1/19)
+2025-09-28 16:11:39,464 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-09-28 16:11:39,464 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-09-28 16:11:44,473 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:44,473 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:54,581 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-09-28 16:11:59,594 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:11:59,594 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:19,739 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-09-28 16:12:24,752 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:24,753 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:24,753 - ERROR - 处理频道 @investorsbusinessdaily 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:25,879 - INFO - 处理频道: @StockswithJosh (1/19)
+2025-09-28 16:12:25,883 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-09-28 16:12:25,883 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-09-28 16:12:30,891 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:30,892 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:41,037 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-09-28 16:12:46,047 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:12:46,048 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:06,188 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-09-28 16:13:11,199 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:11,199 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:11,200 - ERROR - 处理频道 @StockswithJosh 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:12,346 - INFO - 处理频道: @MarkRoussinCPA (1/19)
+2025-09-28 16:13:12,348 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-09-28 16:13:12,348 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-09-28 16:13:17,357 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:17,358 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:27,384 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-09-28 16:13:32,394 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:32,394 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:52,528 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-09-28 16:13:57,538 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:57,539 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:57,539 - ERROR - 处理频道 @MarkRoussinCPA 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:13:58,684 - INFO - 处理频道: @AverageJoeInvestor (1/19)
+2025-09-28 16:13:58,686 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-09-28 16:13:58,687 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-09-28 16:14:03,696 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:03,697 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:13,791 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-09-28 16:14:18,800 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:18,800 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:38,860 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-09-28 16:14:43,872 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:43,873 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:43,873 - ERROR - 处理频道 @AverageJoeInvestor 时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-09-28 16:14:45,009 - INFO - 管道运行完成！成功处理 0/19 个频道
+2025-09-28 16:14:45,010 - ERROR - YouTube Pipeline运行失败
+2025-09-28 17:30:03,186 - INFO - 开始每日自动分析流程
+2025-09-28 17:30:03,402 - INFO - 今日 (2025-09-28) 不是交易日，自动跳过主分析和飞书通知
+2025-09-28 17:30:03,405 - INFO - 跳过YouTube视频分析步骤
+2025-09-28 17:30:03,405 - INFO - 跳过主分析和结果报告生成
+2025-09-28 17:30:03,405 - INFO - 每日自动分析流程完成！
+2025-09-28 18:00:03,656 - INFO - 开始每日自动分析流程
+2025-09-28 18:00:03,873 - INFO - 今日 (2025-09-28) 不是交易日，自动跳过主分析和飞书通知
+2025-09-28 18:00:03,876 - INFO - 跳过YouTube视频分析步骤
+2025-09-28 18:00:03,877 - INFO - 跳过主分析和结果报告生成
+2025-09-28 18:00:03,877 - INFO - 每日自动分析流程完成！

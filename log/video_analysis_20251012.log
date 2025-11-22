@@ -1,0 +1,1576 @@
+2025-10-12 13:00:04,743 - INFO - 开始每日自动分析流程
+2025-10-12 13:00:04,973 - INFO - 今日 (2025-10-12) 不是交易日，自动跳过主分析和飞书通知
+2025-10-12 13:00:04,975 - INFO - 步骤1: 开始YouTube视频分析...
+2025-10-12 13:00:04,982 - INFO - 数据库表初始化完成
+2025-10-12 13:00:04,985 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-12 13:00:04,990 - INFO - YouTube服务初始化成功
+2025-10-12 13:00:04,990 - INFO - Gemini客户端初始化成功
+2025-10-12 13:00:04,991 - INFO - YouTube Pipeline 初始化成功
+2025-10-12 13:00:05,203 - INFO - 开始分析时间范围: 2025-10-10 00:00:00 到 2025-10-12 04:00:00
+2025-10-12 13:00:05,204 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-10-12 13:00:05,206 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-10-12 13:00:05,206 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-12 13:00:06,709 - INFO - 找到 50 个视频
+2025-10-12 13:00:06,710 - INFO - 获取视频: 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10)
+2025-10-12 13:00:06,710 - INFO - 获取视频: 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09)
+2025-10-12 13:00:06,711 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:00:06,998 - INFO - 视频 https://www.youtube.com/watch?v=t5KeJOfhN-Q 已存在，跳过视频信息存储
+2025-10-12 13:00:06,999 - INFO - 视频已存储到数据库: 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10)
+2025-10-12 13:00:07,013 - INFO - 视频 https://www.youtube.com/watch?v=KzeHJOynFt4 已存在，跳过视频信息存储
+2025-10-12 13:00:07,014 - INFO - 视频已存储到数据库: 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09)
+2025-10-12 13:00:07,014 - INFO - 频道 @NaNaShuoMeiGu 找到 2 个视频
+2025-10-12 13:00:07,243 - INFO - 视频 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10) 已分析过，跳过
+2025-10-12 13:00:07,299 - INFO - 视频 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09) 已分析过，跳过
+2025-10-12 13:00:07,300 - INFO - 频道 @NaNaShuoMeiGu 成功分析 2/2 个视频
+2025-10-12 13:00:08,413 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-10-12 13:00:08,415 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-10-12 13:00:08,415 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-12 13:00:09,116 - INFO - 找到 50 个视频
+2025-10-12 13:00:09,117 - INFO - 获取视频: 美股今天暴跌的原因原来是这个！
+2025-10-12 13:00:09,118 - INFO - 过滤后取 1 个最新视频
+2025-10-12 13:00:09,131 - INFO - 视频 https://www.youtube.com/watch?v=XluQWZS_DwE 已存在，跳过视频信息存储
+2025-10-12 13:00:09,132 - INFO - 视频已存储到数据库: 美股今天暴跌的原因原来是这个！
+2025-10-12 13:00:09,132 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-10-12 13:00:09,184 - INFO - 视频 美股今天暴跌的原因原来是这个！ 已分析过，跳过
+2025-10-12 13:00:09,185 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-10-12 13:00:10,323 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-10-12 13:00:10,324 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-10-12 13:00:10,324 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-12 13:00:10,940 - INFO - 找到 50 个视频
+2025-10-12 13:00:10,941 - INFO - 获取视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:00:10,941 - INFO - 获取视频: 美股大机会解读：重点关注这几个美股！
+2025-10-12 13:00:10,942 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:00:10,956 - INFO - 视频 https://www.youtube.com/watch?v=I6RhFk_D5Eo 已存在，跳过视频信息存储
+2025-10-12 13:00:10,957 - INFO - 视频已存储到数据库: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:00:10,972 - INFO - 视频 https://www.youtube.com/watch?v=NwJt9stF92I 已存在，跳过视频信息存储
+2025-10-12 13:00:10,973 - INFO - 视频已存储到数据库: 美股大机会解读：重点关注这几个美股！
+2025-10-12 13:00:10,973 - INFO - 频道 @David_analyze_stock 找到 2 个视频
+2025-10-12 13:00:11,031 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:00:11,031 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:00:51,404 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:00:51,406 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:01:51,526 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:01:51,528 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:01:59,809 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:01:59,809 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:03:59,907 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:03:59,909 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:04:09,440 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:04:09,442 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:04:09,442 - WARNING - 视频 其他美股都在跌，但是这些美股还在涨！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:04:09,442 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 13:04:09,442 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:09:10,079 - WARNING - Gemini返回空响应
+2025-10-12 13:09:10,080 - WARNING - 视频 其他美股都在跌，但是这些美股还在涨！ 没有有效的分析结果
+2025-10-12 13:09:10,473 - INFO - 视频 美股大机会解读：重点关注这几个美股！ 已分析过，跳过
+2025-10-12 13:09:10,473 - INFO - 频道 @David_analyze_stock 成功分析 1/2 个视频
+2025-10-12 13:09:11,566 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-10-12 13:09:11,567 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-10-12 13:09:11,568 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-12 13:09:12,887 - INFO - 找到 50 个视频
+2025-10-12 13:09:12,888 - INFO - 获取视频: 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！
+2025-10-12 13:09:12,888 - INFO - 获取视频: 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！
+2025-10-12 13:09:12,889 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:09:12,954 - INFO - 视频 https://www.youtube.com/watch?v=sNVJ-672Ytg 已存在，跳过视频信息存储
+2025-10-12 13:09:12,955 - INFO - 视频已存储到数据库: 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！
+2025-10-12 13:09:12,970 - INFO - 视频 https://www.youtube.com/watch?v=8_F_MDLEAog 已存在，跳过视频信息存储
+2025-10-12 13:09:12,971 - INFO - 视频已存储到数据库: 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！
+2025-10-12 13:09:12,971 - INFO - 频道 @RhinoFinance 找到 2 个视频
+2025-10-12 13:09:13,030 - INFO - 视频 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！ 已分析过，跳过
+2025-10-12 13:09:13,085 - INFO - 视频 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！ 已分析过，跳过
+2025-10-12 13:09:13,085 - INFO - 频道 @RhinoFinance 成功分析 2/2 个视频
+2025-10-12 13:09:14,230 - INFO - 处理频道: @美股研究社 (5/19)
+2025-10-12 13:09:14,232 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-10-12 13:09:14,232 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-12 13:09:15,118 - INFO - 找到 50 个视频
+2025-10-12 13:09:15,118 - INFO - 获取视频: 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！
+2025-10-12 13:09:15,119 - INFO - 过滤后取 1 个最新视频
+2025-10-12 13:09:15,135 - INFO - 视频 https://www.youtube.com/watch?v=JAr-417Zctc 已存在，跳过视频信息存储
+2025-10-12 13:09:15,136 - INFO - 视频已存储到数据库: 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！
+2025-10-12 13:09:15,136 - INFO - 频道 @美股研究社 找到 1 个视频
+2025-10-12 13:09:15,191 - INFO - 视频 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！ 已分析过，跳过
+2025-10-12 13:09:15,191 - INFO - 频道 @美股研究社 成功分析 1/1 个视频
+2025-10-12 13:09:16,329 - INFO - 处理频道: @TradesMax (6/19)
+2025-10-12 13:09:16,331 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-10-12 13:09:16,331 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-12 13:09:16,792 - INFO - 找到 50 个视频
+2025-10-12 13:09:16,793 - INFO - 过滤后取 0 个最新视频
+2025-10-12 13:09:16,793 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-10-12 13:09:17,893 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-10-12 13:09:17,896 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-10-12 13:09:17,896 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-12 13:09:18,388 - INFO - 找到 50 个视频
+2025-10-12 13:09:18,389 - INFO - 获取视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:09:18,389 - INFO - 获取视频: 2支牛股，近期回调，可以买入
+2025-10-12 13:09:18,389 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:09:18,411 - INFO - 视频 https://www.youtube.com/watch?v=qT1hSKu1ORU 已存在，跳过视频信息存储
+2025-10-12 13:09:18,411 - INFO - 视频已存储到数据库: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:09:18,427 - INFO - 视频 https://www.youtube.com/watch?v=cQWlxo1Wa4g 已存在，跳过视频信息存储
+2025-10-12 13:09:18,428 - INFO - 视频已存储到数据库: 2支牛股，近期回调，可以买入
+2025-10-12 13:09:18,428 - INFO - 频道 @老李玩钱 找到 2 个视频
+2025-10-12 13:09:18,487 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:09:18,487 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:09:42,073 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:09:42,075 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:10:42,194 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:10:42,197 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:11:06,988 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:11:06,990 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:13:07,119 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:13:07,122 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:13:29,701 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:13:29,703 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:13:29,704 - WARNING - 视频 美股跳水，血亏$9000！接下来何去何从？ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:13:29,704 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:13:29,704 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:13:54,236 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:13:54,238 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:14:54,362 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:14:54,365 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:15:17,223 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:15:17,225 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:17:17,369 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:17:17,372 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:17:40,891 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:17:40,892 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:17:40,892 - WARNING - 视频 美股跳水，血亏$9000！接下来何去何从？ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:17:40,892 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:17:40,893 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:18:05,059 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:18:05,061 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:19:05,208 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:19:05,210 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:19:34,280 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:19:34,282 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:21:34,380 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 13:21:34,383 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:22:03,392 - ERROR - 调用Gemini API时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count exceeds the maximum number of tokens allowed 1492682.', 'status': 'INVALID_ARGUMENT'}}
+2025-10-12 13:22:03,393 - ERROR - 函数 analyze_video 遇到不可重试的错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count exceeds the maximum number of tokens allowed 1492682.', 'status': 'INVALID_ARGUMENT'}}
+2025-10-12 13:22:03,393 - ERROR - 处理视频 美股跳水，血亏$9000！接下来何去何从？ 时发生错误: 400 INVALID_ARGUMENT. {'error': {'code': 400, 'message': 'The input token count exceeds the maximum number of tokens allowed 1492682.', 'status': 'INVALID_ARGUMENT'}}
+2025-10-12 13:22:03,818 - INFO - 视频 2支牛股，近期回调，可以买入 已分析过，跳过
+2025-10-12 13:22:03,818 - INFO - 频道 @老李玩钱 成功分析 1/2 个视频
+2025-10-12 13:22:04,959 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-10-12 13:22:04,960 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-10-12 13:22:04,960 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-12 13:22:06,321 - INFO - 找到 50 个视频
+2025-10-12 13:22:06,322 - INFO - 获取视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:22:06,323 - INFO - 过滤后取 1 个最新视频
+2025-10-12 13:22:06,391 - INFO - 视频已存储到数据库: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:22:06,392 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-10-12 13:22:06,451 - INFO - 开始分析视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:22:06,451 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:22:13,976 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:22:13,977 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:23:14,117 - INFO - 开始分析视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:23:14,119 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:23:22,464 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:23:22,464 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:25:22,609 - INFO - 开始分析视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:25:22,611 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:25:33,839 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:25:33,840 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:25:33,840 - WARNING - 视频 关于创业，关于赚钱，关于个人成长的故事 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:25:33,841 - INFO - 开始分析视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 13:25:33,841 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:26:38,499 - INFO - 视频分析完成
+2025-10-12 13:26:38,502 - INFO - 成功解析JSON，提取 2 条记录
+2025-10-12 13:26:38,954 - INFO - 成功插入 2 条分析结果
+2025-10-12 13:26:38,955 - INFO - 视频 关于创业，关于赚钱，关于个人成长的故事 分析完成，共 2 条结果
+2025-10-12 13:27:09,015 - INFO - 频道 @MeiTouJun 成功分析 1/1 个视频
+2025-10-12 13:27:10,136 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-10-12 13:27:10,139 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-10-12 13:27:10,139 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-12 13:27:11,492 - INFO - 找到 50 个视频
+2025-10-12 13:27:11,492 - INFO - 获取视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:27:11,492 - INFO - 获取视频: 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？
+2025-10-12 13:27:11,493 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:27:11,675 - INFO - 视频 https://www.youtube.com/watch?v=9iRysdU_hBc 已存在，跳过视频信息存储
+2025-10-12 13:27:11,676 - INFO - 视频已存储到数据库: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:27:11,691 - INFO - 视频 https://www.youtube.com/watch?v=51b3ebDu-r8 已存在，跳过视频信息存储
+2025-10-12 13:27:11,692 - INFO - 视频已存储到数据库: 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？
+2025-10-12 13:27:11,692 - INFO - 频道 @MeiTouNews 找到 2 个视频
+2025-10-12 13:27:11,769 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:27:11,769 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:27:12,692 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 47.27025785s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}
+2025-10-12 13:27:12,692 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 47.27025785s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '47s'}]}}, 60.0秒后重试
+2025-10-12 13:28:12,841 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:28:12,843 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:28:23,356 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:28:23,356 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:30:23,521 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:30:23,526 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:30:35,970 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:30:35,971 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:30:35,971 - WARNING - 视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:30:35,972 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:30:35,972 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:30:44,914 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:30:44,916 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:31:45,066 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:31:45,067 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:31:54,705 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:31:54,705 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:33:54,823 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:33:54,826 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:34:04,148 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:34:04,148 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:34:04,149 - WARNING - 视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:34:04,149 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:34:04,149 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:34:12,238 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:34:12,238 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:35:12,379 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:35:12,381 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:35:21,051 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:35:21,052 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:37:21,058 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 13:37:21,060 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:37:36,320 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:37:36,322 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:37:36,322 - ERROR - 处理视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:37:36,718 - INFO - 视频 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？ 已分析过，跳过
+2025-10-12 13:37:36,718 - INFO - 频道 @MeiTouNews 成功分析 1/2 个视频
+2025-10-12 13:37:37,789 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-10-12 13:37:37,790 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-10-12 13:37:37,791 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-12 13:37:39,161 - INFO - 找到 50 个视频
+2025-10-12 13:37:39,162 - INFO - 获取视频: These 10 Companies Are 40% of the S&P 500
+2025-10-12 13:37:39,163 - INFO - 获取视频: This Index Fund Costs $0
+2025-10-12 13:37:39,163 - INFO - 获取视频: 90% of Day Traders LOSE MONEY
+2025-10-12 13:37:39,163 - INFO - 过滤后取 3 个最新视频
+2025-10-12 13:37:39,229 - INFO - 视频已存储到数据库: These 10 Companies Are 40% of the S&P 500
+2025-10-12 13:37:39,244 - INFO - 视频 https://www.youtube.com/watch?v=2MoFqO1PtHQ 已存在，跳过视频信息存储
+2025-10-12 13:37:39,246 - INFO - 视频已存储到数据库: This Index Fund Costs $0
+2025-10-12 13:37:39,260 - INFO - 视频 https://www.youtube.com/watch?v=SUcrcybZzf4 已存在，跳过视频信息存储
+2025-10-12 13:37:39,261 - INFO - 视频已存储到数据库: 90% of Day Traders LOSE MONEY
+2025-10-12 13:37:39,261 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-10-12 13:37:39,324 - INFO - 开始分析视频: These 10 Companies Are 40% of the S&P 500
+2025-10-12 13:37:39,324 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:38:21,075 - INFO - 视频分析完成
+2025-10-12 13:38:21,077 - INFO - 成功解析JSON，提取 4 条记录
+2025-10-12 13:38:21,433 - INFO - 成功插入 4 条分析结果
+2025-10-12 13:38:21,433 - INFO - 视频 These 10 Companies Are 40% of the S&P 500 分析完成，共 4 条结果
+2025-10-12 13:38:51,977 - INFO - 视频 This Index Fund Costs $0 已分析过，跳过
+2025-10-12 13:38:52,033 - INFO - 视频 90% of Day Traders LOSE MONEY 已分析过，跳过
+2025-10-12 13:38:52,034 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-10-12 13:38:53,155 - INFO - 处理频道: @bellafinance (11/19)
+2025-10-12 13:38:53,157 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-10-12 13:38:53,157 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-12 13:38:53,925 - INFO - 找到 50 个视频
+2025-10-12 13:38:53,928 - INFO - 获取视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:38:53,928 - INFO - 获取视频: 美股突发黑天鹅？大跌背后： 到底发生了什么？
+2025-10-12 13:38:53,928 - INFO - 获取视频: 中国开始“上强度”了....！
+2025-10-12 13:38:53,929 - INFO - 过滤后取 3 个最新视频
+2025-10-12 13:38:53,991 - INFO - 视频已存储到数据库: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:38:54,007 - INFO - 视频 https://www.youtube.com/watch?v=6qIyKgZbSxc 已存在，跳过视频信息存储
+2025-10-12 13:38:54,009 - INFO - 视频已存储到数据库: 美股突发黑天鹅？大跌背后： 到底发生了什么？
+2025-10-12 13:38:54,029 - INFO - 视频 https://www.youtube.com/watch?v=zboozHd8jlE 已存在，跳过视频信息存储
+2025-10-12 13:38:54,030 - INFO - 视频已存储到数据库: 中国开始“上强度”了....！
+2025-10-12 13:38:54,030 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-10-12 13:38:54,087 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:38:54,087 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:39:31,422 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:39:31,424 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:40:31,560 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:40:31,562 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:40:36,549 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:40:36,549 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:42:36,696 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:42:36,699 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:42:41,838 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:42:41,838 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:42:41,838 - WARNING - 视频 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:42:41,839 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:42:41,839 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:42:46,671 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:42:46,672 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:43:46,777 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:43:46,778 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:43:52,153 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:43:52,154 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:45:52,302 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:45:52,304 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:45:58,217 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:45:58,218 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:45:58,218 - WARNING - 视频 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:45:58,218 - INFO - 开始分析视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 13:45:58,218 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:47:39,140 - INFO - 视频分析完成
+2025-10-12 13:47:39,143 - INFO - 成功解析JSON，提取 18 条记录
+2025-10-12 13:47:40,439 - INFO - 成功插入 18 条分析结果
+2025-10-12 13:47:40,445 - INFO - 视频 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！ 分析完成，共 18 条结果
+2025-10-12 13:48:10,810 - INFO - 视频 美股突发黑天鹅？大跌背后： 到底发生了什么？ 已分析过，跳过
+2025-10-12 13:48:10,864 - INFO - 视频 中国开始“上强度”了....！ 已分析过，跳过
+2025-10-12 13:48:10,864 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-10-12 13:48:11,970 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-10-12 13:48:11,972 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-10-12 13:48:11,972 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-12 13:48:13,163 - INFO - 找到 50 个视频
+2025-10-12 13:48:13,164 - INFO - 获取视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:48:13,164 - INFO - 获取视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 13:48:13,165 - INFO - 过滤后取 2 个最新视频
+2025-10-12 13:48:13,230 - INFO - 视频 https://www.youtube.com/watch?v=gNMae39mUa4 已存在，跳过视频信息存储
+2025-10-12 13:48:13,231 - INFO - 视频已存储到数据库: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:48:13,246 - INFO - 视频 https://www.youtube.com/watch?v=9KEurqAVz_U 已存在，跳过视频信息存储
+2025-10-12 13:48:13,249 - INFO - 视频已存储到数据库: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 13:48:13,249 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-10-12 13:48:13,305 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:48:13,305 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:48:53,682 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:48:53,684 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:49:53,829 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:49:53,831 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:50:06,403 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:50:06,403 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:52:06,529 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:52:06,532 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:52:20,863 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:52:20,865 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:52:20,865 - WARNING - 视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:52:20,865 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:52:20,866 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:52:32,742 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:52:32,744 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:53:32,863 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:53:32,864 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:53:43,603 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:53:43,604 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:55:43,754 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:55:43,757 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:55:57,135 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:55:57,137 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:55:57,137 - WARNING - 视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:55:57,138 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:55:57,138 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:56:10,868 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:56:10,871 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 13:57:11,013 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:57:11,030 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:57:25,161 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:57:25,162 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 13:59:25,296 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 13:59:25,298 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:59:35,531 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:59:35,533 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:59:35,533 - ERROR - 处理视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:59:35,945 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 13:59:35,945 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 13:59:45,362 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 13:59:45,363 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:00:45,507 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:00:45,510 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:00:53,937 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:00:53,937 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:02:54,065 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:02:54,068 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:03:02,733 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:03:02,734 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:03:02,734 - WARNING - 视频 （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:03:02,735 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:03:02,735 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:03:11,455 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:03:11,456 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:04:11,535 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:04:11,536 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:04:20,955 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:04:20,956 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:06:21,081 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:06:21,083 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:06:29,563 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:06:29,563 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:06:29,564 - WARNING - 视频 （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:06:29,564 - INFO - 开始分析视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 14:06:29,564 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:07:25,683 - INFO - 视频分析完成
+2025-10-12 14:07:25,686 - INFO - 成功解析JSON，提取 15 条记录
+2025-10-12 14:07:26,862 - INFO - 成功插入 15 条分析结果
+2025-10-12 14:07:26,863 - INFO - 视频 （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！ 分析完成，共 15 条结果
+2025-10-12 14:07:56,973 - INFO - 频道 @nick_valueinvesting 成功分析 1/2 个视频
+2025-10-12 14:07:58,119 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-10-12 14:07:58,122 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-10-12 14:07:58,122 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-12 14:08:00,710 - INFO - 找到 50 个视频
+2025-10-12 14:08:00,711 - INFO - 获取视频: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 14:08:00,711 - INFO - 获取视频: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 14:08:00,711 - INFO - 获取视频: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 14:08:00,711 - INFO - 获取视频: Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai
+2025-10-12 14:08:00,712 - INFO - 获取视频: Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM
+2025-10-12 14:08:00,712 - INFO - 获取视频: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:00,712 - INFO - 获取视频: I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis
+2025-10-12 14:08:00,712 - INFO - 获取视频: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 14:08:00,712 - INFO - 获取视频: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:08:00,713 - INFO - 获取视频: Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading
+2025-10-12 14:08:00,713 - INFO - 获取视频: Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks
+2025-10-12 14:08:00,713 - INFO - 获取视频: Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news
+2025-10-12 14:08:00,713 - INFO - 获取视频: Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai
+2025-10-12 14:08:00,713 - INFO - 获取视频: Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest
+2025-10-12 14:08:00,713 - INFO - 获取视频: 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks
+2025-10-12 14:08:00,713 - INFO - 获取视频: Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai
+2025-10-12 14:08:00,714 - INFO - 获取视频: You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai
+2025-10-12 14:08:00,714 - INFO - 获取视频: Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis
+2025-10-12 14:08:00,714 - INFO - 获取视频: Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock
+2025-10-12 14:08:00,714 - INFO - 获取视频: What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL
+2025-10-12 14:08:00,714 - INFO - 获取视频: Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis
+2025-10-12 14:08:00,714 - INFO - 获取视频: This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks
+2025-10-12 14:08:00,715 - INFO - 获取视频: What's Going on With Rubrik Stock? | RBRK Stock Analysis
+2025-10-12 14:08:00,715 - INFO - 获取视频: My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:00,715 - INFO - 获取视频: Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA
+2025-10-12 14:08:00,715 - INFO - 获取视频: Are We in a Stock Market Bubble That's About to Crash?
+2025-10-12 14:08:00,715 - INFO - 获取视频: I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis
+2025-10-12 14:08:00,716 - INFO - 获取视频: AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai
+2025-10-12 14:08:00,716 - INFO - 获取视频: Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news
+2025-10-12 14:08:00,716 - INFO - 获取视频: Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading
+2025-10-12 14:08:00,716 - INFO - 获取视频: This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update!
+2025-10-12 14:08:00,716 - INFO - 获取视频: Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst
+2025-10-12 14:08:00,716 - INFO - 获取视频: Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock
+2025-10-12 14:08:00,716 - INFO - 获取视频: What's Going on With Figma Stock? | FIG Stock Analysis | $FIG
+2025-10-12 14:08:00,716 - INFO - 获取视频: Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon
+2025-10-12 14:08:00,717 - INFO - 获取视频: Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest
+2025-10-12 14:08:00,717 - INFO - 获取视频: Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks
+2025-10-12 14:08:00,717 - INFO - 获取视频: Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis
+2025-10-12 14:08:00,717 - INFO - 获取视频: Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:00,717 - INFO - 获取视频: Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST |
+2025-10-12 14:08:00,717 - INFO - 获取视频: Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV
+2025-10-12 14:08:00,717 - INFO - 获取视频: Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis
+2025-10-12 14:08:00,718 - INFO - 获取视频: Serve Robotics Stock Investors Must Watch! | #stocks #stockmarket #crypto #trading #investing #news
+2025-10-12 14:08:00,718 - INFO - 获取视频: Semiconductor Stock Analysis: Applied Materials Stock Analysis | #amat #stocks #semiconductorstocks
+2025-10-12 14:08:00,718 - INFO - 过滤后取 44 个最新视频
+2025-10-12 14:08:01,016 - INFO - 视频已存储到数据库: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 14:08:01,036 - INFO - 视频已存储到数据库: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 14:08:01,053 - INFO - 视频已存储到数据库: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 14:08:01,071 - INFO - 视频已存储到数据库: Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai
+2025-10-12 14:08:01,089 - INFO - 视频已存储到数据库: Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM
+2025-10-12 14:08:01,104 - INFO - 视频已存储到数据库: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:01,121 - INFO - 视频已存储到数据库: I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis
+2025-10-12 14:08:01,138 - INFO - 视频已存储到数据库: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 14:08:01,155 - INFO - 视频已存储到数据库: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:08:01,170 - INFO - 视频 https://www.youtube.com/watch?v=A3_q8QJzFZ4 已存在，跳过视频信息存储
+2025-10-12 14:08:01,171 - INFO - 视频已存储到数据库: Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading
+2025-10-12 14:08:01,184 - INFO - 视频 https://www.youtube.com/watch?v=xcdgFFbNWrQ 已存在，跳过视频信息存储
+2025-10-12 14:08:01,185 - INFO - 视频已存储到数据库: Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks
+2025-10-12 14:08:01,197 - INFO - 视频 https://www.youtube.com/watch?v=9sdzmpX_0RE 已存在，跳过视频信息存储
+2025-10-12 14:08:01,198 - INFO - 视频已存储到数据库: Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news
+2025-10-12 14:08:01,210 - INFO - 视频 https://www.youtube.com/watch?v=Gfzm0DqKpsA 已存在，跳过视频信息存储
+2025-10-12 14:08:01,213 - INFO - 视频已存储到数据库: Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai
+2025-10-12 14:08:01,227 - INFO - 视频 https://www.youtube.com/watch?v=DS32gFHIS6M 已存在，跳过视频信息存储
+2025-10-12 14:08:01,228 - INFO - 视频已存储到数据库: Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest
+2025-10-12 14:08:01,242 - INFO - 视频 https://www.youtube.com/watch?v=zz6_HZwFeO0 已存在，跳过视频信息存储
+2025-10-12 14:08:01,243 - INFO - 视频已存储到数据库: 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks
+2025-10-12 14:08:01,258 - INFO - 视频 https://www.youtube.com/watch?v=MmaeezwumII 已存在，跳过视频信息存储
+2025-10-12 14:08:01,258 - INFO - 视频已存储到数据库: Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai
+2025-10-12 14:08:01,273 - INFO - 视频 https://www.youtube.com/watch?v=KauorRwsBc0 已存在，跳过视频信息存储
+2025-10-12 14:08:01,277 - INFO - 视频已存储到数据库: You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai
+2025-10-12 14:08:01,292 - INFO - 视频 https://www.youtube.com/watch?v=VBxl8KF1qDs 已存在，跳过视频信息存储
+2025-10-12 14:08:01,293 - INFO - 视频已存储到数据库: Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis
+2025-10-12 14:08:01,307 - INFO - 视频 https://www.youtube.com/watch?v=Glp3cJJb0sU 已存在，跳过视频信息存储
+2025-10-12 14:08:01,307 - INFO - 视频已存储到数据库: Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock
+2025-10-12 14:08:01,321 - INFO - 视频 https://www.youtube.com/watch?v=nWuDqwNc7So 已存在，跳过视频信息存储
+2025-10-12 14:08:01,322 - INFO - 视频已存储到数据库: What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL
+2025-10-12 14:08:01,336 - INFO - 视频 https://www.youtube.com/watch?v=FP6q961x6qs 已存在，跳过视频信息存储
+2025-10-12 14:08:01,337 - INFO - 视频已存储到数据库: Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis
+2025-10-12 14:08:01,350 - INFO - 视频 https://www.youtube.com/watch?v=z5REG19SQpU 已存在，跳过视频信息存储
+2025-10-12 14:08:01,352 - INFO - 视频已存储到数据库: This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks
+2025-10-12 14:08:01,367 - INFO - 视频 https://www.youtube.com/watch?v=LD1CNOGLYvA 已存在，跳过视频信息存储
+2025-10-12 14:08:01,367 - INFO - 视频已存储到数据库: What's Going on With Rubrik Stock? | RBRK Stock Analysis
+2025-10-12 14:08:01,381 - INFO - 视频 https://www.youtube.com/watch?v=vc6-Inh-Zu8 已存在，跳过视频信息存储
+2025-10-12 14:08:01,384 - INFO - 视频已存储到数据库: My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:01,399 - INFO - 视频 https://www.youtube.com/watch?v=NPtgFCabIYs 已存在，跳过视频信息存储
+2025-10-12 14:08:01,400 - INFO - 视频已存储到数据库: Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA
+2025-10-12 14:08:01,413 - INFO - 视频 https://www.youtube.com/watch?v=3CPbj56gsTk 已存在，跳过视频信息存储
+2025-10-12 14:08:01,416 - INFO - 视频已存储到数据库: Are We in a Stock Market Bubble That's About to Crash?
+2025-10-12 14:08:01,430 - INFO - 视频 https://www.youtube.com/watch?v=tN6-L4-Dll4 已存在，跳过视频信息存储
+2025-10-12 14:08:01,430 - INFO - 视频已存储到数据库: I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis
+2025-10-12 14:08:01,444 - INFO - 视频 https://www.youtube.com/watch?v=qUhOdE8wXMA 已存在，跳过视频信息存储
+2025-10-12 14:08:01,444 - INFO - 视频已存储到数据库: AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai
+2025-10-12 14:08:01,457 - INFO - 视频 https://www.youtube.com/watch?v=9M3Ab-GbIjY 已存在，跳过视频信息存储
+2025-10-12 14:08:01,458 - INFO - 视频已存储到数据库: Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news
+2025-10-12 14:08:01,472 - INFO - 视频 https://www.youtube.com/watch?v=ZmkMSpamIag 已存在，跳过视频信息存储
+2025-10-12 14:08:01,472 - INFO - 视频已存储到数据库: Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading
+2025-10-12 14:08:01,486 - INFO - 视频 https://www.youtube.com/watch?v=zeDrLBtyUBg 已存在，跳过视频信息存储
+2025-10-12 14:08:01,486 - INFO - 视频已存储到数据库: This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update!
+2025-10-12 14:08:01,499 - INFO - 视频 https://www.youtube.com/watch?v=Xx1NXs4LkN0 已存在，跳过视频信息存储
+2025-10-12 14:08:01,500 - INFO - 视频已存储到数据库: Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst
+2025-10-12 14:08:01,513 - INFO - 视频 https://www.youtube.com/watch?v=IXsmwOe--5Q 已存在，跳过视频信息存储
+2025-10-12 14:08:01,513 - INFO - 视频已存储到数据库: Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock
+2025-10-12 14:08:01,528 - INFO - 视频 https://www.youtube.com/watch?v=P3VCo6vz4yg 已存在，跳过视频信息存储
+2025-10-12 14:08:01,531 - INFO - 视频已存储到数据库: What's Going on With Figma Stock? | FIG Stock Analysis | $FIG
+2025-10-12 14:08:01,545 - INFO - 视频 https://www.youtube.com/watch?v=yS6crVi6pMg 已存在，跳过视频信息存储
+2025-10-12 14:08:01,545 - INFO - 视频已存储到数据库: Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon
+2025-10-12 14:08:01,559 - INFO - 视频 https://www.youtube.com/watch?v=janErVrfv5A 已存在，跳过视频信息存储
+2025-10-12 14:08:01,561 - INFO - 视频已存储到数据库: Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest
+2025-10-12 14:08:01,576 - INFO - 视频 https://www.youtube.com/watch?v=h8GeZlzmfCc 已存在，跳过视频信息存储
+2025-10-12 14:08:01,577 - INFO - 视频已存储到数据库: Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks
+2025-10-12 14:08:01,591 - INFO - 视频 https://www.youtube.com/watch?v=nU4dbJ3cVio 已存在，跳过视频信息存储
+2025-10-12 14:08:01,594 - INFO - 视频已存储到数据库: Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis
+2025-10-12 14:08:01,609 - INFO - 视频 https://www.youtube.com/watch?v=hvhQ0-2SwZM 已存在，跳过视频信息存储
+2025-10-12 14:08:01,609 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL
+2025-10-12 14:08:01,623 - INFO - 视频 https://www.youtube.com/watch?v=rEs24-jrXqA 已存在，跳过视频信息存储
+2025-10-12 14:08:01,624 - INFO - 视频已存储到数据库: Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST |
+2025-10-12 14:08:01,638 - INFO - 视频 https://www.youtube.com/watch?v=zSgp1MJN4eE 已存在，跳过视频信息存储
+2025-10-12 14:08:01,639 - INFO - 视频已存储到数据库: Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV
+2025-10-12 14:08:01,653 - INFO - 视频 https://www.youtube.com/watch?v=LXqdD2AkwRc 已存在，跳过视频信息存储
+2025-10-12 14:08:01,658 - INFO - 视频已存储到数据库: Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis
+2025-10-12 14:08:01,672 - INFO - 视频 https://www.youtube.com/watch?v=bnxRU-ye3cs 已存在，跳过视频信息存储
+2025-10-12 14:08:01,675 - INFO - 视频已存储到数据库: Serve Robotics Stock Investors Must Watch! | #stocks #stockmarket #crypto #trading #investing #news
+2025-10-12 14:08:01,689 - INFO - 视频 https://www.youtube.com/watch?v=JUBGSrtFLpE 已存在，跳过视频信息存储
+2025-10-12 14:08:01,689 - INFO - 视频已存储到数据库: Semiconductor Stock Analysis: Applied Materials Stock Analysis | #amat #stocks #semiconductorstocks
+2025-10-12 14:08:01,689 - INFO - 频道 @parkevtatevosiancfa9544 找到 44 个视频
+2025-10-12 14:08:01,909 - INFO - 开始分析视频: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 14:08:01,910 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:08:02,813 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 57.16812758s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '57s'}]}}
+2025-10-12 14:08:02,814 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 57.16812758s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '57s'}]}}, 60.0秒后重试
+2025-10-12 14:09:02,961 - INFO - 开始分析视频: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 14:09:02,964 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:09:37,897 - INFO - 视频分析完成
+2025-10-12 14:09:37,898 - INFO - 成功解析JSON，提取 3 条记录
+2025-10-12 14:09:38,409 - INFO - 成功插入 3 条分析结果
+2025-10-12 14:09:38,409 - INFO - 视频 Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai 分析完成，共 3 条结果
+2025-10-12 14:10:08,915 - INFO - 开始分析视频: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 14:10:08,916 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:10:14,171 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:10:14,171 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:11:14,311 - INFO - 开始分析视频: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 14:11:14,313 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:11:44,764 - INFO - 视频分析完成
+2025-10-12 14:11:44,766 - INFO - 成功解析JSON，提取 8 条记录
+2025-10-12 14:11:45,568 - INFO - 成功插入 8 条分析结果
+2025-10-12 14:11:45,569 - INFO - 视频 Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket 分析完成，共 8 条结果
+2025-10-12 14:12:16,119 - INFO - 开始分析视频: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 14:12:16,119 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:12:20,989 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:12:20,989 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:13:21,131 - INFO - 开始分析视频: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 14:13:21,133 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:14:19,716 - INFO - 视频分析完成
+2025-10-12 14:14:19,718 - INFO - 成功解析JSON，提取 12 条记录
+2025-10-12 14:14:20,698 - INFO - 成功插入 12 条分析结果
+2025-10-12 14:14:20,699 - INFO - 视频 Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL 分析完成，共 12 条结果
+2025-10-12 14:14:51,077 - INFO - 开始分析视频: Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai
+2025-10-12 14:14:51,078 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:15:18,668 - INFO - 视频分析完成
+2025-10-12 14:15:18,670 - INFO - 成功解析JSON，提取 1 条记录
+2025-10-12 14:15:19,089 - INFO - 成功插入 1 条分析结果
+2025-10-12 14:15:19,090 - INFO - 视频 Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai 分析完成，共 1 条结果
+2025-10-12 14:15:49,636 - INFO - 开始分析视频: Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM
+2025-10-12 14:15:49,637 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:16:29,850 - INFO - 视频分析完成
+2025-10-12 14:16:29,853 - INFO - 成功解析JSON，提取 9 条记录
+2025-10-12 14:16:30,687 - INFO - 成功插入 9 条分析结果
+2025-10-12 14:16:30,687 - INFO - 视频 Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM 分析完成，共 9 条结果
+2025-10-12 14:17:01,030 - INFO - 开始分析视频: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 14:17:01,031 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:17:06,142 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:17:06,142 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:18:06,286 - INFO - 开始分析视频: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 14:18:06,288 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:18:47,865 - INFO - 视频分析完成
+2025-10-12 14:18:47,868 - INFO - 成功解析JSON，提取 9 条记录
+2025-10-12 14:18:48,692 - INFO - 成功插入 9 条分析结果
+2025-10-12 14:18:48,693 - INFO - 视频 Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL 分析完成，共 9 条结果
+2025-10-12 14:19:19,078 - INFO - 开始分析视频: I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis
+2025-10-12 14:19:19,079 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:20:18,673 - INFO - 视频分析完成
+2025-10-12 14:20:18,676 - INFO - 成功解析JSON，提取 13 条记录
+2025-10-12 14:20:19,718 - INFO - 成功插入 13 条分析结果
+2025-10-12 14:20:19,719 - INFO - 视频 I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis 分析完成，共 13 条结果
+2025-10-12 14:20:50,054 - INFO - 开始分析视频: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 14:20:50,054 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:20:56,660 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:20:56,662 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:21:56,807 - INFO - 开始分析视频: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 14:21:56,810 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:22:02,304 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:22:02,304 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:24:02,444 - INFO - 开始分析视频: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 14:24:02,447 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:24:42,356 - INFO - 视频分析完成
+2025-10-12 14:24:42,358 - INFO - 成功解析JSON，提取 11 条记录
+2025-10-12 14:24:43,318 - INFO - 成功插入 11 条分析结果
+2025-10-12 14:24:43,319 - INFO - 视频 Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS 分析完成，共 11 条结果
+2025-10-12 14:25:13,844 - INFO - 开始分析视频: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:25:13,846 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:25:20,037 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:25:20,038 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:26:20,180 - INFO - 开始分析视频: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:26:20,181 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:26:25,257 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:26:25,257 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:28:25,380 - INFO - 开始分析视频: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:28:25,383 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:28:30,649 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:28:30,649 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:28:30,649 - WARNING - 视频 Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:28:30,650 - INFO - 开始分析视频: Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL
+2025-10-12 14:28:30,650 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:29:19,552 - INFO - 视频分析完成
+2025-10-12 14:29:19,554 - INFO - 成功解析JSON，提取 6 条记录
+2025-10-12 14:29:20,262 - INFO - 成功插入 6 条分析结果
+2025-10-12 14:29:20,263 - INFO - 视频 Is Alphabet One of the Best Stocks to Buy Now? | GOOG Stock Analysis | GOOGL Stock | $GOOG, $GOOGL 分析完成，共 6 条结果
+2025-10-12 14:29:50,603 - INFO - 视频 Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading 已分析过，跳过
+2025-10-12 14:29:50,657 - INFO - 视频 Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks 已分析过，跳过
+2025-10-12 14:29:50,711 - INFO - 视频 Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news 已分析过，跳过
+2025-10-12 14:29:50,769 - INFO - 视频 Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai 已分析过，跳过
+2025-10-12 14:29:50,823 - INFO - 视频 Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest 已分析过，跳过
+2025-10-12 14:29:50,877 - INFO - 视频 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks 已分析过，跳过
+2025-10-12 14:29:50,931 - INFO - 视频 Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai 已分析过，跳过
+2025-10-12 14:29:50,984 - INFO - 视频 You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai 已分析过，跳过
+2025-10-12 14:29:51,039 - INFO - 视频 Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis 已分析过，跳过
+2025-10-12 14:29:51,094 - INFO - 视频 Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock 已分析过，跳过
+2025-10-12 14:29:51,147 - INFO - 视频 What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL 已分析过，跳过
+2025-10-12 14:29:51,199 - INFO - 视频 Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis 已分析过，跳过
+2025-10-12 14:29:51,253 - INFO - 视频 This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks 已分析过，跳过
+2025-10-12 14:29:51,307 - INFO - 视频 What's Going on With Rubrik Stock? | RBRK Stock Analysis 已分析过，跳过
+2025-10-12 14:29:51,360 - INFO - 视频 My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL 已分析过，跳过
+2025-10-12 14:29:51,415 - INFO - 视频 Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA 已分析过，跳过
+2025-10-12 14:29:51,469 - INFO - 视频 Are We in a Stock Market Bubble That's About to Crash? 已分析过，跳过
+2025-10-12 14:29:51,522 - INFO - 视频 I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis 已分析过，跳过
+2025-10-12 14:29:51,575 - INFO - 视频 AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai 已分析过，跳过
+2025-10-12 14:29:51,631 - INFO - 视频 Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news 已分析过，跳过
+2025-10-12 14:29:51,685 - INFO - 视频 Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading 已分析过，跳过
+2025-10-12 14:29:51,744 - INFO - 视频 This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update! 已分析过，跳过
+2025-10-12 14:29:51,798 - INFO - 视频 Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst 已分析过，跳过
+2025-10-12 14:29:51,851 - INFO - 视频 Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock 已分析过，跳过
+2025-10-12 14:29:51,911 - INFO - 视频 What's Going on With Figma Stock? | FIG Stock Analysis | $FIG 已分析过，跳过
+2025-10-12 14:29:51,964 - INFO - 视频 Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon 已分析过，跳过
+2025-10-12 14:29:52,018 - INFO - 视频 Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest 已分析过，跳过
+2025-10-12 14:29:52,073 - INFO - 视频 Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks 已分析过，跳过
+2025-10-12 14:29:52,126 - INFO - 视频 Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis 已分析过，跳过
+2025-10-12 14:29:52,179 - INFO - 视频 Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL 已分析过，跳过
+2025-10-12 14:29:52,232 - INFO - 视频 Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST | 已分析过，跳过
+2025-10-12 14:29:52,291 - INFO - 视频 Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV 已分析过，跳过
+2025-10-12 14:29:52,345 - INFO - 视频 Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis 已分析过，跳过
+2025-10-12 14:29:52,398 - INFO - 视频 Serve Robotics Stock Investors Must Watch! | #stocks #stockmarket #crypto #trading #investing #news 已分析过，跳过
+2025-10-12 14:29:52,452 - INFO - 视频 Semiconductor Stock Analysis: Applied Materials Stock Analysis | #amat #stocks #semiconductorstocks 已分析过，跳过
+2025-10-12 14:29:52,453 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 44/44 个视频
+2025-10-12 14:29:53,514 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-10-12 14:29:53,515 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-10-12 14:29:53,515 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-12 14:29:56,399 - INFO - 找到 50 个视频
+2025-10-12 14:29:56,400 - INFO - 获取视频: Should You Sell Now? Here's What the Charts Are Saying
+2025-10-12 14:29:56,400 - INFO - 获取视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:29:56,401 - INFO - 获取视频: Momentum Trading Secrets Revealed | 10 Stocks You Must Watch!
+2025-10-12 14:29:56,401 - INFO - 过滤后取 3 个最新视频
+2025-10-12 14:29:56,586 - INFO - 视频 https://www.youtube.com/watch?v=ScEu0Ap1n3k 已存在，跳过视频信息存储
+2025-10-12 14:29:56,590 - INFO - 视频已存储到数据库: Should You Sell Now? Here's What the Charts Are Saying
+2025-10-12 14:29:56,605 - INFO - 视频 https://www.youtube.com/watch?v=CnCmaoL5gRY 已存在，跳过视频信息存储
+2025-10-12 14:29:56,606 - INFO - 视频已存储到数据库: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:29:56,621 - INFO - 视频 https://www.youtube.com/watch?v=5uG7WuDGFQI 已存在，跳过视频信息存储
+2025-10-12 14:29:56,622 - INFO - 视频已存储到数据库: Momentum Trading Secrets Revealed | 10 Stocks You Must Watch!
+2025-10-12 14:29:56,622 - INFO - 频道 @StockChartsTV 找到 3 个视频
+2025-10-12 14:29:56,701 - INFO - 视频 Should You Sell Now? Here's What the Charts Are Saying 已分析过，跳过
+2025-10-12 14:29:56,757 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:29:56,757 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:30:39,730 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:30:39,733 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:31:39,878 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:31:39,880 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:31:48,442 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:31:48,442 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:33:48,522 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:33:48,524 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:33:57,260 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:33:57,260 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:33:57,261 - WARNING - 视频 Tech Stocks Are Leading Again — But For How Long? 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:33:57,261 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:33:57,262 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:34:04,927 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:34:04,928 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:35:05,051 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:35:05,053 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:35:14,365 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:35:14,365 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:37:14,506 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:37:14,508 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:37:22,168 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:37:22,168 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:37:22,168 - WARNING - 视频 Tech Stocks Are Leading Again — But For How Long? 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:37:22,169 - INFO - 开始分析视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 14:37:22,169 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:38:17,775 - INFO - 视频分析完成
+2025-10-12 14:38:17,778 - INFO - 成功解析JSON，提取 26 条记录
+2025-10-12 14:38:19,531 - INFO - 成功插入 26 条分析结果
+2025-10-12 14:38:19,532 - INFO - 视频 Tech Stocks Are Leading Again — But For How Long? 分析完成，共 26 条结果
+2025-10-12 14:38:50,073 - INFO - 视频 Momentum Trading Secrets Revealed | 10 Stocks You Must Watch! 已分析过，跳过
+2025-10-12 14:38:50,074 - INFO - 频道 @StockChartsTV 成功分析 3/3 个视频
+2025-10-12 14:38:51,190 - INFO - 处理频道: @claytrader (15/19)
+2025-10-12 14:38:51,191 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-10-12 14:38:51,192 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-12 14:38:53,504 - INFO - 找到 50 个视频
+2025-10-12 14:38:53,506 - INFO - 过滤后取 0 个最新视频
+2025-10-12 14:38:53,507 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-10-12 14:38:54,545 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-10-12 14:38:54,546 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-10-12 14:38:54,547 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-12 14:38:56,032 - INFO - 找到 50 个视频
+2025-10-12 14:38:56,033 - INFO - 获取视频: How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains.
+2025-10-12 14:38:56,033 - INFO - 获取视频: Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today
+2025-10-12 14:38:56,033 - INFO - 获取视频: Should You Take Profits In Your Winners Or Hold For Bigger Gains?
+2025-10-12 14:38:56,033 - INFO - 获取视频: Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD
+2025-10-12 14:38:56,033 - INFO - 获取视频: Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today
+2025-10-12 14:38:56,033 - INFO - 获取视频: Here are five top stocks to add to your watchlist today.
+2025-10-12 14:38:56,034 - INFO - 过滤后取 6 个最新视频
+2025-10-12 14:38:56,284 - INFO - 视频 https://www.youtube.com/watch?v=EuJseSPRh4c 已存在，跳过视频信息存储
+2025-10-12 14:38:56,287 - INFO - 视频已存储到数据库: How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains.
+2025-10-12 14:38:56,303 - INFO - 视频 https://www.youtube.com/watch?v=SU4GZJnZc6Y 已存在，跳过视频信息存储
+2025-10-12 14:38:56,308 - INFO - 视频已存储到数据库: Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today
+2025-10-12 14:38:56,324 - INFO - 视频 https://www.youtube.com/watch?v=1IvfmcB08No 已存在，跳过视频信息存储
+2025-10-12 14:38:56,325 - INFO - 视频已存储到数据库: Should You Take Profits In Your Winners Or Hold For Bigger Gains?
+2025-10-12 14:38:56,343 - INFO - 视频 https://www.youtube.com/watch?v=JTDwT073uR4 已存在，跳过视频信息存储
+2025-10-12 14:38:56,344 - INFO - 视频已存储到数据库: Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD
+2025-10-12 14:38:56,358 - INFO - 视频 https://www.youtube.com/watch?v=atGChxpxLo4 已存在，跳过视频信息存储
+2025-10-12 14:38:56,359 - INFO - 视频已存储到数据库: Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today
+2025-10-12 14:38:56,374 - INFO - 视频 https://www.youtube.com/watch?v=68yl8LIkvps 已存在，跳过视频信息存储
+2025-10-12 14:38:56,378 - INFO - 视频已存储到数据库: Here are five top stocks to add to your watchlist today.
+2025-10-12 14:38:56,378 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-10-12 14:38:56,524 - INFO - 视频 How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains. 已分析过，跳过
+2025-10-12 14:38:56,580 - INFO - 视频 Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today 已分析过，跳过
+2025-10-12 14:38:56,638 - INFO - 视频 Should You Take Profits In Your Winners Or Hold For Bigger Gains? 已分析过，跳过
+2025-10-12 14:38:56,696 - INFO - 视频 Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD 已分析过，跳过
+2025-10-12 14:38:56,753 - INFO - 视频 Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today 已分析过，跳过
+2025-10-12 14:38:56,810 - INFO - 视频 Here are five top stocks to add to your watchlist today. 已分析过，跳过
+2025-10-12 14:38:56,811 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-10-12 14:38:57,923 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-10-12 14:38:57,925 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-10-12 14:38:57,925 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-12 14:38:58,811 - INFO - 找到 50 个视频
+2025-10-12 14:38:58,811 - INFO - 获取视频: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 14:38:58,811 - INFO - 获取视频: Did We Just End Crypto Winter in One Day?!🚨
+2025-10-12 14:38:58,811 - INFO - 获取视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:38:58,812 - INFO - 获取视频: Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀
+2025-10-12 14:38:58,812 - INFO - 获取视频: PayPal’s Checkmate Move Is In Play ♟️
+2025-10-12 14:38:58,812 - INFO - 获取视频: Pepsi’s Breakout Is Just Getting Started! 🥤
+2025-10-12 14:38:58,812 - INFO - 获取视频: Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT
+2025-10-12 14:38:58,812 - INFO - 获取视频: Bull Didn’t Wait — And That’s the Problem 📉
+2025-10-12 14:38:58,812 - INFO - 获取视频: Time to Watch Pepsi Closely! 👀
+2025-10-12 14:38:58,813 - INFO - 过滤后取 9 个最新视频
+2025-10-12 14:38:58,829 - INFO - 视频已存储到数据库: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 14:38:58,847 - INFO - 视频已存储到数据库: Did We Just End Crypto Winter in One Day?!🚨
+2025-10-12 14:38:58,860 - INFO - 视频 https://www.youtube.com/watch?v=n8h-FjdRgGI 已存在，跳过视频信息存储
+2025-10-12 14:38:58,862 - INFO - 视频已存储到数据库: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:38:58,874 - INFO - 视频 https://www.youtube.com/watch?v=1qR8yg0xITE 已存在，跳过视频信息存储
+2025-10-12 14:38:58,875 - INFO - 视频已存储到数据库: Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀
+2025-10-12 14:38:58,888 - INFO - 视频 https://www.youtube.com/watch?v=H8z_CQop_LU 已存在，跳过视频信息存储
+2025-10-12 14:38:58,889 - INFO - 视频已存储到数据库: PayPal’s Checkmate Move Is In Play ♟️
+2025-10-12 14:38:58,901 - INFO - 视频 https://www.youtube.com/watch?v=SZT7e-fAMEs 已存在，跳过视频信息存储
+2025-10-12 14:38:58,903 - INFO - 视频已存储到数据库: Pepsi’s Breakout Is Just Getting Started! 🥤
+2025-10-12 14:38:58,916 - INFO - 视频 https://www.youtube.com/watch?v=OKVPMD4lfZM 已存在，跳过视频信息存储
+2025-10-12 14:38:58,919 - INFO - 视频已存储到数据库: Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT
+2025-10-12 14:38:58,931 - INFO - 视频 https://www.youtube.com/watch?v=j53orT53JpE 已存在，跳过视频信息存储
+2025-10-12 14:38:58,932 - INFO - 视频已存储到数据库: Bull Didn’t Wait — And That’s the Problem 📉
+2025-10-12 14:38:58,944 - INFO - 视频 https://www.youtube.com/watch?v=7Motv1IfYbY 已存在，跳过视频信息存储
+2025-10-12 14:38:58,945 - INFO - 视频已存储到数据库: Time to Watch Pepsi Closely! 👀
+2025-10-12 14:38:58,945 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-10-12 14:38:59,001 - INFO - 开始分析视频: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 14:38:59,002 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:39:00,028 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 19.581172ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}
+2025-10-12 14:39:00,028 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 19.581172ms.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '0s'}]}}, 60.0秒后重试
+2025-10-12 14:40:00,166 - INFO - 开始分析视频: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 14:40:00,168 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:40:42,963 - INFO - 视频分析完成
+2025-10-12 14:40:42,965 - INFO - 成功解析JSON，提取 4 条记录
+2025-10-12 14:40:43,530 - INFO - 成功插入 4 条分析结果
+2025-10-12 14:40:43,531 - INFO - 视频 2 Stocks I’m Loading Up for 2026-2027…🚘💸 分析完成，共 4 条结果
+2025-10-12 14:41:14,098 - INFO - 开始分析视频: Did We Just End Crypto Winter in One Day?!🚨
+2025-10-12 14:41:14,099 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:42:18,626 - INFO - 视频分析完成
+2025-10-12 14:42:18,628 - INFO - 成功解析JSON，提取 5 条记录
+2025-10-12 14:42:19,258 - INFO - 成功插入 5 条分析结果
+2025-10-12 14:42:19,261 - INFO - 视频 Did We Just End Crypto Winter in One Day?!🚨 分析完成，共 5 条结果
+2025-10-12 14:42:49,759 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:42:49,760 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:43:24,029 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:43:24,032 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:44:24,178 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:44:24,181 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:44:47,715 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:44:47,716 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:46:47,842 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:46:47,844 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:47:13,542 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:47:13,544 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:47:13,544 - WARNING - 视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:47:13,545 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:47:13,545 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:47:35,720 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:47:35,721 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:48:35,737 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:48:35,739 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:48:58,139 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:48:58,141 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:50:58,285 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:50:58,287 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:51:21,684 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:51:21,684 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:51:21,684 - WARNING - 视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:51:21,685 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:51:21,685 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:51:42,981 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:51:42,982 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 14:52:43,011 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:52:43,014 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:53:12,516 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:53:12,517 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 14:55:12,657 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 14:55:12,659 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:55:36,730 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:55:36,731 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:55:36,732 - ERROR - 处理视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:55:37,137 - INFO - 视频 Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀 已分析过，跳过
+2025-10-12 14:55:37,192 - INFO - 视频 PayPal’s Checkmate Move Is In Play ♟️ 已分析过，跳过
+2025-10-12 14:55:37,246 - INFO - 视频 Pepsi’s Breakout Is Just Getting Started! 🥤 已分析过，跳过
+2025-10-12 14:55:37,304 - INFO - 视频 Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT 已分析过，跳过
+2025-10-12 14:55:37,358 - INFO - 视频 Bull Didn’t Wait — And That’s the Problem 📉 已分析过，跳过
+2025-10-12 14:55:37,417 - INFO - 视频 Time to Watch Pepsi Closely! 👀 已分析过，跳过
+2025-10-12 14:55:37,417 - INFO - 频道 @StockswithJosh 成功分析 8/9 个视频
+2025-10-12 14:55:38,565 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-10-12 14:55:38,566 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-10-12 14:55:38,567 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-12 14:55:39,885 - INFO - 找到 50 个视频
+2025-10-12 14:55:39,886 - INFO - 获取视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:55:39,887 - INFO - 过滤后取 1 个最新视频
+2025-10-12 14:55:39,963 - INFO - 视频已存储到数据库: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:55:39,963 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-10-12 14:55:40,023 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:55:40,023 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:55:41,138 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 18.679444365s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}
+2025-10-12 14:55:41,139 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 18.679444365s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '18s'}]}}, 60.0秒后重试
+2025-10-12 14:56:41,266 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:56:41,268 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:56:42,238 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 17.640054791s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}
+2025-10-12 14:56:42,238 - WARNING - 第 2 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 17.640054791s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '17s'}]}}, 120.0秒后重试
+2025-10-12 14:58:42,287 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:58:42,290 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:59:12,684 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:59:12,686 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:59:12,686 - WARNING - 视频 Market Dip: 3 Stocks HIGH on My Watchlist 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 14:59:12,686 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 14:59:12,687 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 14:59:13,756 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 46.043660573s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '46s'}]}}
+2025-10-12 14:59:13,756 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 250\nPlease retry in 46.043660573s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_requests', 'quotaId': 'GenerateRequestsPerDayPerProjectPerModel-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '46s'}]}}, 60.0秒后重试
+2025-10-12 15:00:13,897 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 15:00:13,899 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 15:01:13,935 - INFO - 视频分析完成
+2025-10-12 15:01:13,941 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=i-uuJ8HyXkk",
+        "blogger_name": "@MarkRoussinCPA",
+        "video_date": "2025-10-11 10:30:35",
+        "news_event": "2025年9月市场表现，收
+2025-10-12 15:01:13,941 - WARNING - 视频 Market Dip: 3 Stocks HIGH on My Watchlist JSON解析失败，第 2 次尝试，准备重新分析
+2025-10-12 15:01:13,941 - INFO - 开始分析视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 15:01:13,942 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 15:01:42,257 - INFO - 视频分析完成
+2025-10-12 15:01:42,259 - INFO - 成功解析JSON，提取 4 条记录
+2025-10-12 15:01:42,840 - INFO - 成功插入 4 条分析结果
+2025-10-12 15:01:42,840 - INFO - 视频 Market Dip: 3 Stocks HIGH on My Watchlist 分析完成，共 4 条结果
+2025-10-12 15:02:12,964 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-10-12 15:02:14,109 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-10-12 15:02:14,113 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-10-12 15:02:14,114 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-12 15:02:15,712 - INFO - 找到 50 个视频
+2025-10-12 15:02:15,713 - INFO - 获取视频: How to Collect Double Dividends for Life!
+2025-10-12 15:02:15,714 - INFO - 获取视频: $20 Every Week into the S&P 500 ETF (Epic)
+2025-10-12 15:02:15,714 - INFO - 获取视频: Should You Invest in Index Funds or Index ETF's?
+2025-10-12 15:02:15,715 - INFO - 过滤后取 3 个最新视频
+2025-10-12 15:02:16,023 - INFO - 视频 https://www.youtube.com/watch?v=TloaD-HGnzU 已存在，跳过视频信息存储
+2025-10-12 15:02:16,024 - INFO - 视频已存储到数据库: How to Collect Double Dividends for Life!
+2025-10-12 15:02:16,038 - INFO - 视频 https://www.youtube.com/watch?v=HO2OOtAvfS0 已存在，跳过视频信息存储
+2025-10-12 15:02:16,038 - INFO - 视频已存储到数据库: $20 Every Week into the S&P 500 ETF (Epic)
+2025-10-12 15:02:16,052 - INFO - 视频 https://www.youtube.com/watch?v=fVVDFNOgPEI 已存在，跳过视频信息存储
+2025-10-12 15:02:16,052 - INFO - 视频已存储到数据库: Should You Invest in Index Funds or Index ETF's?
+2025-10-12 15:02:16,052 - INFO - 频道 @AverageJoeInvestor 找到 3 个视频
+2025-10-12 15:02:16,289 - INFO - 视频 How to Collect Double Dividends for Life! 已分析过，跳过
+2025-10-12 15:02:16,342 - INFO - 视频 $20 Every Week into the S&P 500 ETF (Epic) 已分析过，跳过
+2025-10-12 15:02:16,401 - INFO - 视频 Should You Invest in Index Funds or Index ETF's? 已分析过，跳过
+2025-10-12 15:02:16,402 - INFO - 频道 @AverageJoeInvestor 成功分析 3/3 个视频
+2025-10-12 15:02:17,525 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-10-12 15:02:17,526 - INFO - YouTube视频分析完成
+2025-10-12 15:02:17,526 - INFO - 跳过主分析和结果报告生成
+2025-10-12 15:02:17,526 - INFO - 每日自动分析流程完成！
+2025-10-12 16:00:03,568 - INFO - 开始每日自动分析流程
+2025-10-12 16:00:03,778 - INFO - 今日 (2025-10-12) 不是交易日，自动跳过主分析和飞书通知
+2025-10-12 16:00:03,781 - INFO - 步骤1: 开始YouTube视频分析...
+2025-10-12 16:00:03,788 - INFO - 数据库表初始化完成
+2025-10-12 16:00:03,791 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-10-12 16:00:03,797 - INFO - YouTube服务初始化成功
+2025-10-12 16:00:03,798 - INFO - Gemini客户端初始化成功
+2025-10-12 16:00:03,798 - INFO - YouTube Pipeline 初始化成功
+2025-10-12 16:00:04,004 - INFO - 开始分析时间范围: 2025-10-10 00:00:00 到 2025-10-12 04:00:00
+2025-10-12 16:00:04,005 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-10-12 16:00:04,007 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-10-12 16:00:04,007 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-12 16:00:09,036 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-12 16:00:09,036 - WARNING - 第 1 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-12 16:00:19,176 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-12 16:00:24,187 - ERROR - 获取最新视频时发生错误: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-12 16:00:24,187 - WARNING - 第 2 次尝试失败: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1006)
+2025-10-12 16:00:44,335 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-10-12 16:00:46,005 - INFO - 找到 50 个视频
+2025-10-12 16:00:46,005 - INFO - 获取视频: 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10)
+2025-10-12 16:00:46,006 - INFO - 获取视频: 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09)
+2025-10-12 16:00:46,007 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:00:46,330 - INFO - 视频 https://www.youtube.com/watch?v=t5KeJOfhN-Q 已存在，跳过视频信息存储
+2025-10-12 16:00:46,331 - INFO - 视频已存储到数据库: 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10)
+2025-10-12 16:00:46,352 - INFO - 视频 https://www.youtube.com/watch?v=KzeHJOynFt4 已存在，跳过视频信息存储
+2025-10-12 16:00:46,353 - INFO - 视频已存储到数据库: 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09)
+2025-10-12 16:00:46,353 - INFO - 频道 @NaNaShuoMeiGu 找到 2 个视频
+2025-10-12 16:00:46,572 - INFO - 视频 川普满仓做空了吗 😭?! NaNa说美股(2025.10.10) 已分析过，跳过
+2025-10-12 16:00:46,629 - INFO - 视频 谷哥: 把亚麻拉下去狗头铡伺候！NaNa说美股(2025.10.09) 已分析过，跳过
+2025-10-12 16:00:46,629 - INFO - 频道 @NaNaShuoMeiGu 成功分析 2/2 个视频
+2025-10-12 16:00:47,695 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-10-12 16:00:47,697 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-10-12 16:00:47,698 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-10-12 16:00:48,268 - INFO - 找到 50 个视频
+2025-10-12 16:00:48,269 - INFO - 获取视频: 美股今天暴跌的原因原来是这个！
+2025-10-12 16:00:48,270 - INFO - 过滤后取 1 个最新视频
+2025-10-12 16:00:48,289 - INFO - 视频 https://www.youtube.com/watch?v=XluQWZS_DwE 已存在，跳过视频信息存储
+2025-10-12 16:00:48,290 - INFO - 视频已存储到数据库: 美股今天暴跌的原因原来是这个！
+2025-10-12 16:00:48,290 - INFO - 频道 @SUNNYFINANCE 找到 1 个视频
+2025-10-12 16:00:48,343 - INFO - 视频 美股今天暴跌的原因原来是这个！ 已分析过，跳过
+2025-10-12 16:00:48,343 - INFO - 频道 @SUNNYFINANCE 成功分析 1/1 个视频
+2025-10-12 16:00:49,489 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-10-12 16:00:49,491 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-10-12 16:00:49,491 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-10-12 16:00:50,028 - INFO - 找到 50 个视频
+2025-10-12 16:00:50,029 - INFO - 获取视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:00:50,029 - INFO - 获取视频: 美股大机会解读：重点关注这几个美股！
+2025-10-12 16:00:50,030 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:00:50,048 - INFO - 视频 https://www.youtube.com/watch?v=I6RhFk_D5Eo 已存在，跳过视频信息存储
+2025-10-12 16:00:50,048 - INFO - 视频已存储到数据库: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:00:50,062 - INFO - 视频 https://www.youtube.com/watch?v=NwJt9stF92I 已存在，跳过视频信息存储
+2025-10-12 16:00:50,062 - INFO - 视频已存储到数据库: 美股大机会解读：重点关注这几个美股！
+2025-10-12 16:00:50,062 - INFO - 频道 @David_analyze_stock 找到 2 个视频
+2025-10-12 16:00:50,121 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:00:50,122 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:01:00,711 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:01:00,712 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:02:00,857 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:02:00,860 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:02:10,170 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:02:10,170 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:04:10,288 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:04:10,291 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:04:17,996 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:04:17,997 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:04:17,997 - WARNING - 视频 其他美股都在跌，但是这些美股还在涨！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:04:17,998 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:04:17,998 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:04:25,910 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:04:25,910 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:05:26,031 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:05:26,032 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:05:34,694 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:05:34,695 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:07:34,838 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:07:34,842 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:07:42,381 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:07:42,382 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:07:42,382 - WARNING - 视频 其他美股都在跌，但是这些美股还在涨！ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:07:42,383 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:07:42,383 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:07:51,802 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:07:51,804 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:08:52,048 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:08:52,052 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:09:01,534 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:09:01,536 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:11:01,670 - INFO - 开始分析视频: 其他美股都在跌，但是这些美股还在涨！
+2025-10-12 16:11:01,672 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:11:09,912 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:11:09,914 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:11:09,914 - ERROR - 处理视频 其他美股都在跌，但是这些美股还在涨！ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:11:10,356 - INFO - 视频 美股大机会解读：重点关注这几个美股！ 已分析过，跳过
+2025-10-12 16:11:10,357 - INFO - 频道 @David_analyze_stock 成功分析 1/2 个视频
+2025-10-12 16:11:11,492 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-10-12 16:11:11,495 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-10-12 16:11:11,495 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-10-12 16:11:12,597 - INFO - 找到 50 个视频
+2025-10-12 16:11:12,599 - INFO - 获取视频: 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！
+2025-10-12 16:11:12,599 - INFO - 获取视频: 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！
+2025-10-12 16:11:12,600 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:11:12,674 - INFO - 视频 https://www.youtube.com/watch?v=sNVJ-672Ytg 已存在，跳过视频信息存储
+2025-10-12 16:11:12,675 - INFO - 视频已存储到数据库: 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！
+2025-10-12 16:11:12,694 - INFO - 视频 https://www.youtube.com/watch?v=8_F_MDLEAog 已存在，跳过视频信息存储
+2025-10-12 16:11:12,695 - INFO - 视频已存储到数据库: 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！
+2025-10-12 16:11:12,695 - INFO - 频道 @RhinoFinance 找到 2 个视频
+2025-10-12 16:11:12,752 - INFO - 视频 美股 四月噩梦？TACO星期……？大盘、半导体、权重点位！计划内减仓GOOG！ 已分析过，跳过
+2025-10-12 16:11:12,805 - INFO - 视频 美股 首个ETP三倍做空AMD强制清盘！NVDA获新销售许可！一张图看懂AI资本支出，标普被高估了吗？前瞻交易点位！DAL财报，等一个突破！ 已分析过，跳过
+2025-10-12 16:11:12,805 - INFO - 频道 @RhinoFinance 成功分析 2/2 个视频
+2025-10-12 16:11:13,827 - INFO - 处理频道: @美股研究社 (5/19)
+2025-10-12 16:11:13,830 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-10-12 16:11:13,830 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-10-12 16:11:14,910 - INFO - 找到 50 个视频
+2025-10-12 16:11:14,911 - INFO - 获取视频: 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！
+2025-10-12 16:11:14,912 - INFO - 过滤后取 1 个最新视频
+2025-10-12 16:11:14,933 - INFO - 视频 https://www.youtube.com/watch?v=JAr-417Zctc 已存在，跳过视频信息存储
+2025-10-12 16:11:14,934 - INFO - 视频已存储到数据库: 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！
+2025-10-12 16:11:14,934 - INFO - 频道 @美股研究社 找到 1 个视频
+2025-10-12 16:11:14,988 - INFO - 视频 超级七巨头开始明显分化，美元指数突破关键阻力位，一轮回调似乎已不可避免！ 已分析过，跳过
+2025-10-12 16:11:14,989 - INFO - 频道 @美股研究社 成功分析 1/1 个视频
+2025-10-12 16:11:16,125 - INFO - 处理频道: @TradesMax (6/19)
+2025-10-12 16:11:16,127 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-10-12 16:11:16,127 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-10-12 16:11:16,694 - INFO - 找到 50 个视频
+2025-10-12 16:11:16,696 - INFO - 过滤后取 0 个最新视频
+2025-10-12 16:11:16,696 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-10-12 16:11:17,846 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-10-12 16:11:17,849 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-10-12 16:11:17,849 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-10-12 16:11:18,347 - INFO - 找到 50 个视频
+2025-10-12 16:11:18,348 - INFO - 获取视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:11:18,348 - INFO - 获取视频: 2支牛股，近期回调，可以买入
+2025-10-12 16:11:18,349 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:11:18,420 - INFO - 视频 https://www.youtube.com/watch?v=qT1hSKu1ORU 已存在，跳过视频信息存储
+2025-10-12 16:11:18,421 - INFO - 视频已存储到数据库: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:11:18,440 - INFO - 视频 https://www.youtube.com/watch?v=cQWlxo1Wa4g 已存在，跳过视频信息存储
+2025-10-12 16:11:18,441 - INFO - 视频已存储到数据库: 2支牛股，近期回调，可以买入
+2025-10-12 16:11:18,441 - INFO - 频道 @老李玩钱 找到 2 个视频
+2025-10-12 16:11:18,517 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:11:18,517 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:11:40,353 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:11:40,355 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:12:40,465 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:12:40,467 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:13:04,919 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:13:04,921 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:15:05,011 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:15:05,015 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:15:26,964 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:15:26,965 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:15:26,965 - WARNING - 视频 美股跳水，血亏$9000！接下来何去何从？ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:15:26,966 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:15:26,966 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:15:48,980 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:15:48,981 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:16:49,120 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:16:49,121 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:17:11,309 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:17:11,310 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:19:11,444 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:19:11,446 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:19:34,668 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:19:34,669 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:19:34,669 - WARNING - 视频 美股跳水，血亏$9000！接下来何去何从？ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:19:34,670 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:19:34,670 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:19:48,492 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:19:48,493 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:20:48,638 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:20:48,639 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:21:08,569 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:21:08,570 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:23:08,713 - INFO - 开始分析视频: 美股跳水，血亏$9000！接下来何去何从？
+2025-10-12 16:23:08,714 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:23:32,965 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:23:32,966 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:23:32,966 - ERROR - 处理视频 美股跳水，血亏$9000！接下来何去何从？ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:23:33,398 - INFO - 视频 2支牛股，近期回调，可以买入 已分析过，跳过
+2025-10-12 16:23:33,399 - INFO - 频道 @老李玩钱 成功分析 1/2 个视频
+2025-10-12 16:23:34,548 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-10-12 16:23:34,550 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-10-12 16:23:34,550 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-10-12 16:23:36,735 - INFO - 找到 50 个视频
+2025-10-12 16:23:36,736 - INFO - 获取视频: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 16:23:36,737 - INFO - 过滤后取 1 个最新视频
+2025-10-12 16:23:36,812 - INFO - 视频 https://www.youtube.com/watch?v=7d1r_fiMMRA 已存在，跳过视频信息存储
+2025-10-12 16:23:36,813 - INFO - 视频已存储到数据库: 关于创业，关于赚钱，关于个人成长的故事
+2025-10-12 16:23:36,813 - INFO - 频道 @MeiTouJun 找到 1 个视频
+2025-10-12 16:23:36,875 - INFO - 视频 关于创业，关于赚钱，关于个人成长的故事 已分析过，跳过
+2025-10-12 16:23:36,876 - INFO - 频道 @MeiTouJun 成功分析 1/1 个视频
+2025-10-12 16:23:38,025 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-10-12 16:23:38,027 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-10-12 16:23:38,028 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-10-12 16:23:38,497 - INFO - 找到 50 个视频
+2025-10-12 16:23:38,497 - INFO - 获取视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:23:38,498 - INFO - 获取视频: 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？
+2025-10-12 16:23:38,499 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:23:38,517 - INFO - 视频 https://www.youtube.com/watch?v=9iRysdU_hBc 已存在，跳过视频信息存储
+2025-10-12 16:23:38,519 - INFO - 视频已存储到数据库: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:23:38,534 - INFO - 视频 https://www.youtube.com/watch?v=51b3ebDu-r8 已存在，跳过视频信息存储
+2025-10-12 16:23:38,535 - INFO - 视频已存储到数据库: 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？
+2025-10-12 16:23:38,535 - INFO - 频道 @MeiTouNews 找到 2 个视频
+2025-10-12 16:23:38,589 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:23:38,590 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:23:47,289 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:23:47,290 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:24:47,565 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:24:47,567 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:24:54,586 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:24:54,587 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:26:54,701 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:26:54,702 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:27:03,502 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:27:03,502 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:27:03,502 - WARNING - 视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:27:03,503 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:27:03,503 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:27:09,551 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:27:09,552 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:28:09,625 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:28:09,626 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:28:17,341 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:28:17,341 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:30:17,503 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:30:17,510 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:30:23,351 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:30:23,351 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:30:23,351 - WARNING - 视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:30:23,352 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:30:23,353 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:30:29,254 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:30:29,257 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:31:29,407 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:31:29,409 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:31:36,865 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:31:36,865 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:33:37,008 - INFO - 开始分析视频: 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？
+2025-10-12 16:33:37,012 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:33:43,468 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:33:43,469 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:33:43,469 - ERROR - 处理视频 美国反制！中美关系风云突变！股市惨烈，风暴将至？美国经济到底有没有韧性？在这个节骨眼下，很快就会被验证了！Figure机器人惊艳！家中要添保姆了吗？大摩相信光？给出了什么投资建议？ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:33:43,967 - INFO - 视频 鲍威尔鸽了？高盛模型显示该买了！投行下周财报该买谁？百事达美谁引领经济？谷歌进军企业级AI应用！中国大招硬控美国？ 已分析过，跳过
+2025-10-12 16:33:43,968 - INFO - 频道 @MeiTouNews 成功分析 1/2 个视频
+2025-10-12 16:33:45,118 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-10-12 16:33:45,121 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-10-12 16:33:45,121 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-10-12 16:33:46,350 - INFO - 找到 50 个视频
+2025-10-12 16:33:46,352 - INFO - 获取视频: These 10 Companies Are 40% of the S&P 500
+2025-10-12 16:33:46,352 - INFO - 获取视频: This Index Fund Costs $0
+2025-10-12 16:33:46,352 - INFO - 获取视频: 90% of Day Traders LOSE MONEY
+2025-10-12 16:33:46,353 - INFO - 过滤后取 3 个最新视频
+2025-10-12 16:33:46,436 - INFO - 视频 https://www.youtube.com/watch?v=g5L7pH62bXs 已存在，跳过视频信息存储
+2025-10-12 16:33:46,438 - INFO - 视频已存储到数据库: These 10 Companies Are 40% of the S&P 500
+2025-10-12 16:33:46,456 - INFO - 视频 https://www.youtube.com/watch?v=2MoFqO1PtHQ 已存在，跳过视频信息存储
+2025-10-12 16:33:46,457 - INFO - 视频已存储到数据库: This Index Fund Costs $0
+2025-10-12 16:33:46,471 - INFO - 视频 https://www.youtube.com/watch?v=SUcrcybZzf4 已存在，跳过视频信息存储
+2025-10-12 16:33:46,471 - INFO - 视频已存储到数据库: 90% of Day Traders LOSE MONEY
+2025-10-12 16:33:46,471 - INFO - 频道 @GrahamStephan 找到 3 个视频
+2025-10-12 16:33:46,529 - INFO - 视频 These 10 Companies Are 40% of the S&P 500 已分析过，跳过
+2025-10-12 16:33:46,583 - INFO - 视频 This Index Fund Costs $0 已分析过，跳过
+2025-10-12 16:33:46,637 - INFO - 视频 90% of Day Traders LOSE MONEY 已分析过，跳过
+2025-10-12 16:33:46,637 - INFO - 频道 @GrahamStephan 成功分析 3/3 个视频
+2025-10-12 16:33:47,787 - INFO - 处理频道: @bellafinance (11/19)
+2025-10-12 16:33:47,789 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-10-12 16:33:47,789 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-10-12 16:33:48,420 - INFO - 找到 50 个视频
+2025-10-12 16:33:48,421 - INFO - 获取视频: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 16:33:48,421 - INFO - 获取视频: 美股突发黑天鹅？大跌背后： 到底发生了什么？
+2025-10-12 16:33:48,422 - INFO - 获取视频: 中国开始“上强度”了....！
+2025-10-12 16:33:48,423 - INFO - 过滤后取 3 个最新视频
+2025-10-12 16:33:48,442 - INFO - 视频 https://www.youtube.com/watch?v=1nJIiz5n3iY 已存在，跳过视频信息存储
+2025-10-12 16:33:48,442 - INFO - 视频已存储到数据库: 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！
+2025-10-12 16:33:48,456 - INFO - 视频 https://www.youtube.com/watch?v=6qIyKgZbSxc 已存在，跳过视频信息存储
+2025-10-12 16:33:48,457 - INFO - 视频已存储到数据库: 美股突发黑天鹅？大跌背后： 到底发生了什么？
+2025-10-12 16:33:48,470 - INFO - 视频 https://www.youtube.com/watch?v=zboozHd8jlE 已存在，跳过视频信息存储
+2025-10-12 16:33:48,470 - INFO - 视频已存储到数据库: 中国开始“上强度”了....！
+2025-10-12 16:33:48,470 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-10-12 16:33:48,525 - INFO - 视频 开弓没有回头箭...！决战时刻：懂王的战略底层逻辑...！ 已分析过，跳过
+2025-10-12 16:33:48,583 - INFO - 视频 美股突发黑天鹅？大跌背后： 到底发生了什么？ 已分析过，跳过
+2025-10-12 16:33:48,635 - INFO - 视频 中国开始“上强度”了....！ 已分析过，跳过
+2025-10-12 16:33:48,636 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-10-12 16:33:49,722 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-10-12 16:33:49,724 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-10-12 16:33:49,724 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-10-12 16:33:50,351 - INFO - 找到 50 个视频
+2025-10-12 16:33:50,352 - INFO - 获取视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:33:50,353 - INFO - 获取视频: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 16:33:50,354 - INFO - 过滤后取 2 个最新视频
+2025-10-12 16:33:50,432 - INFO - 视频 https://www.youtube.com/watch?v=gNMae39mUa4 已存在，跳过视频信息存储
+2025-10-12 16:33:50,433 - INFO - 视频已存储到数据库: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:33:50,452 - INFO - 视频 https://www.youtube.com/watch?v=9KEurqAVz_U 已存在，跳过视频信息存储
+2025-10-12 16:33:50,452 - INFO - 视频已存储到数据库: （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！
+2025-10-12 16:33:50,452 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-10-12 16:33:50,532 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:33:50,533 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:34:04,919 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:34:04,920 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:35:05,004 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:35:05,005 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:35:20,453 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:35:20,454 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:37:20,571 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:37:20,573 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:37:35,011 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:37:35,013 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:37:35,013 - WARNING - 视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:37:35,014 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:37:35,014 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:37:51,236 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:37:51,237 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:38:51,375 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:38:51,377 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:39:03,476 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:39:03,478 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:41:03,692 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:41:03,695 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:41:18,557 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:41:18,558 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:41:18,558 - WARNING - 视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:41:18,559 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:41:18,559 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:41:32,433 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:41:32,434 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:42:32,567 - INFO - 开始分析视频: 準備買入「一檔」股票：分享近期發現的有趣機會！
+2025-10-12 16:42:32,570 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:46:26,470 - INFO - 视频分析完成
+2025-10-12 16:46:26,475 - INFO - 成功解析JSON，提取 27 条记录
+2025-10-12 16:46:28,661 - INFO - 成功插入 27 条分析结果
+2025-10-12 16:46:28,661 - INFO - 视频 準備買入「一檔」股票：分享近期發現的有趣機會！ 分析完成，共 27 条结果
+2025-10-12 16:46:59,217 - INFO - 视频 （美股投資人必看）AI 合作將帶來「繁榮的假象」：歷史總是驚人地相似！ 已分析过，跳过
+2025-10-12 16:46:59,218 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-10-12 16:47:00,341 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-10-12 16:47:00,343 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-10-12 16:47:00,343 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-10-12 16:47:02,814 - INFO - 找到 50 个视频
+2025-10-12 16:47:02,815 - INFO - 获取视频: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 16:47:02,815 - INFO - 获取视频: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 16:47:02,815 - INFO - 获取视频: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 16:47:02,816 - INFO - 获取视频: Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai
+2025-10-12 16:47:02,816 - INFO - 获取视频: Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM
+2025-10-12 16:47:02,816 - INFO - 获取视频: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:02,816 - INFO - 获取视频: I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis
+2025-10-12 16:47:02,816 - INFO - 获取视频: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 16:47:02,816 - INFO - 获取视频: Should Investors Buy Alphabet Stock Now? | GOOG Stock Analysis | GOOG Stock | $GOOG, | $GOOGL
+2025-10-12 16:47:02,816 - INFO - 获取视频: Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading
+2025-10-12 16:47:02,817 - INFO - 获取视频: Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks
+2025-10-12 16:47:02,817 - INFO - 获取视频: Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news
+2025-10-12 16:47:02,817 - INFO - 获取视频: Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai
+2025-10-12 16:47:02,817 - INFO - 获取视频: Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest
+2025-10-12 16:47:02,817 - INFO - 获取视频: 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks
+2025-10-12 16:47:02,817 - INFO - 获取视频: Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai
+2025-10-12 16:47:02,817 - INFO - 获取视频: You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai
+2025-10-12 16:47:02,817 - INFO - 获取视频: Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis
+2025-10-12 16:47:02,818 - INFO - 获取视频: Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock
+2025-10-12 16:47:02,818 - INFO - 获取视频: What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL
+2025-10-12 16:47:02,818 - INFO - 获取视频: Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis
+2025-10-12 16:47:02,818 - INFO - 获取视频: This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks
+2025-10-12 16:47:02,818 - INFO - 获取视频: What's Going on With Rubrik Stock? | RBRK Stock Analysis
+2025-10-12 16:47:02,818 - INFO - 获取视频: My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:02,818 - INFO - 获取视频: Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA
+2025-10-12 16:47:02,819 - INFO - 获取视频: Are We in a Stock Market Bubble That's About to Crash?
+2025-10-12 16:47:02,819 - INFO - 获取视频: I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis
+2025-10-12 16:47:02,819 - INFO - 获取视频: AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai
+2025-10-12 16:47:02,819 - INFO - 获取视频: Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news
+2025-10-12 16:47:02,819 - INFO - 获取视频: Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading
+2025-10-12 16:47:02,819 - INFO - 获取视频: This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update!
+2025-10-12 16:47:02,819 - INFO - 获取视频: Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst
+2025-10-12 16:47:02,820 - INFO - 获取视频: Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock
+2025-10-12 16:47:02,820 - INFO - 获取视频: What's Going on With Figma Stock? | FIG Stock Analysis | $FIG
+2025-10-12 16:47:02,820 - INFO - 获取视频: Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon
+2025-10-12 16:47:02,820 - INFO - 获取视频: Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest
+2025-10-12 16:47:02,820 - INFO - 获取视频: Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks
+2025-10-12 16:47:02,820 - INFO - 获取视频: Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis
+2025-10-12 16:47:02,820 - INFO - 获取视频: Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:02,820 - INFO - 获取视频: Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST |
+2025-10-12 16:47:02,821 - INFO - 获取视频: Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV
+2025-10-12 16:47:02,821 - INFO - 获取视频: Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis
+2025-10-12 16:47:02,821 - INFO - 过滤后取 42 个最新视频
+2025-10-12 16:47:02,884 - INFO - 视频 https://www.youtube.com/watch?v=f2YTrH6sMWc 已存在，跳过视频信息存储
+2025-10-12 16:47:02,885 - INFO - 视频已存储到数据库: Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai
+2025-10-12 16:47:02,902 - INFO - 视频 https://www.youtube.com/watch?v=RFza3XAeDGM 已存在，跳过视频信息存储
+2025-10-12 16:47:02,902 - INFO - 视频已存储到数据库: Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket
+2025-10-12 16:47:02,917 - INFO - 视频 https://www.youtube.com/watch?v=7k3UeP3ibaY 已存在，跳过视频信息存储
+2025-10-12 16:47:02,918 - INFO - 视频已存储到数据库: Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL
+2025-10-12 16:47:02,934 - INFO - 视频 https://www.youtube.com/watch?v=viqa6abWpB4 已存在，跳过视频信息存储
+2025-10-12 16:47:02,935 - INFO - 视频已存储到数据库: Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai
+2025-10-12 16:47:02,948 - INFO - 视频 https://www.youtube.com/watch?v=TT0z1m8FPVs 已存在，跳过视频信息存储
+2025-10-12 16:47:02,949 - INFO - 视频已存储到数据库: Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM
+2025-10-12 16:47:02,965 - INFO - 视频 https://www.youtube.com/watch?v=OPh_bx8lyZA 已存在，跳过视频信息存储
+2025-10-12 16:47:02,965 - INFO - 视频已存储到数据库: Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:02,978 - INFO - 视频 https://www.youtube.com/watch?v=kAE3AK0GAkg 已存在，跳过视频信息存储
+2025-10-12 16:47:02,979 - INFO - 视频已存储到数据库: I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis
+2025-10-12 16:47:02,992 - INFO - 视频 https://www.youtube.com/watch?v=QhiKgsJjY6g 已存在，跳过视频信息存储
+2025-10-12 16:47:02,993 - INFO - 视频已存储到数据库: Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS
+2025-10-12 16:47:03,006 - INFO - 视频 https://www.youtube.com/watch?v=QLwAD_wuxuQ 已存在，跳过视频信息存储
+2025-10-12 16:47:03,006 - INFO - 视频已存储到数据库: Should Investors Buy Alphabet Stock Now? | GOOG Stock Analysis | GOOG Stock | $GOOG, | $GOOGL
+2025-10-12 16:47:03,020 - INFO - 视频 https://www.youtube.com/watch?v=A3_q8QJzFZ4 已存在，跳过视频信息存储
+2025-10-12 16:47:03,021 - INFO - 视频已存储到数据库: Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading
+2025-10-12 16:47:03,034 - INFO - 视频 https://www.youtube.com/watch?v=xcdgFFbNWrQ 已存在，跳过视频信息存储
+2025-10-12 16:47:03,035 - INFO - 视频已存储到数据库: Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks
+2025-10-12 16:47:03,048 - INFO - 视频 https://www.youtube.com/watch?v=9sdzmpX_0RE 已存在，跳过视频信息存储
+2025-10-12 16:47:03,049 - INFO - 视频已存储到数据库: Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news
+2025-10-12 16:47:03,063 - INFO - 视频 https://www.youtube.com/watch?v=Gfzm0DqKpsA 已存在，跳过视频信息存储
+2025-10-12 16:47:03,063 - INFO - 视频已存储到数据库: Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai
+2025-10-12 16:47:03,078 - INFO - 视频 https://www.youtube.com/watch?v=DS32gFHIS6M 已存在，跳过视频信息存储
+2025-10-12 16:47:03,079 - INFO - 视频已存储到数据库: Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest
+2025-10-12 16:47:03,094 - INFO - 视频 https://www.youtube.com/watch?v=zz6_HZwFeO0 已存在，跳过视频信息存储
+2025-10-12 16:47:03,095 - INFO - 视频已存储到数据库: 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks
+2025-10-12 16:47:03,108 - INFO - 视频 https://www.youtube.com/watch?v=MmaeezwumII 已存在，跳过视频信息存储
+2025-10-12 16:47:03,109 - INFO - 视频已存储到数据库: Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai
+2025-10-12 16:47:03,123 - INFO - 视频 https://www.youtube.com/watch?v=KauorRwsBc0 已存在，跳过视频信息存储
+2025-10-12 16:47:03,123 - INFO - 视频已存储到数据库: You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai
+2025-10-12 16:47:03,138 - INFO - 视频 https://www.youtube.com/watch?v=VBxl8KF1qDs 已存在，跳过视频信息存储
+2025-10-12 16:47:03,138 - INFO - 视频已存储到数据库: Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis
+2025-10-12 16:47:03,154 - INFO - 视频 https://www.youtube.com/watch?v=Glp3cJJb0sU 已存在，跳过视频信息存储
+2025-10-12 16:47:03,154 - INFO - 视频已存储到数据库: Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock
+2025-10-12 16:47:03,168 - INFO - 视频 https://www.youtube.com/watch?v=nWuDqwNc7So 已存在，跳过视频信息存储
+2025-10-12 16:47:03,169 - INFO - 视频已存储到数据库: What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL
+2025-10-12 16:47:03,183 - INFO - 视频 https://www.youtube.com/watch?v=FP6q961x6qs 已存在，跳过视频信息存储
+2025-10-12 16:47:03,184 - INFO - 视频已存储到数据库: Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis
+2025-10-12 16:47:03,197 - INFO - 视频 https://www.youtube.com/watch?v=z5REG19SQpU 已存在，跳过视频信息存储
+2025-10-12 16:47:03,197 - INFO - 视频已存储到数据库: This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks
+2025-10-12 16:47:03,212 - INFO - 视频 https://www.youtube.com/watch?v=LD1CNOGLYvA 已存在，跳过视频信息存储
+2025-10-12 16:47:03,212 - INFO - 视频已存储到数据库: What's Going on With Rubrik Stock? | RBRK Stock Analysis
+2025-10-12 16:47:03,226 - INFO - 视频 https://www.youtube.com/watch?v=vc6-Inh-Zu8 已存在，跳过视频信息存储
+2025-10-12 16:47:03,227 - INFO - 视频已存储到数据库: My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:03,240 - INFO - 视频 https://www.youtube.com/watch?v=NPtgFCabIYs 已存在，跳过视频信息存储
+2025-10-12 16:47:03,240 - INFO - 视频已存储到数据库: Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA
+2025-10-12 16:47:03,253 - INFO - 视频 https://www.youtube.com/watch?v=3CPbj56gsTk 已存在，跳过视频信息存储
+2025-10-12 16:47:03,253 - INFO - 视频已存储到数据库: Are We in a Stock Market Bubble That's About to Crash?
+2025-10-12 16:47:03,267 - INFO - 视频 https://www.youtube.com/watch?v=tN6-L4-Dll4 已存在，跳过视频信息存储
+2025-10-12 16:47:03,268 - INFO - 视频已存储到数据库: I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis
+2025-10-12 16:47:03,283 - INFO - 视频 https://www.youtube.com/watch?v=qUhOdE8wXMA 已存在，跳过视频信息存储
+2025-10-12 16:47:03,283 - INFO - 视频已存储到数据库: AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai
+2025-10-12 16:47:03,298 - INFO - 视频 https://www.youtube.com/watch?v=9M3Ab-GbIjY 已存在，跳过视频信息存储
+2025-10-12 16:47:03,299 - INFO - 视频已存储到数据库: Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news
+2025-10-12 16:47:03,313 - INFO - 视频 https://www.youtube.com/watch?v=ZmkMSpamIag 已存在，跳过视频信息存储
+2025-10-12 16:47:03,314 - INFO - 视频已存储到数据库: Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading
+2025-10-12 16:47:03,327 - INFO - 视频 https://www.youtube.com/watch?v=zeDrLBtyUBg 已存在，跳过视频信息存储
+2025-10-12 16:47:03,328 - INFO - 视频已存储到数据库: This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update!
+2025-10-12 16:47:03,344 - INFO - 视频 https://www.youtube.com/watch?v=Xx1NXs4LkN0 已存在，跳过视频信息存储
+2025-10-12 16:47:03,344 - INFO - 视频已存储到数据库: Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst
+2025-10-12 16:47:03,358 - INFO - 视频 https://www.youtube.com/watch?v=IXsmwOe--5Q 已存在，跳过视频信息存储
+2025-10-12 16:47:03,359 - INFO - 视频已存储到数据库: Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock
+2025-10-12 16:47:03,374 - INFO - 视频 https://www.youtube.com/watch?v=P3VCo6vz4yg 已存在，跳过视频信息存储
+2025-10-12 16:47:03,374 - INFO - 视频已存储到数据库: What's Going on With Figma Stock? | FIG Stock Analysis | $FIG
+2025-10-12 16:47:03,388 - INFO - 视频 https://www.youtube.com/watch?v=yS6crVi6pMg 已存在，跳过视频信息存储
+2025-10-12 16:47:03,389 - INFO - 视频已存储到数据库: Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon
+2025-10-12 16:47:03,402 - INFO - 视频 https://www.youtube.com/watch?v=janErVrfv5A 已存在，跳过视频信息存储
+2025-10-12 16:47:03,403 - INFO - 视频已存储到数据库: Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest
+2025-10-12 16:47:03,416 - INFO - 视频 https://www.youtube.com/watch?v=h8GeZlzmfCc 已存在，跳过视频信息存储
+2025-10-12 16:47:03,417 - INFO - 视频已存储到数据库: Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks
+2025-10-12 16:47:03,430 - INFO - 视频 https://www.youtube.com/watch?v=nU4dbJ3cVio 已存在，跳过视频信息存储
+2025-10-12 16:47:03,431 - INFO - 视频已存储到数据库: Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis
+2025-10-12 16:47:03,446 - INFO - 视频 https://www.youtube.com/watch?v=hvhQ0-2SwZM 已存在，跳过视频信息存储
+2025-10-12 16:47:03,446 - INFO - 视频已存储到数据库: Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL
+2025-10-12 16:47:03,460 - INFO - 视频 https://www.youtube.com/watch?v=rEs24-jrXqA 已存在，跳过视频信息存储
+2025-10-12 16:47:03,461 - INFO - 视频已存储到数据库: Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST |
+2025-10-12 16:47:03,475 - INFO - 视频 https://www.youtube.com/watch?v=zSgp1MJN4eE 已存在，跳过视频信息存储
+2025-10-12 16:47:03,475 - INFO - 视频已存储到数据库: Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV
+2025-10-12 16:47:03,490 - INFO - 视频 https://www.youtube.com/watch?v=LXqdD2AkwRc 已存在，跳过视频信息存储
+2025-10-12 16:47:03,490 - INFO - 视频已存储到数据库: Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis
+2025-10-12 16:47:03,490 - INFO - 频道 @parkevtatevosiancfa9544 找到 42 个视频
+2025-10-12 16:47:03,545 - INFO - 视频 Duolingo Stock Analysis: Buy or Sell This Stock? | #duolingo #duolngostock #stocks #stockmarket #ai 已分析过，跳过
+2025-10-12 16:47:03,599 - INFO - 视频 Should I Sell My Pinterest Stock? | #pinterest #pins #pintereststock #stocks #trading #stockmarket 已分析过，跳过
+2025-10-12 16:47:03,654 - INFO - 视频 Should You Buy Apple Stock Right Now? | AAPL Stock Analysis | $AAPL 已分析过，跳过
+2025-10-12 16:47:03,711 - INFO - 视频 Alphabet Stock: Buy or Sell This AI Stock? | #stocks #goog #googstock #google #aistocks #trading #ai 已分析过，跳过
+2025-10-12 16:47:03,769 - INFO - 视频 Near 52 Week Low, Should You Buy Salesforce Stock in October? | CRM Stock Analysis | $CRM 已分析过，跳过
+2025-10-12 16:47:03,822 - INFO - 视频 Great News for Marvell Technology Stock Investors! | MRVL Stock Analysis | $MRVL 已分析过，跳过
+2025-10-12 16:47:03,877 - INFO - 视频 I Update My Buy/Hold/Sell Rating on Duolingo Stock | DUOL Stock Analysis 已分析过，跳过
+2025-10-12 16:47:03,932 - INFO - 视频 Pinterest Stock Is Crashing! What Am I Doing With My Shares? | PINS Stock Analysis | $PINS 已分析过，跳过
+2025-10-12 16:47:03,986 - INFO - 视频 Should Investors Buy Alphabet Stock Now? | GOOG Stock Analysis | GOOG Stock | $GOOG, | $GOOGL 已分析过，跳过
+2025-10-12 16:47:04,040 - INFO - 视频 Marvell is one of the Hottest AI Stocks Right Now in October! | #mrvl #stocks #ai #aistocks #trading 已分析过，跳过
+2025-10-12 16:47:04,096 - INFO - 视频 Is Eli Lilly an Undervalued Healthcare Stock to Buy? | #llystock #elililly #stocks #healthcarestocks 已分析过，跳过
+2025-10-12 16:47:04,150 - INFO - 视频 Should Investors Buy Apple Stock During the Stock Market Sell-OFF? | #aapl #aaplstock #stocks #news 已分析过，跳过
+2025-10-12 16:47:04,205 - INFO - 视频 Stock Market Sell OFF! Are We in a Bubble That's about to POP? | #stockmarketcrash #stockmarket #ai 已分析过，跳过
+2025-10-12 16:47:04,259 - INFO - 视频 Best Growth Stocks to Buy: Fiverr Stock vs. Upwork Stock | #stocks #fvrr #upwk #growthstocks #invest 已分析过，跳过
+2025-10-12 16:47:04,312 - INFO - 视频 1 Undervalued Growth Stock You Can Buy Now in October! | #stocks #undervaluedstocks #growthstocks 已分析过，跳过
+2025-10-12 16:47:04,366 - INFO - 视频 Is Plug Power Stock Finally a Buy? | #plugpower #plugstock #stocks #stockmarket #trading #crypto #ai 已分析过，跳过
+2025-10-12 16:47:04,420 - INFO - 视频 You Won't Believe What Nvidia CEO Jensen Huang Just Said on TV! | #nvdastock #nvda #nvidiastock #ai 已分析过，跳过
+2025-10-12 16:47:04,474 - INFO - 视频 Should Investors Buy Fiverr Stock Instead of Upwork? | FVRR Stock Analysis | UPWK Stock Analysis 已分析过，跳过
+2025-10-12 16:47:04,531 - INFO - 视频 Should Investors Buy Upwork Stock Despite the Risks From Artificial Intelligence? | UPWK Stock 已分析过，跳过
+2025-10-12 16:47:04,585 - INFO - 视频 What's Going on With Sezzle Stock? | SEZL Stock Analysis | $SEZL 已分析过，跳过
+2025-10-12 16:47:04,641 - INFO - 视频 Should Investors Buy Plug Power Stock Right Now? | PLUG Stock Analysis 已分析过，跳过
+2025-10-12 16:47:04,693 - INFO - 视频 This Semiconductor Stock Rides the Massive Wave of Increased Spending on AI! | #semiconductorstocks 已分析过，跳过
+2025-10-12 16:47:04,749 - INFO - 视频 What's Going on With Rubrik Stock? | RBRK Stock Analysis 已分析过，跳过
+2025-10-12 16:47:04,803 - INFO - 视频 My Buy or Sell Rating on Marvell Stock | MRVL Stock Analysis | $MRVL 已分析过，跳过
+2025-10-12 16:47:04,857 - INFO - 视频 Great News for Nvidia Stock Investors as Demand Continues Increasing! | NVDA Stock Analysis | $NVDA 已分析过，跳过
+2025-10-12 16:47:04,910 - INFO - 视频 Are We in a Stock Market Bubble That's About to Crash? 已分析过，跳过
+2025-10-12 16:47:04,964 - INFO - 视频 I Updated My Ranking for Eli Lilly Stock | LLY Stock Analysis 已分析过，跳过
+2025-10-12 16:47:05,018 - INFO - 视频 AST Space Mobile Signs Huge Deal With Verizon! | #starlink #astspacemobile #stocks #spacestocks #ai 已分析过，跳过
+2025-10-12 16:47:05,074 - INFO - 视频 Is Home Depot an Undervalued Dividend Stock to Buy Now in October? | #homedepot #hdstockvideo #news 已分析过，跳过
+2025-10-12 16:47:05,128 - INFO - 视频 Should Investors Buy Broadcom Stock Today? | #avgo #broadcom #stocks #semiconductorstocks #trading 已分析过，跳过
+2025-10-12 16:47:05,182 - INFO - 视频 This Semiconductor Stock is up Over 30% Since I Rated it a Buy. You Will Not Want to Miss My Update! 已分析过，跳过
+2025-10-12 16:47:05,243 - INFO - 视频 Best Fintech Stocks to Buy: SoFi Stock vs. Upstart Stock | #sofistock #sofistockanalysis #sofi #upst 已分析过，跳过
+2025-10-12 16:47:05,295 - INFO - 视频 Best AI Stocks to Buy: Nvidia Stock vs. AMD Stock | #stocks #nvdastock #amdstock #nvda #AMD #aistock 已分析过，跳过
+2025-10-12 16:47:05,352 - INFO - 视频 What's Going on With Figma Stock? | FIG Stock Analysis | $FIG 已分析过，跳过
+2025-10-12 16:47:05,407 - INFO - 视频 Massive News for AST Space Mobile Stock Investors as it Expands Relationship With Verizon 已分析过，跳过
+2025-10-12 16:47:05,462 - INFO - 视频 Should Investors Buy UnitedHealth Stock? | #unhstock #unitedhealth #healthcarestocks #stocks #invest 已分析过，跳过
+2025-10-12 16:47:05,515 - INFO - 视频 Is Home Depot an Undervalued Stock to Buy? | HD Stock Analysis | Dividend Stocks 已分析过，跳过
+2025-10-12 16:47:05,570 - INFO - 视频 Should Investors Buy This Semiconductor Stock Right Now in October (2025)? | AVGO Stock Analysis 已分析过，跳过
+2025-10-12 16:47:05,625 - INFO - 视频 Why Is Everyone Talking About Marvell Stock? | MRVL Stock Analysis | $MRVL 已分析过，跳过
+2025-10-12 16:47:05,677 - INFO - 视频 Is SoFi or Upstart the Better Fintech Stock to Buy? | $SOFI | $UPST | 已分析过，跳过
+2025-10-12 16:47:05,730 - INFO - 视频 Great News for Serve Robotics Stock Investors! | SERV Stock Analysis | $SERV 已分析过，跳过
+2025-10-12 16:47:05,784 - INFO - 视频 Should Investors Buy AMD Stock Instead of Nvidia Stock? | NVDA Stock Analysis | AMD Stock Analysis 已分析过，跳过
+2025-10-12 16:47:05,784 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 42/42 个视频
+2025-10-12 16:47:06,931 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-10-12 16:47:06,932 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-10-12 16:47:06,932 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-10-12 16:47:08,541 - INFO - 找到 50 个视频
+2025-10-12 16:47:08,541 - INFO - 获取视频: Should You Sell Now? Here's What the Charts Are Saying
+2025-10-12 16:47:08,541 - INFO - 获取视频: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 16:47:08,541 - INFO - 获取视频: Momentum Trading Secrets Revealed | 10 Stocks You Must Watch!
+2025-10-12 16:47:08,542 - INFO - 过滤后取 3 个最新视频
+2025-10-12 16:47:08,557 - INFO - 视频 https://www.youtube.com/watch?v=ScEu0Ap1n3k 已存在，跳过视频信息存储
+2025-10-12 16:47:08,558 - INFO - 视频已存储到数据库: Should You Sell Now? Here's What the Charts Are Saying
+2025-10-12 16:47:08,570 - INFO - 视频 https://www.youtube.com/watch?v=CnCmaoL5gRY 已存在，跳过视频信息存储
+2025-10-12 16:47:08,571 - INFO - 视频已存储到数据库: Tech Stocks Are Leading Again — But For How Long?
+2025-10-12 16:47:08,585 - INFO - 视频 https://www.youtube.com/watch?v=5uG7WuDGFQI 已存在，跳过视频信息存储
+2025-10-12 16:47:08,585 - INFO - 视频已存储到数据库: Momentum Trading Secrets Revealed | 10 Stocks You Must Watch!
+2025-10-12 16:47:08,586 - INFO - 频道 @StockChartsTV 找到 3 个视频
+2025-10-12 16:47:08,638 - INFO - 视频 Should You Sell Now? Here's What the Charts Are Saying 已分析过，跳过
+2025-10-12 16:47:08,692 - INFO - 视频 Tech Stocks Are Leading Again — But For How Long? 已分析过，跳过
+2025-10-12 16:47:08,745 - INFO - 视频 Momentum Trading Secrets Revealed | 10 Stocks You Must Watch! 已分析过，跳过
+2025-10-12 16:47:08,746 - INFO - 频道 @StockChartsTV 成功分析 3/3 个视频
+2025-10-12 16:47:09,817 - INFO - 处理频道: @claytrader (15/19)
+2025-10-12 16:47:09,818 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-10-12 16:47:09,818 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-10-12 16:47:11,150 - INFO - 找到 50 个视频
+2025-10-12 16:47:11,151 - INFO - 过滤后取 0 个最新视频
+2025-10-12 16:47:11,151 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-10-12 16:47:12,243 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-10-12 16:47:12,245 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-10-12 16:47:12,245 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-10-12 16:47:13,760 - INFO - 找到 50 个视频
+2025-10-12 16:47:13,760 - INFO - 获取视频: How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains.
+2025-10-12 16:47:13,761 - INFO - 获取视频: Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today
+2025-10-12 16:47:13,761 - INFO - 获取视频: Should You Take Profits In Your Winners Or Hold For Bigger Gains?
+2025-10-12 16:47:13,761 - INFO - 获取视频: Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD
+2025-10-12 16:47:13,761 - INFO - 获取视频: Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today
+2025-10-12 16:47:13,761 - INFO - 获取视频: Here are five top stocks to add to your watchlist today.
+2025-10-12 16:47:13,762 - INFO - 过滤后取 6 个最新视频
+2025-10-12 16:47:13,845 - INFO - 视频 https://www.youtube.com/watch?v=EuJseSPRh4c 已存在，跳过视频信息存储
+2025-10-12 16:47:13,846 - INFO - 视频已存储到数据库: How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains.
+2025-10-12 16:47:13,861 - INFO - 视频 https://www.youtube.com/watch?v=SU4GZJnZc6Y 已存在，跳过视频信息存储
+2025-10-12 16:47:13,861 - INFO - 视频已存储到数据库: Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today
+2025-10-12 16:47:13,876 - INFO - 视频 https://www.youtube.com/watch?v=1IvfmcB08No 已存在，跳过视频信息存储
+2025-10-12 16:47:13,877 - INFO - 视频已存储到数据库: Should You Take Profits In Your Winners Or Hold For Bigger Gains?
+2025-10-12 16:47:13,893 - INFO - 视频 https://www.youtube.com/watch?v=JTDwT073uR4 已存在，跳过视频信息存储
+2025-10-12 16:47:13,893 - INFO - 视频已存储到数据库: Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD
+2025-10-12 16:47:13,908 - INFO - 视频 https://www.youtube.com/watch?v=atGChxpxLo4 已存在，跳过视频信息存储
+2025-10-12 16:47:13,909 - INFO - 视频已存储到数据库: Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today
+2025-10-12 16:47:13,923 - INFO - 视频 https://www.youtube.com/watch?v=68yl8LIkvps 已存在，跳过视频信息存储
+2025-10-12 16:47:13,924 - INFO - 视频已存储到数据库: Here are five top stocks to add to your watchlist today.
+2025-10-12 16:47:13,924 - INFO - 频道 @investorsbusinessdaily 找到 6 个视频
+2025-10-12 16:47:14,000 - INFO - 视频 How should investors manage expectations when evaluating stocks? Dan Fitzpatrick explains. 已分析过，跳过
+2025-10-12 16:47:14,054 - INFO - 视频 Tariff Troubles Flare Up. Here’s What To Do Now. CBOE, CASY, COR In Focus. | Stock Market Today 已分析过，跳过
+2025-10-12 16:47:14,109 - INFO - 视频 Should You Take Profits In Your Winners Or Hold For Bigger Gains? 已分析过，跳过
+2025-10-12 16:47:14,164 - INFO - 视频 Earnings Season Kicks Off. Why Guidance Is Key For These Tech And Finance Giants. | IBD 已分析过，跳过
+2025-10-12 16:47:14,219 - INFO - 视频 Indexes Pause But Strong Uptrend Intact. Oracle, Netflix, AppLovin In Focus. | Stock Market Today 已分析过，跳过
+2025-10-12 16:47:14,272 - INFO - 视频 Here are five top stocks to add to your watchlist today. 已分析过，跳过
+2025-10-12 16:47:14,273 - INFO - 频道 @investorsbusinessdaily 成功分析 6/6 个视频
+2025-10-12 16:47:15,410 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-10-12 16:47:15,412 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-10-12 16:47:15,412 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-10-12 16:47:16,380 - INFO - 找到 50 个视频
+2025-10-12 16:47:16,380 - INFO - 获取视频: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 16:47:16,381 - INFO - 获取视频: Did We Just End Crypto Winter in One Day?!🚨
+2025-10-12 16:47:16,381 - INFO - 获取视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:47:16,381 - INFO - 获取视频: Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀
+2025-10-12 16:47:16,381 - INFO - 获取视频: PayPal’s Checkmate Move Is In Play ♟️
+2025-10-12 16:47:16,381 - INFO - 获取视频: Pepsi’s Breakout Is Just Getting Started! 🥤
+2025-10-12 16:47:16,381 - INFO - 获取视频: Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT
+2025-10-12 16:47:16,381 - INFO - 获取视频: Bull Didn’t Wait — And That’s the Problem 📉
+2025-10-12 16:47:16,381 - INFO - 获取视频: Time to Watch Pepsi Closely! 👀
+2025-10-12 16:47:16,382 - INFO - 过滤后取 9 个最新视频
+2025-10-12 16:47:16,395 - INFO - 视频 https://www.youtube.com/watch?v=Q3gZRUTuYm0 已存在，跳过视频信息存储
+2025-10-12 16:47:16,396 - INFO - 视频已存储到数据库: 2 Stocks I’m Loading Up for 2026-2027…🚘💸
+2025-10-12 16:47:16,408 - INFO - 视频 https://www.youtube.com/watch?v=diQ1QaH3ouw 已存在，跳过视频信息存储
+2025-10-12 16:47:16,409 - INFO - 视频已存储到数据库: Did We Just End Crypto Winter in One Day?!🚨
+2025-10-12 16:47:16,422 - INFO - 视频 https://www.youtube.com/watch?v=n8h-FjdRgGI 已存在，跳过视频信息存储
+2025-10-12 16:47:16,422 - INFO - 视频已存储到数据库: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:47:16,439 - INFO - 视频 https://www.youtube.com/watch?v=1qR8yg0xITE 已存在，跳过视频信息存储
+2025-10-12 16:47:16,439 - INFO - 视频已存储到数据库: Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀
+2025-10-12 16:47:16,453 - INFO - 视频 https://www.youtube.com/watch?v=H8z_CQop_LU 已存在，跳过视频信息存储
+2025-10-12 16:47:16,454 - INFO - 视频已存储到数据库: PayPal’s Checkmate Move Is In Play ♟️
+2025-10-12 16:47:16,467 - INFO - 视频 https://www.youtube.com/watch?v=SZT7e-fAMEs 已存在，跳过视频信息存储
+2025-10-12 16:47:16,467 - INFO - 视频已存储到数据库: Pepsi’s Breakout Is Just Getting Started! 🥤
+2025-10-12 16:47:16,481 - INFO - 视频 https://www.youtube.com/watch?v=OKVPMD4lfZM 已存在，跳过视频信息存储
+2025-10-12 16:47:16,481 - INFO - 视频已存储到数据库: Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT
+2025-10-12 16:47:16,495 - INFO - 视频 https://www.youtube.com/watch?v=j53orT53JpE 已存在，跳过视频信息存储
+2025-10-12 16:47:16,496 - INFO - 视频已存储到数据库: Bull Didn’t Wait — And That’s the Problem 📉
+2025-10-12 16:47:16,509 - INFO - 视频 https://www.youtube.com/watch?v=7Motv1IfYbY 已存在，跳过视频信息存储
+2025-10-12 16:47:16,510 - INFO - 视频已存储到数据库: Time to Watch Pepsi Closely! 👀
+2025-10-12 16:47:16,510 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-10-12 16:47:16,567 - INFO - 视频 2 Stocks I’m Loading Up for 2026-2027…🚘💸 已分析过，跳过
+2025-10-12 16:47:16,620 - INFO - 视频 Did We Just End Crypto Winter in One Day?!🚨 已分析过，跳过
+2025-10-12 16:47:16,674 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:47:16,675 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:47:17,624 - ERROR - 调用Gemini API时发生错误: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 42.224742921s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}
+2025-10-12 16:47:17,625 - WARNING - 第 1 次尝试失败: 429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits.\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 250000\nPlease retry in 42.224742921s.', 'status': 'RESOURCE_EXHAUSTED', 'details': [{'@type': 'type.googleapis.com/google.rpc.QuotaFailure', 'violations': [{'quotaMetric': 'generativelanguage.googleapis.com/generate_content_free_tier_input_token_count', 'quotaId': 'GenerateContentInputTokensPerModelPerMinute-FreeTier', 'quotaDimensions': {'location': 'global', 'model': 'gemini-2.5-flash'}, 'quotaValue': '250000'}]}, {'@type': 'type.googleapis.com/google.rpc.Help', 'links': [{'description': 'Learn more about Gemini API quotas', 'url': 'https://ai.google.dev/gemini-api/docs/rate-limits'}]}, {'@type': 'type.googleapis.com/google.rpc.RetryInfo', 'retryDelay': '42s'}]}}, 60.0秒后重试
+2025-10-12 16:48:17,770 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:48:17,772 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:49:33,605 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:49:33,607 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:51:33,781 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:51:33,789 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:51:57,905 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:51:57,906 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:51:57,906 - WARNING - 视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 分析失败，第 1 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:51:57,907 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:51:57,907 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:52:25,641 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:52:25,643 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:53:25,821 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:53:25,828 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:53:44,899 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:53:44,900 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:55:45,053 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:55:45,056 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:56:07,467 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:56:07,468 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:56:07,468 - WARNING - 视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 分析失败，第 2 次尝试: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:56:07,469 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:56:07,469 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:56:29,707 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:56:29,707 - WARNING - 第 1 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 60.0秒后重试
+2025-10-12 16:57:29,849 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:57:29,850 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 16:57:52,194 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 16:57:52,196 - WARNING - 第 2 次尝试失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}, 120.0秒后重试
+2025-10-12 16:59:52,332 - INFO - 开始分析视频: 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌
+2025-10-12 16:59:52,335 - INFO - AFC is enabled with max remote calls: 10.
+2025-10-12 17:00:15,846 - ERROR - 调用Gemini API时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 17:00:15,846 - ERROR - 函数 analyze_video 在 3 次尝试后仍然失败: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 17:00:15,847 - ERROR - 处理视频 🚨 Markets CRASHING HARD on TRUMP NEWS 🗞️ What's NEXT ‼️❌ 时发生错误: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'The request timed out. Please try again.', 'status': 'UNAVAILABLE'}}
+2025-10-12 17:00:16,672 - INFO - 视频 Markets Panic Sell 🔼 Bought these RED Candles 🔴🚀 已分析过，跳过
+2025-10-12 17:00:16,731 - INFO - 视频 PayPal’s Checkmate Move Is In Play ♟️ 已分析过，跳过
+2025-10-12 17:00:16,783 - INFO - 视频 Pepsi’s Breakout Is Just Getting Started! 🥤 已分析过，跳过
+2025-10-12 17:00:16,839 - INFO - 视频 Buy or Sell 🚨 When do the Wall Street Bears take over? ⚠️ +2 Hot Stocks to Buy OCT 已分析过，跳过
+2025-10-12 17:00:16,892 - INFO - 视频 Bull Didn’t Wait — And That’s the Problem 📉 已分析过，跳过
+2025-10-12 17:00:16,945 - INFO - 视频 Time to Watch Pepsi Closely! 👀 已分析过，跳过
+2025-10-12 17:00:16,945 - INFO - 频道 @StockswithJosh 成功分析 8/9 个视频
+2025-10-12 17:00:18,049 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-10-12 17:00:18,050 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-10-12 17:00:18,050 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-10-12 17:00:19,849 - INFO - 找到 50 个视频
+2025-10-12 17:00:19,850 - INFO - 获取视频: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 17:00:19,851 - INFO - 过滤后取 1 个最新视频
+2025-10-12 17:00:19,919 - INFO - 视频 https://www.youtube.com/watch?v=i-uuJ8HyXkk 已存在，跳过视频信息存储
+2025-10-12 17:00:19,920 - INFO - 视频已存储到数据库: Market Dip: 3 Stocks HIGH on My Watchlist
+2025-10-12 17:00:19,920 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-10-12 17:00:19,974 - INFO - 视频 Market Dip: 3 Stocks HIGH on My Watchlist 已分析过，跳过
+2025-10-12 17:00:19,974 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-10-12 17:00:21,029 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-10-12 17:00:21,030 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-10-12 17:00:21,031 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-10-12 17:00:21,875 - INFO - 找到 50 个视频
+2025-10-12 17:00:21,875 - INFO - 获取视频: How to Collect Double Dividends for Life!
+2025-10-12 17:00:21,876 - INFO - 获取视频: $20 Every Week into the S&P 500 ETF (Epic)
+2025-10-12 17:00:21,876 - INFO - 获取视频: Should You Invest in Index Funds or Index ETF's?
+2025-10-12 17:00:21,876 - INFO - 过滤后取 3 个最新视频
+2025-10-12 17:00:21,890 - INFO - 视频 https://www.youtube.com/watch?v=TloaD-HGnzU 已存在，跳过视频信息存储
+2025-10-12 17:00:21,891 - INFO - 视频已存储到数据库: How to Collect Double Dividends for Life!
+2025-10-12 17:00:21,904 - INFO - 视频 https://www.youtube.com/watch?v=HO2OOtAvfS0 已存在，跳过视频信息存储
+2025-10-12 17:00:21,905 - INFO - 视频已存储到数据库: $20 Every Week into the S&P 500 ETF (Epic)
+2025-10-12 17:00:21,919 - INFO - 视频 https://www.youtube.com/watch?v=fVVDFNOgPEI 已存在，跳过视频信息存储
+2025-10-12 17:00:21,920 - INFO - 视频已存储到数据库: Should You Invest in Index Funds or Index ETF's?
+2025-10-12 17:00:21,920 - INFO - 频道 @AverageJoeInvestor 找到 3 个视频
+2025-10-12 17:00:21,973 - INFO - 视频 How to Collect Double Dividends for Life! 已分析过，跳过
+2025-10-12 17:00:22,028 - INFO - 视频 $20 Every Week into the S&P 500 ETF (Epic) 已分析过，跳过
+2025-10-12 17:00:22,084 - INFO - 视频 Should You Invest in Index Funds or Index ETF's? 已分析过，跳过
+2025-10-12 17:00:22,084 - INFO - 频道 @AverageJoeInvestor 成功分析 3/3 个视频
+2025-10-12 17:00:23,228 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-10-12 17:00:23,229 - INFO - YouTube视频分析完成
+2025-10-12 17:00:23,230 - INFO - 跳过主分析和结果报告生成
+2025-10-12 17:00:23,230 - INFO - 每日自动分析流程完成！
+2025-10-12 17:30:04,768 - INFO - 开始每日自动分析流程
+2025-10-12 17:30:05,014 - INFO - 今日 (2025-10-12) 不是交易日，自动跳过主分析和飞书通知
+2025-10-12 17:30:05,017 - INFO - 跳过YouTube视频分析步骤
+2025-10-12 17:30:05,017 - INFO - 跳过主分析和结果报告生成
+2025-10-12 17:30:05,017 - INFO - 每日自动分析流程完成！
+2025-10-12 18:00:03,233 - INFO - 开始每日自动分析流程
+2025-10-12 18:00:03,444 - INFO - 今日 (2025-10-12) 不是交易日，自动跳过主分析和飞书通知
+2025-10-12 18:00:03,447 - INFO - 跳过YouTube视频分析步骤
+2025-10-12 18:00:03,447 - INFO - 跳过主分析和结果报告生成
+2025-10-12 18:00:03,447 - INFO - 每日自动分析流程完成！

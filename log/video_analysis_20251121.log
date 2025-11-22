@@ -1,0 +1,239 @@
+2025-11-21 13:06:14,181 - INFO - 开始每日自动分析流程
+2025-11-21 13:06:14,412 - INFO - 今日 (2025-11-21) 是交易日，执行完整分析流程
+2025-11-21 13:06:14,416 - INFO - 步骤1: 开始YouTube视频分析...
+2025-11-21 13:06:14,421 - INFO - 数据库表初始化完成
+2025-11-21 13:06:14,425 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-11-21 13:06:14,431 - INFO - YouTube服务初始化成功
+2025-11-21 13:06:14,432 - INFO - Gemini客户端初始化成功
+2025-11-21 13:06:14,432 - INFO - YouTube Pipeline 初始化成功
+2025-11-21 13:06:14,671 - INFO - 开始分析时间范围: 2025-11-20 00:00:00 到 2025-11-21 04:00:00
+2025-11-21 13:06:14,672 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-11-21 13:06:14,673 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-11-21 13:06:14,673 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-11-21 13:22:15,400 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 13:22:15,402 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 13:22:25,539 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-11-21 13:38:26,233 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 13:38:26,235 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 13:54:11,950 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-11-21 14:07:15,415 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 14:07:15,417 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 14:07:15,418 - ERROR - 处理频道 @NaNaShuoMeiGu 时发生错误: timed out
+2025-11-21 14:07:16,561 - INFO - 处理频道: @SUNNYFINANCE (1/19)
+2025-11-21 14:07:16,565 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-11-21 14:07:16,565 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-11-21 14:23:17,274 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 14:23:17,276 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 14:23:27,389 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-11-21 14:39:28,075 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 14:39:28,077 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 14:39:48,213 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-11-21 14:53:07,282 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 14:53:07,283 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-21 14:53:07,283 - ERROR - 处理频道 @SUNNYFINANCE 时发生错误: [Errno 60] Operation timed out
+2025-11-21 14:53:08,429 - INFO - 处理频道: @David_analyze_stock (1/19)
+2025-11-21 14:53:08,433 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-11-21 14:53:08,433 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-11-21 14:54:58,215 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 14:54:58,216 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 15:08:08,315 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-11-21 15:23:57,620 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 15:23:57,620 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 15:24:42,682 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-11-21 15:25:43,245 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 15:25:43,247 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 15:25:43,247 - ERROR - 处理频道 @David_analyze_stock 时发生错误: timed out
+2025-11-21 15:25:44,396 - INFO - 处理频道: @RhinoFinance (1/19)
+2025-11-21 15:25:44,401 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-11-21 15:25:44,401 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-11-21 15:41:15,328 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 15:41:15,329 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 15:41:25,461 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-11-21 15:58:33,999 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 15:58:34,001 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 15:58:54,147 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-11-21 16:25:10,029 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 16:25:10,032 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 16:25:10,032 - ERROR - 处理频道 @RhinoFinance 时发生错误: timed out
+2025-11-21 16:25:11,081 - INFO - 处理频道: @美股研究社 (1/19)
+2025-11-21 16:25:11,084 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-11-21 16:25:11,084 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-11-21 16:41:36,915 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 16:41:36,917 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 16:41:47,052 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-11-21 16:57:23,728 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 16:57:23,729 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 16:58:33,464 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-11-21 17:10:03,550 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 17:10:03,551 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 17:10:03,551 - ERROR - 处理频道 @美股研究社 时发生错误: timed out
+2025-11-21 17:10:04,696 - INFO - 处理频道: @TradesMax (1/19)
+2025-11-21 17:10:04,699 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-11-21 17:10:04,700 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-11-21 17:26:59,224 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 17:26:59,226 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 17:27:09,373 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-11-21 17:28:34,954 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 17:28:34,955 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 17:44:20,768 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-11-21 17:59:36,809 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 17:59:36,809 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-21 17:59:36,809 - ERROR - 处理频道 @TradesMax 时发生错误: [Errno 60] Operation timed out
+2025-11-21 17:59:37,855 - INFO - 处理频道: @老李玩钱 (1/19)
+2025-11-21 17:59:37,858 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-11-21 17:59:37,859 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-11-21 18:02:42,208 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 18:02:42,209 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 18:02:52,241 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-11-21 18:28:42,193 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 18:28:42,194 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 18:29:02,316 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-11-21 18:30:51,251 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 18:30:51,253 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 18:30:51,253 - ERROR - 处理频道 @老李玩钱 时发生错误: timed out
+2025-11-21 18:30:52,401 - INFO - 处理频道: @MeiTouJun (1/19)
+2025-11-21 18:30:52,405 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-11-21 18:30:52,405 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-11-21 18:46:53,175 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 18:46:53,176 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 18:47:03,284 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-11-21 19:03:47,010 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 19:03:47,012 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 19:04:07,161 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-11-21 19:05:07,215 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 19:05:07,216 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 19:05:07,216 - ERROR - 处理频道 @MeiTouJun 时发生错误: timed out
+2025-11-21 19:05:08,358 - INFO - 处理频道: @MeiTouNews (1/19)
+2025-11-21 19:05:08,363 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-11-21 19:05:08,363 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-11-21 19:12:15,184 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 19:12:15,186 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 19:12:25,323 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-11-21 19:13:25,354 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 19:13:25,354 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 19:13:45,499 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-11-21 19:29:22,290 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 19:29:22,291 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-21 19:29:22,291 - ERROR - 处理频道 @MeiTouNews 时发生错误: [Errno 60] Operation timed out
+2025-11-21 19:29:23,435 - INFO - 处理频道: @GrahamStephan (1/19)
+2025-11-21 19:29:23,439 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-11-21 19:29:23,439 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-11-21 19:32:27,811 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 19:32:27,813 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 19:32:37,859 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-11-21 19:51:03,784 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 19:51:03,785 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 19:51:24,652 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-11-21 20:07:25,401 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 20:07:25,402 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-21 20:07:25,403 - ERROR - 处理频道 @GrahamStephan 时发生错误: [Errno 60] Operation timed out
+2025-11-21 20:07:26,409 - INFO - 处理频道: @bellafinance (1/19)
+2025-11-21 20:07:26,413 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-11-21 20:07:26,414 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-11-21 20:10:05,863 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 20:10:05,865 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 20:10:15,968 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-11-21 20:13:27,861 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 20:13:27,862 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 20:31:45,506 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-11-21 20:33:35,290 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 20:33:35,292 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 20:33:35,292 - ERROR - 处理频道 @bellafinance 时发生错误: timed out
+2025-11-21 20:33:36,441 - INFO - 处理频道: @nick_valueinvesting (1/19)
+2025-11-21 20:33:36,445 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-11-21 20:33:36,445 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-11-21 20:49:37,261 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 20:49:37,263 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 20:50:12,321 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-11-21 21:10:40,750 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 21:10:40,752 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 21:11:25,772 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-11-21 21:14:23,451 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 21:14:23,452 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 21:14:23,452 - ERROR - 处理频道 @nick_valueinvesting 时发生错误: timed out
+2025-11-21 21:14:24,490 - INFO - 处理频道: @parkevtatevosiancfa9544 (1/19)
+2025-11-21 21:14:24,495 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-11-21 21:14:24,495 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-11-21 21:30:09,199 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 21:30:09,200 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 21:30:19,319 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-11-21 21:46:20,233 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 21:46:20,234 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 21:46:40,372 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-11-21 22:08:05,074 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:08:05,077 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 22:08:05,077 - ERROR - 处理频道 @parkevtatevosiancfa9544 时发生错误: timed out
+2025-11-21 22:08:06,222 - INFO - 处理频道: @StockChartsTV (1/19)
+2025-11-21 22:08:06,227 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-11-21 22:08:06,227 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-11-21 22:11:10,685 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:11:10,687 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 22:11:20,836 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-11-21 22:15:27,929 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:15:27,931 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 22:18:48,898 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-11-21 22:21:36,329 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:21:36,331 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 22:21:36,331 - ERROR - 处理频道 @StockChartsTV 时发生错误: timed out
+2025-11-21 22:21:37,475 - INFO - 处理频道: @claytrader (1/19)
+2025-11-21 22:21:37,480 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-11-21 22:21:37,480 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-11-21 22:22:48,672 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:22:48,673 - WARNING - 第 1 次尝试失败: timed out
+2025-11-21 22:22:58,820 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-11-21 22:34:30,587 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:34:30,590 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 22:34:50,672 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-11-21 22:52:08,285 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 22:52:08,287 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: timed out
+2025-11-21 22:52:08,287 - ERROR - 处理频道 @claytrader 时发生错误: timed out
+2025-11-21 22:52:09,436 - INFO - 处理频道: @investorsbusinessdaily (1/19)
+2025-11-21 22:52:09,440 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-11-21 22:52:09,440 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-11-21 23:06:13,409 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 23:06:13,410 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 23:06:48,359 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-11-21 23:16:04,534 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-21 23:16:04,537 - WARNING - 第 2 次尝试失败: timed out
+2025-11-21 23:16:49,547 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-11-21 23:32:50,456 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 23:32:50,457 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-21 23:32:50,457 - ERROR - 处理频道 @investorsbusinessdaily 时发生错误: [Errno 60] Operation timed out
+2025-11-21 23:32:51,602 - INFO - 处理频道: @StockswithJosh (1/19)
+2025-11-21 23:32:51,605 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-11-21 23:32:51,606 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-11-21 23:49:02,330 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-21 23:49:02,332 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-21 23:49:12,470 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-11-22 00:04:57,289 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 00:04:57,291 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-22 00:05:17,417 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-11-22 00:17:00,441 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 00:17:00,443 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-22 00:17:00,443 - ERROR - 处理频道 @StockswithJosh 时发生错误: [Errno 60] Operation timed out
+2025-11-22 00:17:01,480 - INFO - 处理频道: @MarkRoussinCPA (1/19)
+2025-11-22 00:17:01,485 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-11-22 00:17:01,485 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-11-22 00:33:02,211 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 00:33:02,213 - WARNING - 第 1 次尝试失败: [Errno 60] Operation timed out
+2025-11-22 00:33:12,353 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-11-22 00:49:02,358 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 00:49:02,361 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-22 00:49:47,414 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-11-22 01:05:48,181 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 01:05:48,183 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-22 01:05:48,183 - ERROR - 处理频道 @MarkRoussinCPA 时发生错误: [Errno 60] Operation timed out
+2025-11-22 01:05:49,326 - INFO - 处理频道: @AverageJoeInvestor (1/19)
+2025-11-22 01:05:49,330 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-11-22 01:05:49,331 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-11-22 01:18:32,527 - ERROR - 获取最新视频时发生错误: timed out
+2025-11-22 01:18:32,529 - WARNING - 第 1 次尝试失败: timed out
+2025-11-22 01:19:07,503 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-11-22 01:35:58,825 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 01:35:58,826 - WARNING - 第 2 次尝试失败: [Errno 60] Operation timed out
+2025-11-22 01:36:43,840 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-11-22 01:52:20,527 - ERROR - 获取最新视频时发生错误: [Errno 60] Operation timed out
+2025-11-22 01:52:20,528 - ERROR - 函数 get_latest_videos 在 3 次尝试后仍然失败: [Errno 60] Operation timed out
+2025-11-22 01:52:20,528 - ERROR - 处理频道 @AverageJoeInvestor 时发生错误: [Errno 60] Operation timed out
+2025-11-22 01:52:21,655 - INFO - 管道运行完成！成功处理 0/19 个频道
+2025-11-22 01:52:21,656 - ERROR - YouTube Pipeline运行失败

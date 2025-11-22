@@ -1,0 +1,645 @@
+2025-11-12 16:00:06,751 - INFO - 开始每日自动分析流程
+2025-11-12 16:00:06,963 - INFO - 今日 (2025-11-12) 是交易日，执行完整分析流程
+2025-11-12 16:00:06,966 - INFO - 步骤1: 开始YouTube视频分析...
+2025-11-12 16:00:06,968 - INFO - 数据库表初始化完成
+2025-11-12 16:00:06,972 - INFO - file_cache is only supported with oauth2client<4.0.0
+2025-11-12 16:00:06,977 - INFO - YouTube服务初始化成功
+2025-11-12 16:00:06,978 - INFO - Gemini客户端初始化成功
+2025-11-12 16:00:06,978 - INFO - YouTube Pipeline 初始化成功
+2025-11-12 16:00:07,189 - INFO - 开始分析时间范围: 2025-11-11 00:00:00 到 2025-11-12 04:00:00
+2025-11-12 16:00:07,190 - INFO - 处理频道: @NaNaShuoMeiGu (1/19)
+2025-11-12 16:00:07,192 - INFO - 从API获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的视频
+2025-11-12 16:00:07,192 - INFO - 从最新接口获取频道 UCFhJ8ZFg9W4kLwFTBBNIjOw 的最新视频，最大数量: 50
+2025-11-12 16:00:08,238 - INFO - 找到 50 个视频
+2025-11-12 16:00:08,239 - INFO - 获取视频: 老黄快说句话呀！NaNa说美股(2025.11.11)
+2025-11-12 16:00:08,239 - INFO - 获取视频: 选错比踏空更惨。。。NaNa说美股(2025.11.10)
+2025-11-12 16:00:08,240 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:00:08,633 - INFO - 视频已存储到数据库: 老黄快说句话呀！NaNa说美股(2025.11.11)
+2025-11-12 16:00:08,655 - INFO - 视频 https://www.youtube.com/watch?v=te221g9KvlY 已存在，跳过视频信息存储
+2025-11-12 16:00:08,656 - INFO - 视频已存储到数据库: 选错比踏空更惨。。。NaNa说美股(2025.11.10)
+2025-11-12 16:00:08,656 - INFO - 频道 @NaNaShuoMeiGu 找到 2 个视频
+2025-11-12 16:00:08,913 - INFO - 开始分析视频: 老黄快说句话呀！NaNa说美股(2025.11.11)
+2025-11-12 16:00:08,914 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:00:56,394 - INFO - 视频分析完成
+2025-11-12 16:00:56,396 - INFO - 成功解析JSON，提取 19 条记录
+2025-11-12 16:00:57,439 - INFO - 成功插入 19 条分析结果
+2025-11-12 16:00:57,440 - INFO - 视频 老黄快说句话呀！NaNa说美股(2025.11.11) 分析完成，共 19 条结果
+2025-11-12 16:01:27,635 - INFO - 视频 选错比踏空更惨。。。NaNa说美股(2025.11.10) 已分析过，跳过
+2025-11-12 16:01:27,636 - INFO - 频道 @NaNaShuoMeiGu 成功分析 2/2 个视频
+2025-11-12 16:01:28,650 - INFO - 处理频道: @SUNNYFINANCE (2/19)
+2025-11-12 16:01:28,653 - INFO - 从API获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的视频
+2025-11-12 16:01:28,653 - INFO - 从最新接口获取频道 UC2I5em6UyBpQiO-8ZW0nV3w 的最新视频，最大数量: 50
+2025-11-12 16:01:29,106 - INFO - 找到 50 个视频
+2025-11-12 16:01:29,107 - INFO - 获取视频: 美股：软银清仓英伟达，大空头又开一炮，今天市场风格大转变【2025-11-11】【注意】如果听到的是英语自动翻译，是油管自动搞的，非常怪异，建议在【设置】【音轨】中选择中文原声！
+2025-11-12 16:01:29,107 - INFO - 获取视频: 美股：股神写了一封告别信。【2025-11-10】
+2025-11-12 16:01:29,109 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:01:29,138 - INFO - 视频已存储到数据库: 美股：软银清仓英伟达，大空头又开一炮，今天市场风格大转变【2025-11-11】【注意】如果听到的是英语自动翻译，是油管自动搞的，非常怪异，建议在【设置】【音轨】中选择中文原声！
+2025-11-12 16:01:29,154 - INFO - 视频 https://www.youtube.com/watch?v=lWCorZY5LzM 已存在，跳过视频信息存储
+2025-11-12 16:01:29,155 - INFO - 视频已存储到数据库: 美股：股神写了一封告别信。【2025-11-10】
+2025-11-12 16:01:29,155 - INFO - 频道 @SUNNYFINANCE 找到 2 个视频
+2025-11-12 16:01:29,211 - INFO - 开始分析视频: 美股：软银清仓英伟达，大空头又开一炮，今天市场风格大转变【2025-11-11】【注意】如果听到的是英语自动翻译，是油管自动搞的，非常怪异，建议在【设置】【音轨】中选择中文原声！
+2025-11-12 16:01:29,211 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:02:36,516 - INFO - 视频分析完成
+2025-11-12 16:02:36,518 - INFO - 成功解析JSON，提取 30 条记录
+2025-11-12 16:02:38,299 - INFO - 成功插入 30 条分析结果
+2025-11-12 16:02:38,299 - INFO - 视频 美股：软银清仓英伟达，大空头又开一炮，今天市场风格大转变【2025-11-11】【注意】如果听到的是英语自动翻译，是油管自动搞的，非常怪异，建议在【设置】【音轨】中选择中文原声！ 分析完成，共 30 条结果
+2025-11-12 16:03:08,639 - INFO - 视频 美股：股神写了一封告别信。【2025-11-10】 已分析过，跳过
+2025-11-12 16:03:08,640 - INFO - 频道 @SUNNYFINANCE 成功分析 2/2 个视频
+2025-11-12 16:03:09,733 - INFO - 处理频道: @David_analyze_stock (3/19)
+2025-11-12 16:03:09,735 - INFO - 从API获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的视频
+2025-11-12 16:03:09,735 - INFO - 从最新接口获取频道 UC611QOFI5itk4ZCgBiZ1WxA 的最新视频，最大数量: 50
+2025-11-12 16:03:10,271 - INFO - 找到 50 个视频
+2025-11-12 16:03:10,272 - INFO - 获取视频: 《美股最大的机会有哪些？》
+2025-11-12 16:03:10,272 - INFO - 获取视频: 《美股本周一定要关注这些个股机会》
+2025-11-12 16:03:10,274 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:03:10,366 - INFO - 视频 https://www.youtube.com/watch?v=4vOfK6HizUA 已存在，跳过视频信息存储
+2025-11-12 16:03:10,367 - INFO - 视频已存储到数据库: 《美股最大的机会有哪些？》
+2025-11-12 16:03:10,386 - INFO - 视频 https://www.youtube.com/watch?v=d39ZHDM5li8 已存在，跳过视频信息存储
+2025-11-12 16:03:10,387 - INFO - 视频已存储到数据库: 《美股本周一定要关注这些个股机会》
+2025-11-12 16:03:10,387 - INFO - 频道 @David_analyze_stock 找到 2 个视频
+2025-11-12 16:03:10,442 - INFO - 视频 《美股最大的机会有哪些？》 已分析过，跳过
+2025-11-12 16:03:10,500 - INFO - 视频 《美股本周一定要关注这些个股机会》 已分析过，跳过
+2025-11-12 16:03:10,501 - INFO - 频道 @David_analyze_stock 成功分析 2/2 个视频
+2025-11-12 16:03:11,598 - INFO - 处理频道: @RhinoFinance (4/19)
+2025-11-12 16:03:11,600 - INFO - 从API获取频道 UCFQsi7WaF5X41tcuOryDk8w 的视频
+2025-11-12 16:03:11,601 - INFO - 从最新接口获取频道 UCFQsi7WaF5X41tcuOryDk8w 的最新视频，最大数量: 50
+2025-11-12 16:03:12,359 - INFO - 找到 50 个视频
+2025-11-12 16:03:12,360 - INFO - 获取视频: 美股 AI多项利空！AMD扛起大旗！软银清仓NVDA！ORCL债券评级下调！平时不太讲的CRWV！
+2025-11-12 16:03:12,360 - INFO - 获取视频: 美股 NVDA、TSM、TSLA！“吸血鬼”医保公司再承压！UNH、BRK.B！巴菲特最后一封股东信！CTA再上移抛售点位！
+2025-11-12 16:03:12,362 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:03:12,383 - INFO - 视频已存储到数据库: 美股 AI多项利空！AMD扛起大旗！软银清仓NVDA！ORCL债券评级下调！平时不太讲的CRWV！
+2025-11-12 16:03:12,400 - INFO - 视频 https://www.youtube.com/watch?v=YZMzM8NCkz4 已存在，跳过视频信息存储
+2025-11-12 16:03:12,400 - INFO - 视频已存储到数据库: 美股 NVDA、TSM、TSLA！“吸血鬼”医保公司再承压！UNH、BRK.B！巴菲特最后一封股东信！CTA再上移抛售点位！
+2025-11-12 16:03:12,401 - INFO - 频道 @RhinoFinance 找到 2 个视频
+2025-11-12 16:03:12,459 - INFO - 开始分析视频: 美股 AI多项利空！AMD扛起大旗！软银清仓NVDA！ORCL债券评级下调！平时不太讲的CRWV！
+2025-11-12 16:03:12,459 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:04:00,298 - INFO - 视频分析完成
+2025-11-12 16:04:00,299 - INFO - 成功解析JSON，提取 7 条记录
+2025-11-12 16:04:00,752 - INFO - 成功插入 7 条分析结果
+2025-11-12 16:04:00,753 - INFO - 视频 美股 AI多项利空！AMD扛起大旗！软银清仓NVDA！ORCL债券评级下调！平时不太讲的CRWV！ 分析完成，共 7 条结果
+2025-11-12 16:04:31,029 - INFO - 视频 美股 NVDA、TSM、TSLA！“吸血鬼”医保公司再承压！UNH、BRK.B！巴菲特最后一封股东信！CTA再上移抛售点位！ 已分析过，跳过
+2025-11-12 16:04:31,030 - INFO - 频道 @RhinoFinance 成功分析 2/2 个视频
+2025-11-12 16:04:32,166 - INFO - 处理频道: @美股研究社 (5/19)
+2025-11-12 16:04:32,169 - INFO - 从API获取频道 UC1ZHl6yHVQh579wq89_PoEA 的视频
+2025-11-12 16:04:32,169 - INFO - 从最新接口获取频道 UC1ZHl6yHVQh579wq89_PoEA 的最新视频，最大数量: 50
+2025-11-12 16:04:33,050 - INFO - 找到 50 个视频
+2025-11-12 16:04:33,051 - INFO - 获取视频: NVDA两大影子股集体业绩暴雷，市场正在上演资金周期大轮动，是时候获利止盈科技股了吗？
+2025-11-12 16:04:33,051 - INFO - 获取视频: NVDA盘中上演惊魂一跳！政府开门引发三大股指反弹，市场的风险真的已经消失了吗？
+2025-11-12 16:04:33,052 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:04:33,115 - INFO - 视频已存储到数据库: NVDA两大影子股集体业绩暴雷，市场正在上演资金周期大轮动，是时候获利止盈科技股了吗？
+2025-11-12 16:04:33,127 - INFO - 视频 https://www.youtube.com/watch?v=qd9n3d3IiFM 已存在，跳过视频信息存储
+2025-11-12 16:04:33,128 - INFO - 视频已存储到数据库: NVDA盘中上演惊魂一跳！政府开门引发三大股指反弹，市场的风险真的已经消失了吗？
+2025-11-12 16:04:33,128 - INFO - 频道 @美股研究社 找到 2 个视频
+2025-11-12 16:04:33,185 - INFO - 开始分析视频: NVDA两大影子股集体业绩暴雷，市场正在上演资金周期大轮动，是时候获利止盈科技股了吗？
+2025-11-12 16:04:33,185 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:06:37,060 - INFO - 视频分析完成
+2025-11-12 16:06:37,063 - INFO - 成功解析JSON，提取 32 条记录
+2025-11-12 16:06:39,266 - INFO - 成功插入 32 条分析结果
+2025-11-12 16:06:39,266 - INFO - 视频 NVDA两大影子股集体业绩暴雷，市场正在上演资金周期大轮动，是时候获利止盈科技股了吗？ 分析完成，共 32 条结果
+2025-11-12 16:07:09,677 - INFO - 视频 NVDA盘中上演惊魂一跳！政府开门引发三大股指反弹，市场的风险真的已经消失了吗？ 已分析过，跳过
+2025-11-12 16:07:09,678 - INFO - 频道 @美股研究社 成功分析 2/2 个视频
+2025-11-12 16:07:10,749 - INFO - 处理频道: @TradesMax (6/19)
+2025-11-12 16:07:10,751 - INFO - 从API获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的视频
+2025-11-12 16:07:10,751 - INFO - 从最新接口获取频道 UCWyPo32TSKPr8Py7gb7NhYw 的最新视频，最大数量: 50
+2025-11-12 16:07:11,299 - INFO - 找到 50 个视频
+2025-11-12 16:07:11,301 - INFO - 过滤后取 0 个最新视频
+2025-11-12 16:07:11,301 - WARNING - 频道 @TradesMax 没有找到符合条件的视频
+2025-11-12 16:07:12,451 - INFO - 处理频道: @老李玩钱 (7/19)
+2025-11-12 16:07:12,453 - INFO - 从API获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的视频
+2025-11-12 16:07:12,454 - INFO - 从最新接口获取频道 UCo2gxyermsLBSCxFHvJs0Zg 的最新视频，最大数量: 50
+2025-11-12 16:07:12,920 - INFO - 找到 50 个视频
+2025-11-12 16:07:12,920 - INFO - 获取视频: 美股7巨头买入/加仓点位更新，5支依然可以买入上车
+2025-11-12 16:07:12,922 - INFO - 过滤后取 1 个最新视频
+2025-11-12 16:07:13,019 - INFO - 视频 https://www.youtube.com/watch?v=8SSYvPEbjf8 已存在，跳过视频信息存储
+2025-11-12 16:07:13,021 - INFO - 视频已存储到数据库: 美股7巨头买入/加仓点位更新，5支依然可以买入上车
+2025-11-12 16:07:13,021 - INFO - 频道 @老李玩钱 找到 1 个视频
+2025-11-12 16:07:13,083 - INFO - 视频 美股7巨头买入/加仓点位更新，5支依然可以买入上车 已分析过，跳过
+2025-11-12 16:07:13,083 - INFO - 频道 @老李玩钱 成功分析 1/1 个视频
+2025-11-12 16:07:14,226 - INFO - 处理频道: @MeiTouJun (8/19)
+2025-11-12 16:07:14,227 - INFO - 从API获取频道 UCBUH38E0ngqvmTqdchWunwQ 的视频
+2025-11-12 16:07:14,227 - INFO - 从最新接口获取频道 UCBUH38E0ngqvmTqdchWunwQ 的最新视频，最大数量: 50
+2025-11-12 16:07:14,858 - INFO - 找到 50 个视频
+2025-11-12 16:07:14,860 - INFO - 过滤后取 0 个最新视频
+2025-11-12 16:07:14,860 - WARNING - 频道 @MeiTouJun 没有找到符合条件的视频
+2025-11-12 16:07:15,996 - INFO - 处理频道: @MeiTouNews (9/19)
+2025-11-12 16:07:15,998 - INFO - 从API获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的视频
+2025-11-12 16:07:15,998 - INFO - 从最新接口获取频道 UCGpj3DO_5_TUDCNUgS9mjiQ 的最新视频，最大数量: 50
+2025-11-12 16:07:16,649 - INFO - 找到 50 个视频
+2025-11-12 16:07:16,649 - INFO - 获取视频: 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！
+2025-11-12 16:07:16,650 - INFO - 获取视频: 政府开门 利多出尽？ AI泡沫恰恰相反！闪迪成为妖股的秘密？美股以外最好的机会？
+2025-11-12 16:07:16,651 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:07:16,673 - INFO - 视频已存储到数据库: 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！
+2025-11-12 16:07:16,689 - INFO - 视频 https://www.youtube.com/watch?v=Tog33qI2aWI 已存在，跳过视频信息存储
+2025-11-12 16:07:16,690 - INFO - 视频已存储到数据库: 政府开门 利多出尽？ AI泡沫恰恰相反！闪迪成为妖股的秘密？美股以外最好的机会？
+2025-11-12 16:07:16,690 - INFO - 频道 @MeiTouNews 找到 2 个视频
+2025-11-12 16:07:16,748 - INFO - 开始分析视频: 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！
+2025-11-12 16:07:16,749 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:08:11,681 - INFO - 视频分析完成
+2025-11-12 16:08:11,683 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=ro5ASQLPG7c",
+        "blogger_name": "@MeiTouNews",
+        "video_date": "2025-11-11 20:36:11",
+        "news_event": "美股周二多数收高，大型科技股表现可
+2025-11-12 16:08:11,683 - WARNING - 视频 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！ JSON解析失败，第 1 次尝试，准备重新分析
+2025-11-12 16:08:11,683 - INFO - 开始分析视频: 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！
+2025-11-12 16:08:11,683 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:08:45,487 - INFO - 视频分析完成
+2025-11-12 16:08:45,489 - INFO - 成功解析JSON，提取 9 条记录
+2025-11-12 16:08:46,425 - INFO - 成功插入 9 条分析结果
+2025-11-12 16:08:46,425 - INFO - 视频 就业数据被曝造假？英伟达又被抛售！ AMD暴涨时代来了？ Meta发生剧变！ 分析完成，共 9 条结果
+2025-11-12 16:09:16,973 - INFO - 视频 政府开门 利多出尽？ AI泡沫恰恰相反！闪迪成为妖股的秘密？美股以外最好的机会？ 已分析过，跳过
+2025-11-12 16:09:16,974 - INFO - 频道 @MeiTouNews 成功分析 2/2 个视频
+2025-11-12 16:09:18,120 - INFO - 处理频道: @GrahamStephan (10/19)
+2025-11-12 16:09:18,122 - INFO - 从API获取频道 UCV6KDgJskWaEckne5aPA0aQ 的视频
+2025-11-12 16:09:18,122 - INFO - 从最新接口获取频道 UCV6KDgJskWaEckne5aPA0aQ 的最新视频，最大数量: 50
+2025-11-12 16:09:18,647 - INFO - 找到 50 个视频
+2025-11-12 16:09:18,648 - INFO - 获取视频: BREAKING: Trump Announces 50 Year Mortgage - What You MUST Know!
+2025-11-12 16:09:18,650 - INFO - 过滤后取 1 个最新视频
+2025-11-12 16:09:18,748 - INFO - 视频 https://www.youtube.com/watch?v=s_gAnBxoGN8 已存在，跳过视频信息存储
+2025-11-12 16:09:18,750 - INFO - 视频已存储到数据库: BREAKING: Trump Announces 50 Year Mortgage - What You MUST Know!
+2025-11-12 16:09:18,750 - INFO - 频道 @GrahamStephan 找到 1 个视频
+2025-11-12 16:09:18,808 - INFO - 视频 BREAKING: Trump Announces 50 Year Mortgage - What You MUST Know! 已分析过，跳过
+2025-11-12 16:09:18,809 - INFO - 频道 @GrahamStephan 成功分析 1/1 个视频
+2025-11-12 16:09:19,920 - INFO - 处理频道: @bellafinance (11/19)
+2025-11-12 16:09:19,922 - INFO - 从API获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的视频
+2025-11-12 16:09:19,922 - INFO - 从最新接口获取频道 UCVomjkM_t0EcctTWSE1Jvxg 的最新视频，最大数量: 50
+2025-11-12 16:09:20,545 - INFO - 找到 50 个视频
+2025-11-12 16:09:20,546 - INFO - 获取视频: 今天：市场发生了三件大事...
+2025-11-12 16:09:20,546 - INFO - 获取视频: “噩梦”终于要结束了...？关键是： 后续会如何...？
+2025-11-12 16:09:20,546 - INFO - 获取视频: 下周美股：大事提前看… 《权力的游戏》财经版！
+2025-11-12 16:09:20,547 - INFO - 过滤后取 3 个最新视频
+2025-11-12 16:09:20,571 - INFO - 视频已存储到数据库: 今天：市场发生了三件大事...
+2025-11-12 16:09:20,587 - INFO - 视频 https://www.youtube.com/watch?v=u-w-d_SDrPw 已存在，跳过视频信息存储
+2025-11-12 16:09:20,587 - INFO - 视频已存储到数据库: “噩梦”终于要结束了...？关键是： 后续会如何...？
+2025-11-12 16:09:20,603 - INFO - 视频 https://www.youtube.com/watch?v=2v0BSTwfc9Y 已存在，跳过视频信息存储
+2025-11-12 16:09:20,604 - INFO - 视频已存储到数据库: 下周美股：大事提前看… 《权力的游戏》财经版！
+2025-11-12 16:09:20,604 - INFO - 频道 @bellafinance 找到 3 个视频
+2025-11-12 16:09:20,662 - INFO - 开始分析视频: 今天：市场发生了三件大事...
+2025-11-12 16:09:20,662 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:10:33,094 - INFO - 视频分析完成
+2025-11-12 16:10:33,096 - INFO - 成功解析JSON，提取 11 条记录
+2025-11-12 16:10:34,148 - INFO - 成功插入 11 条分析结果
+2025-11-12 16:10:34,149 - INFO - 视频 今天：市场发生了三件大事... 分析完成，共 11 条结果
+2025-11-12 16:11:04,540 - INFO - 视频 “噩梦”终于要结束了...？关键是： 后续会如何...？ 已分析过，跳过
+2025-11-12 16:11:04,603 - INFO - 视频 下周美股：大事提前看… 《权力的游戏》财经版！ 已分析过，跳过
+2025-11-12 16:11:04,603 - INFO - 频道 @bellafinance 成功分析 3/3 个视频
+2025-11-12 16:11:05,727 - INFO - 处理频道: @nick_valueinvesting (12/19)
+2025-11-12 16:11:05,729 - INFO - 从API获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的视频
+2025-11-12 16:11:05,729 - INFO - 从最新接口获取频道 UCjrP2TtSTifuRJ76hW2IW1A 的最新视频，最大数量: 50
+2025-11-12 16:11:06,279 - INFO - 找到 50 个视频
+2025-11-12 16:11:06,279 - INFO - 获取视频: 健保業即將崩潰：OSCR 狂跌20%還有救嗎？Grab股東抽新加坡機票！
+2025-11-12 16:11:06,280 - INFO - 获取视频: 如果今天建倉七巨頭：我會選其中「這家」公司！
+2025-11-12 16:11:06,281 - INFO - 过滤后取 2 个最新视频
+2025-11-12 16:11:06,396 - INFO - 视频已存储到数据库: 健保業即將崩潰：OSCR 狂跌20%還有救嗎？Grab股東抽新加坡機票！
+2025-11-12 16:11:06,416 - INFO - 视频 https://www.youtube.com/watch?v=kI7EsDaQ90c 已存在，跳过视频信息存储
+2025-11-12 16:11:06,416 - INFO - 视频已存储到数据库: 如果今天建倉七巨頭：我會選其中「這家」公司！
+2025-11-12 16:11:06,416 - INFO - 频道 @nick_valueinvesting 找到 2 个视频
+2025-11-12 16:11:06,474 - INFO - 开始分析视频: 健保業即將崩潰：OSCR 狂跌20%還有救嗎？Grab股東抽新加坡機票！
+2025-11-12 16:11:06,474 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:11:38,428 - INFO - 视频分析完成
+2025-11-12 16:11:38,429 - INFO - 成功解析JSON，提取 3 条记录
+2025-11-12 16:11:38,601 - INFO - 成功插入 3 条分析结果
+2025-11-12 16:11:38,602 - INFO - 视频 健保業即將崩潰：OSCR 狂跌20%還有救嗎？Grab股東抽新加坡機票！ 分析完成，共 3 条结果
+2025-11-12 16:12:08,814 - INFO - 视频 如果今天建倉七巨頭：我會選其中「這家」公司！ 已分析过，跳过
+2025-11-12 16:12:08,814 - INFO - 频道 @nick_valueinvesting 成功分析 2/2 个视频
+2025-11-12 16:12:09,931 - INFO - 处理频道: @parkevtatevosiancfa9544 (13/19)
+2025-11-12 16:12:09,933 - INFO - 从API获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的视频
+2025-11-12 16:12:09,934 - INFO - 从最新接口获取频道 UCwKB_00dPL3x5XmHF9IJCrg 的最新视频，最大数量: 50
+2025-11-12 16:12:10,412 - INFO - 找到 50 个视频
+2025-11-12 16:12:10,413 - INFO - 获取视频: What's the Downside for Nvidia Stock? | #nvda #nvdastock #nvidiastock #nvidia #ai #trading #stocks
+2025-11-12 16:12:10,413 - INFO - 获取视频: Is Arista Networks an Undervalued AI Stock to Buy? | #anet #stockmarket #trading #stocks #investing
+2025-11-12 16:12:10,414 - INFO - 获取视频: Nvidia Stock Competitive Analysis! | #nvda #nvdastock #nvidiastock #nvidia #ai #stocks #stockmarket
+2025-11-12 16:12:10,414 - INFO - 获取视频: Should You Buy DraftKings Stock After the Huge Investor Update? | DKNG Stock Analysis
+2025-11-12 16:12:10,414 - INFO - 获取视频: Why Is The Trade Desk Stock Crashing, and is it a Buying Opportunity? | TTD Stock Analysis
+2025-11-12 16:12:10,415 - INFO - 获取视频: You Won't Believe My Surprising Palantir Stock Valuation Update! | PLTR Stock Analysis |
+2025-11-12 16:12:10,415 - INFO - 获取视频: Is GE a Cheap Dividend Stock to Buy? | #stocks #stockmarket #investing #invest #dividendstocks #ge
+2025-11-12 16:12:10,415 - INFO - 获取视频: IonQ Stock Analysis: #stocks #stockmarket #crypto #ai #trading #investing #quantumcomputing #nvda
+2025-11-12 16:12:10,416 - INFO - 获取视频: Is AMD an Undervalued AI Stock to Buy? | #amdstock #amd #stocks #trading #stockmarket #crypto #ai
+2025-11-12 16:12:10,416 - INFO - 获取视频: Upstart Stock Analysis: Buy or Sell? | #upstart #stocks #ai #aistocks #stockmarket #trading #invest
+2025-11-12 16:12:10,416 - INFO - 获取视频: Everyone is Talking About SoFi Stock! | #sofistock #sofistockanalysis #sofistockprediction #stocks
+2025-11-12 16:12:10,416 - INFO - 获取视频: Amazon Stock Investors Cheer Developments in its Lucrative AWS Segment | #amazonstock #amznstock #ai
+2025-11-12 16:12:10,417 - INFO - 获取视频: Evaluating the Upside for Nvidia Stock! | #nvda #nvdastock #nvidiastock  #ai #stocks #nvdia #trading
+2025-11-12 16:12:10,417 - INFO - 获取视频: Fantastic News for Eli Lilly Stock and Novo Nordisk Stock Investors! | #lly #nvo #stocks #trading
+2025-11-12 16:12:10,417 - INFO - 获取视频: Is General Electric an Undervalued Stock to Buy? | GE Stock Analysis
+2025-11-12 16:12:10,417 - INFO - 获取视频: Nvidia Stock Investors Will Appreciate This Analysis of its Unit Economics | #nvda #nvdastock #ai
+2025-11-12 16:12:10,417 - INFO - 获取视频: What's Going on With IonQ Stock?
+2025-11-12 16:12:10,418 - INFO - 获取视频: Should AI Stock Investors Buy Arista Networks Stock? | ANET Stock Analysis
+2025-11-12 16:12:10,418 - INFO - 获取视频: Why are Investors Excited About AST SpaceMobile Stock?
+2025-11-12 16:12:10,418 - INFO - 获取视频: What's Going on With Rigetti Stock? | RGTI Stock Analysis
+2025-11-12 16:12:10,419 - INFO - 过滤后取 20 个最新视频
+2025-11-12 16:12:10,439 - INFO - 视频已存储到数据库: What's the Downside for Nvidia Stock? | #nvda #nvdastock #nvidiastock #nvidia #ai #trading #stocks
+2025-11-12 16:12:10,457 - INFO - 视频已存储到数据库: Is Arista Networks an Undervalued AI Stock to Buy? | #anet #stockmarket #trading #stocks #investing
+2025-11-12 16:12:10,475 - INFO - 视频已存储到数据库: Nvidia Stock Competitive Analysis! | #nvda #nvdastock #nvidiastock #nvidia #ai #stocks #stockmarket
+2025-11-12 16:12:10,492 - INFO - 视频已存储到数据库: Should You Buy DraftKings Stock After the Huge Investor Update? | DKNG Stock Analysis
+2025-11-12 16:12:10,510 - INFO - 视频已存储到数据库: Why Is The Trade Desk Stock Crashing, and is it a Buying Opportunity? | TTD Stock Analysis
+2025-11-12 16:12:10,527 - INFO - 视频已存储到数据库: You Won't Believe My Surprising Palantir Stock Valuation Update! | PLTR Stock Analysis |
+2025-11-12 16:12:10,545 - INFO - 视频已存储到数据库: Is GE a Cheap Dividend Stock to Buy? | #stocks #stockmarket #investing #invest #dividendstocks #ge
+2025-11-12 16:12:10,560 - INFO - 视频 https://www.youtube.com/watch?v=lze8CehQUOs 已存在，跳过视频信息存储
+2025-11-12 16:12:10,561 - INFO - 视频已存储到数据库: IonQ Stock Analysis: #stocks #stockmarket #crypto #ai #trading #investing #quantumcomputing #nvda
+2025-11-12 16:12:10,576 - INFO - 视频 https://www.youtube.com/watch?v=18c_bebEbAM 已存在，跳过视频信息存储
+2025-11-12 16:12:10,577 - INFO - 视频已存储到数据库: Is AMD an Undervalued AI Stock to Buy? | #amdstock #amd #stocks #trading #stockmarket #crypto #ai
+2025-11-12 16:12:10,592 - INFO - 视频 https://www.youtube.com/watch?v=S_fSInIiVTA 已存在，跳过视频信息存储
+2025-11-12 16:12:10,592 - INFO - 视频已存储到数据库: Upstart Stock Analysis: Buy or Sell? | #upstart #stocks #ai #aistocks #stockmarket #trading #invest
+2025-11-12 16:12:10,607 - INFO - 视频 https://www.youtube.com/watch?v=tHPZ-o_O_p0 已存在，跳过视频信息存储
+2025-11-12 16:12:10,608 - INFO - 视频已存储到数据库: Everyone is Talking About SoFi Stock! | #sofistock #sofistockanalysis #sofistockprediction #stocks
+2025-11-12 16:12:10,624 - INFO - 视频 https://www.youtube.com/watch?v=m9WRZ4Hadgk 已存在，跳过视频信息存储
+2025-11-12 16:12:10,624 - INFO - 视频已存储到数据库: Amazon Stock Investors Cheer Developments in its Lucrative AWS Segment | #amazonstock #amznstock #ai
+2025-11-12 16:12:10,639 - INFO - 视频 https://www.youtube.com/watch?v=9xbMbP5vlDA 已存在，跳过视频信息存储
+2025-11-12 16:12:10,640 - INFO - 视频已存储到数据库: Evaluating the Upside for Nvidia Stock! | #nvda #nvdastock #nvidiastock  #ai #stocks #nvdia #trading
+2025-11-12 16:12:10,654 - INFO - 视频 https://www.youtube.com/watch?v=nkIUtb__330 已存在，跳过视频信息存储
+2025-11-12 16:12:10,654 - INFO - 视频已存储到数据库: Fantastic News for Eli Lilly Stock and Novo Nordisk Stock Investors! | #lly #nvo #stocks #trading
+2025-11-12 16:12:10,668 - INFO - 视频 https://www.youtube.com/watch?v=zfk7KLfvSs0 已存在，跳过视频信息存储
+2025-11-12 16:12:10,668 - INFO - 视频已存储到数据库: Is General Electric an Undervalued Stock to Buy? | GE Stock Analysis
+2025-11-12 16:12:10,682 - INFO - 视频 https://www.youtube.com/watch?v=N1ReiIMHpDU 已存在，跳过视频信息存储
+2025-11-12 16:12:10,682 - INFO - 视频已存储到数据库: Nvidia Stock Investors Will Appreciate This Analysis of its Unit Economics | #nvda #nvdastock #ai
+2025-11-12 16:12:10,697 - INFO - 视频 https://www.youtube.com/watch?v=cvl-y8KrspI 已存在，跳过视频信息存储
+2025-11-12 16:12:10,698 - INFO - 视频已存储到数据库: What's Going on With IonQ Stock?
+2025-11-12 16:12:10,713 - INFO - 视频 https://www.youtube.com/watch?v=0PZY95nh8o0 已存在，跳过视频信息存储
+2025-11-12 16:12:10,714 - INFO - 视频已存储到数据库: Should AI Stock Investors Buy Arista Networks Stock? | ANET Stock Analysis
+2025-11-12 16:12:10,729 - INFO - 视频 https://www.youtube.com/watch?v=akEG6M46oa0 已存在，跳过视频信息存储
+2025-11-12 16:12:10,730 - INFO - 视频已存储到数据库: Why are Investors Excited About AST SpaceMobile Stock?
+2025-11-12 16:12:10,744 - INFO - 视频 https://www.youtube.com/watch?v=swykIJ4etrM 已存在，跳过视频信息存储
+2025-11-12 16:12:10,745 - INFO - 视频已存储到数据库: What's Going on With Rigetti Stock? | RGTI Stock Analysis
+2025-11-12 16:12:10,745 - INFO - 频道 @parkevtatevosiancfa9544 找到 20 个视频
+2025-11-12 16:12:10,801 - INFO - 开始分析视频: What's the Downside for Nvidia Stock? | #nvda #nvdastock #nvidiastock #nvidia #ai #trading #stocks
+2025-11-12 16:12:10,801 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:13:07,189 - INFO - 视频分析完成
+2025-11-12 16:13:07,192 - INFO - 成功解析JSON，提取 4 条记录
+2025-11-12 16:13:07,544 - INFO - 成功插入 4 条分析结果
+2025-11-12 16:13:07,544 - INFO - 视频 What's the Downside for Nvidia Stock? | #nvda #nvdastock #nvidiastock #nvidia #ai #trading #stocks 分析完成，共 4 条结果
+2025-11-12 16:13:37,748 - INFO - 开始分析视频: Is Arista Networks an Undervalued AI Stock to Buy? | #anet #stockmarket #trading #stocks #investing
+2025-11-12 16:13:37,748 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:14:15,103 - INFO - 视频分析完成
+2025-11-12 16:14:15,105 - INFO - 成功解析JSON，提取 6 条记录
+2025-11-12 16:14:15,520 - INFO - 成功插入 6 条分析结果
+2025-11-12 16:14:15,521 - INFO - 视频 Is Arista Networks an Undervalued AI Stock to Buy? | #anet #stockmarket #trading #stocks #investing 分析完成，共 6 条结果
+2025-11-12 16:14:45,730 - INFO - 开始分析视频: Nvidia Stock Competitive Analysis! | #nvda #nvdastock #nvidiastock #nvidia #ai #stocks #stockmarket
+2025-11-12 16:14:45,731 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:15:22,205 - INFO - 视频分析完成
+2025-11-12 16:15:22,207 - INFO - 成功解析JSON，提取 9 条记录
+2025-11-12 16:15:22,794 - INFO - 成功插入 9 条分析结果
+2025-11-12 16:15:22,794 - INFO - 视频 Nvidia Stock Competitive Analysis! | #nvda #nvdastock #nvidiastock #nvidia #ai #stocks #stockmarket 分析完成，共 9 条结果
+2025-11-12 16:15:53,432 - INFO - 开始分析视频: Should You Buy DraftKings Stock After the Huge Investor Update? | DKNG Stock Analysis
+2025-11-12 16:15:53,433 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:16:47,683 - INFO - 视频分析完成
+2025-11-12 16:16:47,684 - INFO - 成功解析JSON，提取 11 条记录
+2025-11-12 16:16:48,322 - INFO - 成功插入 11 条分析结果
+2025-11-12 16:16:48,323 - INFO - 视频 Should You Buy DraftKings Stock After the Huge Investor Update? | DKNG Stock Analysis 分析完成，共 11 条结果
+2025-11-12 16:17:18,532 - INFO - 开始分析视频: Why Is The Trade Desk Stock Crashing, and is it a Buying Opportunity? | TTD Stock Analysis
+2025-11-12 16:17:18,532 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:18:03,870 - INFO - 视频分析完成
+2025-11-12 16:18:03,872 - INFO - 成功解析JSON，提取 22 条记录
+2025-11-12 16:18:05,086 - INFO - 成功插入 22 条分析结果
+2025-11-12 16:18:05,086 - INFO - 视频 Why Is The Trade Desk Stock Crashing, and is it a Buying Opportunity? | TTD Stock Analysis 分析完成，共 22 条结果
+2025-11-12 16:18:35,228 - INFO - 开始分析视频: You Won't Believe My Surprising Palantir Stock Valuation Update! | PLTR Stock Analysis |
+2025-11-12 16:18:35,228 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:19:08,955 - INFO - 视频分析完成
+2025-11-12 16:19:08,957 - INFO - 成功解析JSON，提取 11 条记录
+2025-11-12 16:19:09,496 - INFO - 成功插入 11 条分析结果
+2025-11-12 16:19:09,497 - INFO - 视频 You Won't Believe My Surprising Palantir Stock Valuation Update! | PLTR Stock Analysis | 分析完成，共 11 条结果
+2025-11-12 16:19:39,875 - INFO - 开始分析视频: Is GE a Cheap Dividend Stock to Buy? | #stocks #stockmarket #investing #invest #dividendstocks #ge
+2025-11-12 16:19:39,875 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:20:21,500 - INFO - 视频分析完成
+2025-11-12 16:20:21,501 - INFO - 成功解析JSON，提取 3 条记录
+2025-11-12 16:20:21,674 - INFO - 成功插入 3 条分析结果
+2025-11-12 16:20:21,675 - INFO - 视频 Is GE a Cheap Dividend Stock to Buy? | #stocks #stockmarket #investing #invest #dividendstocks #ge 分析完成，共 3 条结果
+2025-11-12 16:20:52,076 - INFO - 视频 IonQ Stock Analysis: #stocks #stockmarket #crypto #ai #trading #investing #quantumcomputing #nvda 已分析过，跳过
+2025-11-12 16:20:52,136 - INFO - 视频 Is AMD an Undervalued AI Stock to Buy? | #amdstock #amd #stocks #trading #stockmarket #crypto #ai 已分析过，跳过
+2025-11-12 16:20:52,193 - INFO - 视频 Upstart Stock Analysis: Buy or Sell? | #upstart #stocks #ai #aistocks #stockmarket #trading #invest 已分析过，跳过
+2025-11-12 16:20:52,249 - INFO - 视频 Everyone is Talking About SoFi Stock! | #sofistock #sofistockanalysis #sofistockprediction #stocks 已分析过，跳过
+2025-11-12 16:20:52,305 - INFO - 视频 Amazon Stock Investors Cheer Developments in its Lucrative AWS Segment | #amazonstock #amznstock #ai 已分析过，跳过
+2025-11-12 16:20:52,361 - INFO - 视频 Evaluating the Upside for Nvidia Stock! | #nvda #nvdastock #nvidiastock  #ai #stocks #nvdia #trading 已分析过，跳过
+2025-11-12 16:20:52,416 - INFO - 视频 Fantastic News for Eli Lilly Stock and Novo Nordisk Stock Investors! | #lly #nvo #stocks #trading 已分析过，跳过
+2025-11-12 16:20:52,470 - INFO - 视频 Is General Electric an Undervalued Stock to Buy? | GE Stock Analysis 已分析过，跳过
+2025-11-12 16:20:52,527 - INFO - 视频 Nvidia Stock Investors Will Appreciate This Analysis of its Unit Economics | #nvda #nvdastock #ai 已分析过，跳过
+2025-11-12 16:20:52,582 - INFO - 视频 What's Going on With IonQ Stock? 已分析过，跳过
+2025-11-12 16:20:52,637 - INFO - 视频 Should AI Stock Investors Buy Arista Networks Stock? | ANET Stock Analysis 已分析过，跳过
+2025-11-12 16:20:52,692 - INFO - 视频 Why are Investors Excited About AST SpaceMobile Stock? 已分析过，跳过
+2025-11-12 16:20:52,746 - INFO - 视频 What's Going on With Rigetti Stock? | RGTI Stock Analysis 已分析过，跳过
+2025-11-12 16:20:52,746 - INFO - 频道 @parkevtatevosiancfa9544 成功分析 20/20 个视频
+2025-11-12 16:20:53,892 - INFO - 处理频道: @StockChartsTV (14/19)
+2025-11-12 16:20:53,894 - INFO - 从API获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的视频
+2025-11-12 16:20:53,894 - INFO - 从最新接口获取频道 UC-W7dUPnSvZ4oTe_8vhk-qQ 的最新视频，最大数量: 50
+2025-11-12 16:20:56,492 - INFO - 找到 50 个视频
+2025-11-12 16:20:56,492 - INFO - 获取视频: The Tariff Relief Playbook: 10 Stocks with Upside Potential
+2025-11-12 16:20:56,494 - INFO - 过滤后取 1 个最新视频
+2025-11-12 16:20:56,589 - INFO - 视频 https://www.youtube.com/watch?v=nLbLvTCc3Kg 已存在，跳过视频信息存储
+2025-11-12 16:20:56,590 - INFO - 视频已存储到数据库: The Tariff Relief Playbook: 10 Stocks with Upside Potential
+2025-11-12 16:20:56,590 - INFO - 频道 @StockChartsTV 找到 1 个视频
+2025-11-12 16:20:56,649 - INFO - 视频 The Tariff Relief Playbook: 10 Stocks with Upside Potential 已分析过，跳过
+2025-11-12 16:20:56,650 - INFO - 频道 @StockChartsTV 成功分析 1/1 个视频
+2025-11-12 16:20:57,795 - INFO - 处理频道: @claytrader (15/19)
+2025-11-12 16:20:57,797 - INFO - 从API获取频道 UCn2JOViAAWssWefchGpTNvw 的视频
+2025-11-12 16:20:57,797 - INFO - 从最新接口获取频道 UCn2JOViAAWssWefchGpTNvw 的最新视频，最大数量: 50
+2025-11-12 16:20:58,964 - INFO - 找到 50 个视频
+2025-11-12 16:20:58,966 - INFO - 过滤后取 0 个最新视频
+2025-11-12 16:20:58,966 - WARNING - 频道 @claytrader 没有找到符合条件的视频
+2025-11-12 16:21:00,111 - INFO - 处理频道: @investorsbusinessdaily (16/19)
+2025-11-12 16:21:00,114 - INFO - 从API获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的视频
+2025-11-12 16:21:00,114 - INFO - 从最新接口获取频道 UC5fZv7bPcF5j2RsfO-9OiLA 的最新视频，最大数量: 50
+2025-11-12 16:21:01,645 - INFO - 找到 50 个视频
+2025-11-12 16:21:01,647 - INFO - 获取视频: Mixed But Positive Market Action; Eli Lilly, Deutsche Bank, Nebius In Focus | Stock Market Today
+2025-11-12 16:21:01,647 - INFO - 获取视频: November 18, 2025 | SwingTrader Status Update
+2025-11-12 16:21:01,648 - INFO - 获取视频: Market Gets Much Needed Buying Oomph; Argenx, VanEck Semi, Kinross In Focus | Stock Market Today
+2025-11-12 16:21:01,648 - INFO - 获取视频: How This Schwab Strategist Uses Options To Handle Earnings Season Volatility  | IBD
+2025-11-12 16:21:01,649 - INFO - 过滤后取 4 个最新视频
+2025-11-12 16:21:01,738 - INFO - 视频已存储到数据库: Mixed But Positive Market Action; Eli Lilly, Deutsche Bank, Nebius In Focus | Stock Market Today
+2025-11-12 16:21:01,759 - INFO - 视频已存储到数据库: November 18, 2025 | SwingTrader Status Update
+2025-11-12 16:21:01,775 - INFO - 视频 https://www.youtube.com/watch?v=cb8up3HVXis 已存在，跳过视频信息存储
+2025-11-12 16:21:01,775 - INFO - 视频已存储到数据库: Market Gets Much Needed Buying Oomph; Argenx, VanEck Semi, Kinross In Focus | Stock Market Today
+2025-11-12 16:21:01,791 - INFO - 视频 https://www.youtube.com/watch?v=mZk8OXantkw 已存在，跳过视频信息存储
+2025-11-12 16:21:01,792 - INFO - 视频已存储到数据库: How This Schwab Strategist Uses Options To Handle Earnings Season Volatility  | IBD
+2025-11-12 16:21:01,792 - INFO - 频道 @investorsbusinessdaily 找到 4 个视频
+2025-11-12 16:21:01,876 - INFO - 开始分析视频: Mixed But Positive Market Action; Eli Lilly, Deutsche Bank, Nebius In Focus | Stock Market Today
+2025-11-12 16:21:01,876 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:22:22,644 - INFO - 视频分析完成
+2025-11-12 16:22:22,646 - INFO - 成功解析JSON，提取 25 条记录
+2025-11-12 16:22:24,313 - INFO - 成功插入 25 条分析结果
+2025-11-12 16:22:24,314 - INFO - 视频 Mixed But Positive Market Action; Eli Lilly, Deutsche Bank, Nebius In Focus | Stock Market Today 分析完成，共 25 条结果
+2025-11-12 16:22:54,517 - INFO - 开始分析视频: November 18, 2025 | SwingTrader Status Update
+2025-11-12 16:22:54,517 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:23:11,079 - INFO - 视频分析完成
+2025-11-12 16:23:11,080 - ERROR - JSON解析失败，内容开头: 抱歉，我无法直接访问外部网站链接（例如YouTube视频）。因此，我无法观看并分析您提供的视频内容（https://www.youtube.com/watch?v=bMxXwwelC-o）以提取新闻事件、作者观点和股票预测。
+
+为了能够按照您指定的JSON格式进行深度分析，请您提供视频内容的文字稿或详细摘要。一旦获得这些信息，我将非常乐意按照您的所有要求进行处理，并严格输出为所需的JSON格式。
+2025-11-12 16:23:11,080 - WARNING - 视频 November 18, 2025 | SwingTrader Status Update JSON解析失败，第 1 次尝试，准备重新分析
+2025-11-12 16:23:11,080 - INFO - 开始分析视频: November 18, 2025 | SwingTrader Status Update
+2025-11-12 16:23:11,080 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:23:39,532 - INFO - 视频分析完成
+2025-11-12 16:23:39,534 - INFO - 成功解析JSON，提取 11 条记录
+2025-11-12 16:23:40,219 - INFO - 成功插入 11 条分析结果
+2025-11-12 16:23:40,220 - INFO - 视频 November 18, 2025 | SwingTrader Status Update 分析完成，共 11 条结果
+2025-11-12 16:24:10,430 - INFO - 视频 Market Gets Much Needed Buying Oomph; Argenx, VanEck Semi, Kinross In Focus | Stock Market Today 已分析过，跳过
+2025-11-12 16:24:10,485 - INFO - 视频 How This Schwab Strategist Uses Options To Handle Earnings Season Volatility  | IBD 已分析过，跳过
+2025-11-12 16:24:10,485 - INFO - 频道 @investorsbusinessdaily 成功分析 4/4 个视频
+2025-11-12 16:24:11,612 - INFO - 处理频道: @StockswithJosh (17/19)
+2025-11-12 16:24:11,615 - INFO - 从API获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的视频
+2025-11-12 16:24:11,615 - INFO - 从最新接口获取频道 UCNttUtm9vloDjo-a2jqkoNQ 的最新视频，最大数量: 50
+2025-11-12 16:24:12,113 - INFO - 找到 50 个视频
+2025-11-12 16:24:12,114 - INFO - 获取视频: Top Stock Pick for November 🚀 Don't Miss the Extended Move
+2025-11-12 16:24:12,114 - INFO - 获取视频: META Just Bounced HARD — Next Target is in Sight! 🎯
+2025-11-12 16:24:12,115 - INFO - 获取视频: Rigetti vs BBAI: Which AI Stock Will Survive Earnings? 🔥
+2025-11-12 16:24:12,115 - INFO - 获取视频: Bullish Signals 🔃 Can it be trusted? 🚨 Follow the Charts
+2025-11-12 16:24:12,115 - INFO - 获取视频: The Easiest Market Structure Hack
+2025-11-12 16:24:12,115 - INFO - 获取视频: Not Every Trade Wins — But Here’s How I Stay Profitable 💸
+2025-11-12 16:24:12,116 - INFO - 获取视频: Wall Street Still Believes in This Beaten-Down AI Gem 👀
+2025-11-12 16:24:12,116 - INFO - 获取视频: Strong Earnings… So Why Is the Market Falling? 🤔
+2025-11-12 16:24:12,116 - INFO - 获取视频: Missed the Dip? Relief Might Be Coming SOON! ⏳
+2025-11-12 16:24:12,117 - INFO - 过滤后取 9 个最新视频
+2025-11-12 16:24:12,182 - INFO - 视频已存储到数据库: Top Stock Pick for November 🚀 Don't Miss the Extended Move
+2025-11-12 16:24:12,204 - INFO - 视频已存储到数据库: META Just Bounced HARD — Next Target is in Sight! 🎯
+2025-11-12 16:24:12,222 - INFO - 视频已存储到数据库: Rigetti vs BBAI: Which AI Stock Will Survive Earnings? 🔥
+2025-11-12 16:24:12,238 - INFO - 视频 https://www.youtube.com/watch?v=58u2AUoK-E0 已存在，跳过视频信息存储
+2025-11-12 16:24:12,239 - INFO - 视频已存储到数据库: Bullish Signals 🔃 Can it be trusted? 🚨 Follow the Charts
+2025-11-12 16:24:12,255 - INFO - 视频 https://www.youtube.com/watch?v=NX2RbRpdKoI 已存在，跳过视频信息存储
+2025-11-12 16:24:12,256 - INFO - 视频已存储到数据库: The Easiest Market Structure Hack
+2025-11-12 16:24:12,271 - INFO - 视频 https://www.youtube.com/watch?v=PTiXFKx7c04 已存在，跳过视频信息存储
+2025-11-12 16:24:12,272 - INFO - 视频已存储到数据库: Not Every Trade Wins — But Here’s How I Stay Profitable 💸
+2025-11-12 16:24:12,286 - INFO - 视频 https://www.youtube.com/watch?v=-2C5DEynS94 已存在，跳过视频信息存储
+2025-11-12 16:24:12,287 - INFO - 视频已存储到数据库: Wall Street Still Believes in This Beaten-Down AI Gem 👀
+2025-11-12 16:24:12,303 - INFO - 视频 https://www.youtube.com/watch?v=FI8K8epp_uk 已存在，跳过视频信息存储
+2025-11-12 16:24:12,304 - INFO - 视频已存储到数据库: Strong Earnings… So Why Is the Market Falling? 🤔
+2025-11-12 16:24:12,319 - INFO - 视频 https://www.youtube.com/watch?v=f8s-p8_QlT4 已存在，跳过视频信息存储
+2025-11-12 16:24:12,320 - INFO - 视频已存储到数据库: Missed the Dip? Relief Might Be Coming SOON! ⏳
+2025-11-12 16:24:12,320 - INFO - 频道 @StockswithJosh 找到 9 个视频
+2025-11-12 16:24:12,375 - INFO - 开始分析视频: Top Stock Pick for November 🚀 Don't Miss the Extended Move
+2025-11-12 16:24:12,375 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:25:16,932 - INFO - 视频分析完成
+2025-11-12 16:25:16,934 - ERROR - JSON解析失败，内容开头: [
+    {
+        "video_url": "https://www.youtube.com/watch?v=VumZFxoSiTE",
+        "blogger_name": "@StockswithJosh",
+        "video_date": "2025-11-11 18:45:55",
+        "news_event": "股市整体下跌，华尔街避险情
+2025-11-12 16:25:16,934 - WARNING - 视频 Top Stock Pick for November 🚀 Don't Miss the Extended Move JSON解析失败，第 1 次尝试，准备重新分析
+2025-11-12 16:25:16,935 - INFO - 开始分析视频: Top Stock Pick for November 🚀 Don't Miss the Extended Move
+2025-11-12 16:25:16,935 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:26:08,236 - INFO - 视频分析完成
+2025-11-12 16:26:08,239 - INFO - 成功解析JSON，提取 27 条记录
+2025-11-12 16:26:10,161 - INFO - 成功插入 27 条分析结果
+2025-11-12 16:26:10,162 - INFO - 视频 Top Stock Pick for November 🚀 Don't Miss the Extended Move 分析完成，共 27 条结果
+2025-11-12 16:26:40,721 - INFO - 开始分析视频: META Just Bounced HARD — Next Target is in Sight! 🎯
+2025-11-12 16:26:40,722 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:27:24,934 - INFO - 视频分析完成
+2025-11-12 16:27:24,937 - INFO - 成功解析JSON，提取 7 条记录
+2025-11-12 16:27:25,665 - INFO - 成功插入 7 条分析结果
+2025-11-12 16:27:25,666 - INFO - 视频 META Just Bounced HARD — Next Target is in Sight! 🎯 分析完成，共 7 条结果
+2025-11-12 16:27:56,257 - INFO - 开始分析视频: Rigetti vs BBAI: Which AI Stock Will Survive Earnings? 🔥
+2025-11-12 16:27:56,258 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:28:32,775 - INFO - 视频分析完成
+2025-11-12 16:28:32,777 - INFO - 成功解析JSON，提取 2 条记录
+2025-11-12 16:28:33,343 - INFO - 成功插入 2 条分析结果
+2025-11-12 16:28:33,344 - INFO - 视频 Rigetti vs BBAI: Which AI Stock Will Survive Earnings? 🔥 分析完成，共 2 条结果
+2025-11-12 16:29:03,640 - INFO - 视频 Bullish Signals 🔃 Can it be trusted? 🚨 Follow the Charts 已分析过，跳过
+2025-11-12 16:29:03,698 - INFO - 视频 The Easiest Market Structure Hack 已分析过，跳过
+2025-11-12 16:29:03,754 - INFO - 视频 Not Every Trade Wins — But Here’s How I Stay Profitable 💸 已分析过，跳过
+2025-11-12 16:29:03,810 - INFO - 视频 Wall Street Still Believes in This Beaten-Down AI Gem 👀 已分析过，跳过
+2025-11-12 16:29:03,866 - INFO - 视频 Strong Earnings… So Why Is the Market Falling? 🤔 已分析过，跳过
+2025-11-12 16:29:03,922 - INFO - 视频 Missed the Dip? Relief Might Be Coming SOON! ⏳ 已分析过，跳过
+2025-11-12 16:29:03,922 - INFO - 频道 @StockswithJosh 成功分析 9/9 个视频
+2025-11-12 16:29:05,050 - INFO - 处理频道: @MarkRoussinCPA (18/19)
+2025-11-12 16:29:05,052 - INFO - 从API获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的视频
+2025-11-12 16:29:05,052 - INFO - 从最新接口获取频道 UCC7xhD0o7FBHdKXZxMRFspQ 的最新视频，最大数量: 50
+2025-11-12 16:29:06,212 - INFO - 找到 50 个视频
+2025-11-12 16:29:06,212 - INFO - 获取视频: I'm BUYING the DIP in These 3 Stocks
+2025-11-12 16:29:06,214 - INFO - 过滤后取 1 个最新视频
+2025-11-12 16:29:06,386 - INFO - 视频已存储到数据库: I'm BUYING the DIP in These 3 Stocks
+2025-11-12 16:29:06,386 - INFO - 频道 @MarkRoussinCPA 找到 1 个视频
+2025-11-12 16:29:06,461 - INFO - 开始分析视频: I'm BUYING the DIP in These 3 Stocks
+2025-11-12 16:29:06,462 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 16:30:00,384 - INFO - 视频分析完成
+2025-11-12 16:30:00,387 - INFO - 成功解析JSON，提取 7 条记录
+2025-11-12 16:30:00,933 - INFO - 成功插入 7 条分析结果
+2025-11-12 16:30:00,934 - INFO - 视频 I'm BUYING the DIP in These 3 Stocks 分析完成，共 7 条结果
+2025-11-12 16:30:30,943 - INFO - 频道 @MarkRoussinCPA 成功分析 1/1 个视频
+2025-11-12 16:30:32,019 - INFO - 处理频道: @AverageJoeInvestor (19/19)
+2025-11-12 16:30:32,022 - INFO - 从API获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的视频
+2025-11-12 16:30:32,022 - INFO - 从最新接口获取频道 UCN9_N18CDKFh2n1rjd41NvQ 的最新视频，最大数量: 50
+2025-11-12 16:30:32,728 - INFO - 找到 50 个视频
+2025-11-12 16:30:32,729 - INFO - 过滤后取 0 个最新视频
+2025-11-12 16:30:32,729 - WARNING - 频道 @AverageJoeInvestor 没有找到符合条件的视频
+2025-11-12 16:30:33,860 - INFO - 管道运行完成！成功处理 19/19 个频道
+2025-11-12 16:30:33,861 - INFO - YouTube视频分析完成
+2025-11-12 16:30:33,861 - INFO - 跳过主分析和结果报告生成
+2025-11-12 16:30:33,861 - INFO - 每日自动分析流程完成！
+2025-11-12 17:30:03,519 - INFO - 开始每日自动分析流程
+2025-11-12 17:30:03,758 - INFO - 今日 (2025-11-12) 是交易日，执行完整分析流程
+2025-11-12 17:30:03,759 - INFO - 跳过YouTube视频分析步骤
+2025-11-12 17:30:03,759 - INFO - 步骤2: 开始主分析...
+2025-11-12 17:30:03,767 - INFO - 数据库表初始化完成
+2025-11-12 17:30:03,768 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:03,768 - INFO - 主分析器初始化成功
+2025-11-12 17:30:03,996 - INFO - 开始主分析
+2025-11-12 17:30:03,997 - INFO - 时间范围: 2025-11-11 00:00:00 到 2025-11-12 04:00:00
+2025-11-12 17:30:03,997 - INFO - 分析股票: ['SPY', 'QQQ', 'GOOGL', 'AAPL', 'NVDA', 'META', 'AMZN', 'MSFT', 'TSLA']
+2025-11-12 17:30:04,533 - INFO - 获取到 106 条原始数据
+2025-11-12 17:30:04,533 - INFO - 开始并行分析 9 个股票，使用 9 个线程
+2025-11-12 17:30:04,534 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,535 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,535 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,535 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,536 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,536 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,537 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,537 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,537 - INFO - Gemini客户端初始化成功
+2025-11-12 17:30:04,544 - INFO - 开始分析股票 AAPL 的主数据
+2025-11-12 17:30:04,549 - INFO - 开始分析股票 AMZN 的主数据
+2025-11-12 17:30:04,552 - INFO - 开始分析股票 GOOGL 的主数据
+2025-11-12 17:30:04,556 - INFO - 开始分析股票 META 的主数据
+2025-11-12 17:30:04,560 - INFO - 开始分析股票 MSFT 的主数据
+2025-11-12 17:30:04,562 - INFO - 开始分析股票 NVDA 的主数据
+2025-11-12 17:30:04,565 - INFO - 开始分析股票 QQQ 的主数据
+2025-11-12 17:30:04,569 - INFO - 开始分析股票 SPY 的主数据
+2025-11-12 17:30:04,572 - INFO - 开始分析股票 TSLA 的主数据
+2025-11-12 17:30:04,574 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,577 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,581 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,583 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,588 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,594 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,596 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,598 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:04,600 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:30:19,419 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:19,420 - INFO - 股票 TSLA 主分析完成
+2025-11-12 17:30:19,752 - INFO - 成功插入股票 TSLA 的主分析结果
+2025-11-12 17:30:19,753 - INFO - 股票 TSLA 分析完成，总分: -0.300
+2025-11-12 17:30:19,754 - INFO - 股票 TSLA 处理成功
+2025-11-12 17:30:22,006 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:22,007 - INFO - 股票 AAPL 主分析完成
+2025-11-12 17:30:22,298 - INFO - 成功插入股票 AAPL 的主分析结果
+2025-11-12 17:30:22,299 - INFO - 股票 AAPL 分析完成，总分: 0.625
+2025-11-12 17:30:22,299 - INFO - 股票 AAPL 处理成功
+2025-11-12 17:30:25,486 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:25,486 - INFO - 股票 MSFT 主分析完成
+2025-11-12 17:30:25,530 - INFO - 成功插入股票 MSFT 的主分析结果
+2025-11-12 17:30:25,531 - INFO - 股票 MSFT 分析完成，总分: -0.080
+2025-11-12 17:30:25,531 - INFO - 股票 MSFT 处理成功
+2025-11-12 17:30:25,920 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:25,920 - INFO - 股票 AMZN 主分析完成
+2025-11-12 17:30:25,942 - INFO - 成功插入股票 AMZN 的主分析结果
+2025-11-12 17:30:25,943 - INFO - 股票 AMZN 分析完成，总分: -0.170
+2025-11-12 17:30:25,943 - INFO - 股票 AMZN 处理成功
+2025-11-12 17:30:30,475 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:30,476 - INFO - 股票 GOOGL 主分析完成
+2025-11-12 17:30:30,647 - INFO - 成功插入股票 GOOGL 的主分析结果
+2025-11-12 17:30:30,648 - INFO - 股票 GOOGL 分析完成，总分: -0.033
+2025-11-12 17:30:30,648 - INFO - 股票 GOOGL 处理成功
+2025-11-12 17:30:56,386 - INFO - 主分析JSON解析成功
+2025-11-12 17:30:56,388 - INFO - 股票 META 主分析完成
+2025-11-12 17:30:56,441 - INFO - 成功插入股票 META 的主分析结果
+2025-11-12 17:30:56,442 - INFO - 股票 META 分析完成，总分: -0.120
+2025-11-12 17:30:56,443 - INFO - 股票 META 处理成功
+2025-11-12 17:31:00,371 - INFO - 主分析JSON解析成功
+2025-11-12 17:31:00,372 - INFO - 股票 QQQ 主分析完成
+2025-11-12 17:31:00,435 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.21秒后重试
+2025-11-12 17:31:00,811 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.31秒后重试
+2025-11-12 17:31:01,289 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.45秒后重试
+2025-11-12 17:31:01,896 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.41秒后重试
+2025-11-12 17:31:02,473 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:31:02,474 - WARNING - 股票 QQQ 第 1 次尝试失败: unable to open database file
+2025-11-12 17:31:02,474 - INFO - Gemini客户端初始化成功
+2025-11-12 17:31:02,475 - INFO - 开始分析股票 QQQ 的主数据
+2025-11-12 17:31:02,475 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:31:11,630 - INFO - 主分析JSON解析成功
+2025-11-12 17:31:11,631 - INFO - 股票 NVDA 主分析完成
+2025-11-12 17:31:11,726 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.21秒后重试
+2025-11-12 17:31:12,092 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.60秒后重试
+2025-11-12 17:31:12,756 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.35秒后重试
+2025-11-12 17:31:13,274 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.61秒后重试
+2025-11-12 17:31:14,019 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:31:14,019 - WARNING - 股票 NVDA 第 1 次尝试失败: unable to open database file
+2025-11-12 17:31:14,020 - INFO - Gemini客户端初始化成功
+2025-11-12 17:31:14,022 - INFO - 开始分析股票 NVDA 的主数据
+2025-11-12 17:31:14,022 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:31:21,482 - INFO - 主分析JSON解析成功
+2025-11-12 17:31:21,483 - INFO - 股票 SPY 主分析完成
+2025-11-12 17:31:21,672 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.74秒后重试
+2025-11-12 17:31:22,566 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.59秒后重试
+2025-11-12 17:31:23,326 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.51秒后重试
+2025-11-12 17:31:23,987 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.90秒后重试
+2025-11-12 17:31:25,032 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:31:25,032 - WARNING - 股票 SPY 第 1 次尝试失败: unable to open database file
+2025-11-12 17:31:25,033 - INFO - Gemini客户端初始化成功
+2025-11-12 17:31:25,034 - INFO - 开始分析股票 SPY 的主数据
+2025-11-12 17:31:25,034 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:31:45,639 - INFO - 主分析JSON解析成功
+2025-11-12 17:31:45,641 - INFO - 股票 QQQ 主分析完成
+2025-11-12 17:31:45,701 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.86秒后重试
+2025-11-12 17:31:46,734 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.90秒后重试
+2025-11-12 17:31:47,797 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.38秒后重试
+2025-11-12 17:31:48,343 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.56秒后重试
+2025-11-12 17:31:49,020 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:31:49,022 - WARNING - 股票 QQQ 第 2 次尝试失败: unable to open database file
+2025-11-12 17:31:49,023 - INFO - Gemini客户端初始化成功
+2025-11-12 17:31:49,025 - INFO - 开始分析股票 QQQ 的主数据
+2025-11-12 17:31:49,026 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:32:33,666 - INFO - 主分析JSON解析成功
+2025-11-12 17:32:33,668 - INFO - 股票 QQQ 主分析完成
+2025-11-12 17:32:33,694 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.43秒后重试
+2025-11-12 17:32:34,289 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.25秒后重试
+2025-11-12 17:32:34,646 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.54秒后重试
+2025-11-12 17:32:35,357 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.47秒后重试
+2025-11-12 17:32:35,996 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:32:35,999 - WARNING - 股票 QQQ 第 3 次尝试失败: unable to open database file
+2025-11-12 17:32:36,000 - ERROR - 股票 QQQ 经过 3 次重试仍然失败
+2025-11-12 17:32:36,002 - ERROR - 股票 QQQ 处理失败
+2025-11-12 17:32:38,888 - INFO - 主分析JSON解析成功
+2025-11-12 17:32:38,892 - INFO - 股票 SPY 主分析完成
+2025-11-12 17:32:38,931 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.49秒后重试
+2025-11-12 17:32:39,599 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.81秒后重试
+2025-11-12 17:32:40,575 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.36秒后重试
+2025-11-12 17:32:41,109 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.82秒后重试
+2025-11-12 17:32:42,093 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:32:42,095 - WARNING - 股票 SPY 第 2 次尝试失败: unable to open database file
+2025-11-12 17:32:42,097 - INFO - Gemini客户端初始化成功
+2025-11-12 17:32:42,100 - INFO - 开始分析股票 SPY 的主数据
+2025-11-12 17:32:42,101 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:33:01,820 - INFO - 主分析JSON解析成功
+2025-11-12 17:33:01,824 - INFO - 股票 NVDA 主分析完成
+2025-11-12 17:33:01,855 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.49秒后重试
+2025-11-12 17:33:02,392 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.76秒后重试
+2025-11-12 17:33:03,249 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.35秒后重试
+2025-11-12 17:33:03,765 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.48秒后重试
+2025-11-12 17:33:04,391 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:33:04,394 - WARNING - 股票 NVDA 第 2 次尝试失败: unable to open database file
+2025-11-12 17:33:04,395 - INFO - Gemini客户端初始化成功
+2025-11-12 17:33:04,398 - INFO - 开始分析股票 NVDA 的主数据
+2025-11-12 17:33:04,399 - INFO - AFC is enabled with max remote calls: 10.
+2025-11-12 17:33:43,300 - INFO - 主分析JSON解析成功
+2025-11-12 17:33:43,304 - INFO - 股票 SPY 主分析完成
+2025-11-12 17:33:43,377 - WARNING - 数据库操作第 1 次尝试失败: unable to open database file, 0.98秒后重试
+2025-11-12 17:33:44,531 - WARNING - 数据库操作第 2 次尝试失败: unable to open database file, 0.91秒后重试
+2025-11-12 17:33:45,603 - WARNING - 数据库操作第 3 次尝试失败: unable to open database file, 0.62秒后重试
+2025-11-12 17:33:46,398 - WARNING - 数据库操作第 4 次尝试失败: unable to open database file, 0.20秒后重试
+2025-11-12 17:33:46,780 - ERROR - 数据库操作 insert_master_result 在 5 次尝试后仍然失败: unable to open database file
+2025-11-12 17:33:46,782 - WARNING - 股票 SPY 第 3 次尝试失败: unable to open database file
+2025-11-12 17:33:46,784 - ERROR - 股票 SPY 经过 3 次重试仍然失败
+2025-11-12 17:33:46,785 - ERROR - 股票 SPY 处理失败
+2025-11-12 17:34:14,379 - INFO - 主分析JSON解析成功
+2025-11-12 17:34:14,381 - INFO - 股票 NVDA 主分析完成
+2025-11-12 17:34:14,734 - INFO - 成功插入股票 NVDA 的主分析结果
+2025-11-12 17:34:14,735 - INFO - 股票 NVDA 分析完成，总分: -0.010
+2025-11-12 17:34:14,736 - INFO - 股票 NVDA 处理成功
+2025-11-12 17:34:14,737 - INFO - 分析完成: 7/9 个股票成功处理
+2025-11-12 17:34:14,737 - INFO - 主分析完成！成功分析 7/9 个股票
+2025-11-12 17:34:14,738 - INFO - 主分析完成
+2025-11-12 17:34:14,738 - INFO - 步骤3: 生成结果报告...
+2025-11-12 17:34:14,931 - INFO - 结果已导出到文件: results/result_2025-11-12.txt
+2025-11-12 17:34:14,931 - INFO - 结果报告生成完成
+2025-11-12 17:34:14,931 - INFO - 每日自动分析流程完成！
+2025-11-12 18:00:03,686 - INFO - 开始每日自动分析流程
+2025-11-12 18:00:03,895 - INFO - 今日 (2025-11-12) 是交易日，执行完整分析流程
+2025-11-12 18:00:03,898 - INFO - 跳过YouTube视频分析步骤
+2025-11-12 18:00:03,898 - INFO - 跳过主分析和结果报告生成
+2025-11-12 18:00:03,898 - INFO - 步骤4: 发送飞书通知...
+2025-11-12 18:00:04,204 - INFO - 找到结果文件: /Users/wangzihan/Desktop/quant-agent/results/result_2025-11-12.txt
+2025-11-12 18:00:06,343 - INFO - 获取飞书企业应用访问令牌成功
+2025-11-12 18:00:08,644 - INFO - 上传文件响应: {'code': 0, 'data': {'file_key': 'file_v3_00rv_54d6f13c-62b2-41cf-bb87-b33e2240bbfg'}, 'msg': 'success'}
+2025-11-12 18:00:08,645 - INFO - 文件上传成功，file_key: file_v3_00rv_54d6f13c-62b2-41cf-bb87-b33e2240bbfg
+2025-11-12 18:00:14,344 - INFO - 飞书文件消息发送成功
+2025-11-12 18:00:14,346 - INFO - 已发送分析报告文件到飞书
+2025-11-12 18:00:14,346 - INFO - 飞书通知发送完成
+2025-11-12 18:00:14,347 - INFO - 每日自动分析流程完成！
